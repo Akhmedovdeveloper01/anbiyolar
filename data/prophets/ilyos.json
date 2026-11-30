@@ -1,0 +1,352 @@
+{
+  "id": "ilyos",
+  "name": {
+    "uz": "Ilyos",
+    "ar": "إلياس"
+  },
+  "honorific": "alayhissalom",
+  "status": "draft",
+  "updated": "2026-11-30",
+  "sections": {
+    "identity": {
+      "titles": [
+        {
+          "text": "Yuborilgan rasullardan.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 37,
+              "ayah_from": 123,
+              "ayah_to": null,
+              "ref": "Soffot surasi, 123",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Solihlardan; Zakariyo, Yahyo va Iso bilan birga zikr qilinadi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 6,
+              "ayah_from": 85,
+              "ayah_to": null,
+              "ref": "An'om surasi, 85",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "«Il Yosinga salom bo'lsin.»",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 37,
+              "ayah_from": 130,
+              "ayah_to": null,
+              "ref": "Soffot surasi, 130",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "quran_mentions": {
+        "count": 2,
+        "method": "Tanzil Usmoniy matnida harakatlar olib tashlanib, «إلياس» shakl(lar)i old qo'shimchalar (و، ف، يا، ل، ب، ك) va tanwinli alif bilan avtomatik sanaldi; Soffot 130 dagi «Il Yosin» (إل ياسين) shakli alohida yozilgani uchun bu songa kirmagan. Skript: scripts/count-mentions.mjs",
+        "verified": true
+      }
+    },
+    "lineage": {
+      "nasab": [
+        {
+          "text": "Nasabi Horun avlodiga yetkazilgani tarix kitoblarida keladi.",
+          "grade": "isroiliyyot",
+          "sources": [
+            {
+              "type": "tarix",
+              "work": "Qisas al-anbiyo",
+              "author": "Ibn Kasir",
+              "edition": null,
+              "volume": null,
+              "page": null,
+              "on_ayah": null,
+              "ref": "Ibn Kasir, «Qisas al-anbiyo», Ilyos qissasi",
+              "verified": false
+            }
+          ]
+        }
+      ],
+      "place": [
+        {
+          "text": "Qavmi Ba'l nomli butga ibodat qilgan; Ba'labak (Livan) shahrining nomi shu but bilan bog'liq degan qavl bor.",
+          "grade": "ixtilofli",
+          "sources": [
+            {
+              "type": "tafsir",
+              "work": "Tafsir al-Qur'on al-Azim",
+              "author": "Ibn Kasir",
+              "edition": null,
+              "volume": null,
+              "page": null,
+              "on_ayah": "Soffot: 125",
+              "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Soffot: 125 oyat tafsiri",
+              "verified": false
+            },
+            {
+              "type": "tarix",
+              "work": "Qisas al-anbiyo",
+              "author": "Ibn Kasir",
+              "edition": null,
+              "volume": null,
+              "page": null,
+              "on_ayah": null,
+              "ref": "Ibn Kasir, «Qisas al-anbiyo», Ilyos qissasi",
+              "verified": false
+            }
+          ],
+          "approximate": true
+        }
+      ],
+      "region_ids": [
+        "shom"
+      ],
+      "people": [
+        {
+          "text": "Ba'lga ibodat qilib, yaratuvchilarning eng go'zalini tark etar edilar.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 37,
+              "ayah_from": 125,
+              "ayah_to": 126,
+              "ref": "Soffot surasi, 125–126",
+              "verified": true
+            }
+          ]
+        }
+      ]
+    },
+    "era": {
+      "relative": [
+        {
+          "text": "Ilyosning davri (Sulaymondan keyin) taxminiy, tarix kitoblariga tayanadi; Idris bilan bir shaxs degan qavl ham bor.",
+          "grade": "ixtilofli",
+          "sources": [
+            {
+              "type": "tarix",
+              "work": "Qisas al-anbiyo",
+              "author": "Ibn Kasir",
+              "edition": null,
+              "volume": null,
+              "page": null,
+              "on_ayah": null,
+              "ref": "Ibn Kasir, «Qisas al-anbiyo», Ilyos qissasi",
+              "verified": false
+            }
+          ]
+        }
+      ],
+      "after": [],
+      "before": [],
+      "contemporaries": []
+    },
+    "dawah": {
+      "message": [
+        {
+          "text": "«Taqvo qilmaysizlarmi? Ba'lga duo qilib, yaratuvchilarning eng go'zalini — Robbingiz va ota-bobolaringizning Robbi Allohni tark etasizlarmi?»",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 37,
+              "ayah_from": 124,
+              "ayah_to": 126,
+              "ref": "Soffot surasi, 124–126",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "response": [
+        {
+          "text": "Uni yolg'onchi qildilar; ular (azobga) hozir qilinuvchidirlar, faqat Allohning ixlosli bandalari bundan mustasno.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 37,
+              "ayah_from": 127,
+              "ayah_to": 128,
+              "ref": "Soffot surasi, 127–128",
+              "verified": true
+            }
+          ]
+        }
+      ]
+    },
+    "miracles": [],
+    "events": [],
+    "scripture": {
+      "books": [],
+      "claims": []
+    },
+    "ayat": [
+      {
+        "surah": 37,
+        "surah_name": "Soffot",
+        "ayah_from": 123,
+        "ayah_to": 132,
+        "arabic": "وَإِنَّ إِلْيَاسَ لَمِنَ ٱلْمُرْسَلِينَ ۝١٢٣ إِذْ قَالَ لِقَوْمِهِۦٓ أَلَا تَتَّقُونَ ۝١٢٤ أَتَدْعُونَ بَعْلًا وَتَذَرُونَ أَحْسَنَ ٱلْخَٰلِقِينَ ۝١٢٥ ٱللَّهَ رَبَّكُمْ وَرَبَّ ءَابَآئِكُمُ ٱلْأَوَّلِينَ ۝١٢٦ فَكَذَّبُوهُ فَإِنَّهُمْ لَمُحْضَرُونَ ۝١٢٧ إِلَّا عِبَادَ ٱللَّهِ ٱلْمُخْلَصِينَ ۝١٢٨ وَتَرَكْنَا عَلَيْهِ فِى ٱلْـَٔاخِرِينَ ۝١٢٩ سَلَٰمٌ عَلَىٰٓ إِلْ يَاسِينَ ۝١٣٠ إِنَّا كَذَٰلِكَ نَجْزِى ٱلْمُحْسِنِينَ ۝١٣١ إِنَّهُۥ مِنْ عِبَادِنَا ٱلْمُؤْمِنِينَ ۝١٣٢",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "Albatta, Ilyos ham yuborilganlardandir. Eslang, u qavmiga: «Taqvo qilmaysizlarmi? Ba'lga duo qilib, yaratuvchilarning eng go'zalini tark etasizlarmi — Robbingiz va avvalgi ota-bobolaringizning Robbi Allohni?» dedi. Ular uni yolg'onchi qildilar. Bas, ular albatta (azobga) hozir qilinuvchidirlar. Faqat Allohning ixlosli bandalari (bundan mustasno). Keyingilar orasida unga (yaxshi nom) qoldirdik: «Il Yosinga salom bo'lsin». Albatta, Biz yaxshilik qiluvchilarni shunday mukofotlaymiz. Albatta, u mo'min bandalarimizdandir.",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Ilyosning da'vati",
+        "verified": true
+      },
+      {
+        "surah": 6,
+        "surah_name": "An'om",
+        "ayah_from": 85,
+        "ayah_to": null,
+        "arabic": "وَزَكَرِيَّا وَيَحْيَىٰ وَعِيسَىٰ وَإِلْيَاسَ كُلٌّ مِّنَ ٱلصَّٰلِحِينَ ۝٨٥",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "Zakariyo, Yahyo, Iso va Ilyosni ham (hidoyat qildik). Hammasi solihlardandir.",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Solihlar qatorida",
+        "verified": true
+      }
+    ],
+    "hadiths": [],
+    "lessons": [
+      {
+        "text": "Ota-bobolar taqlidi haqqa qarshi dalil bo'la olmaydi.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 37,
+            "ayah_from": 126,
+            "ayah_to": null,
+            "ref": "Soffot surasi, 126",
+            "verified": true
+          }
+        ]
+      }
+    ],
+    "disputed": [
+      {
+        "text": "«Il Yosin» — Ilyosning o'zimi (ismning boshqa shakli) yoki Yosin oilasimi — qiroat va tafsirga ko'ra ixtilofli.",
+        "grade": "ixtilofli",
+        "sources": [
+          {
+            "type": "tafsir",
+            "work": "Tafsir al-Qur'on al-Azim",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": "Soffot: 130",
+            "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Soffot: 130 oyat tafsiri",
+            "verified": false
+          },
+          {
+            "type": "tafsir",
+            "work": "Al-Jome' li ahkom al-Qur'on",
+            "author": "Qurtubiy",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": "Soffot: 130",
+            "ref": "Qurtubiy, «Al-Jome' li ahkom al-Qur'on», Soffot: 130 oyat tafsiri",
+            "verified": false
+          }
+        ]
+      },
+      {
+        "text": "Ilyos va Idris bir shaxs degan qavl (Ibn Mas'uddan) bor.",
+        "grade": "ixtilofli",
+        "sources": [
+          {
+            "type": "hadith",
+            "collection": "Buxoriy",
+            "book": "Kitob ahodis al-anbiyo (bob sarlavhasi)",
+            "chapter": null,
+            "number": null,
+            "numbering": "Muhammad Fuod Abdulboqiy",
+            "narrator": "Ibn Mas'ud, Ibn Abbos",
+            "authenticity": {
+              "grade": "sahih",
+              "by": "Buxoriy (Sahih kitobiga kiritgan)"
+            },
+            "ref": "[Manba tekshirilishi kerak]",
+            "verified": false
+          }
+        ]
+      },
+      {
+        "text": "Ilyosning hozirgacha tirik ekani va Xizr bilan har yili uchrashishi haqidagi da'volarga ishonchli dalil yo'q.",
+        "grade": "zaif",
+        "sources": [
+          {
+            "type": "tafsir",
+            "work": "Tafsir al-Qur'on al-Azim",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": "Soffot: 130",
+            "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Soffot: 130 oyat tafsiri",
+            "verified": false
+          },
+          {
+            "type": "tarix",
+            "work": "Qisas al-anbiyo",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": null,
+            "ref": "Ibn Kasir, «Qisas al-anbiyo», Ilyos qissasi",
+            "verified": false
+          }
+        ]
+      }
+    ],
+    "bibliography": [
+      {
+        "key": "tanzil-uthmani",
+        "title": "Qur'oni Karim, Usmoniy matn (Tanzil Project, v1.1)",
+        "author": "Tanzil Project",
+        "edition": "tanzil.net, CC BY 3.0"
+      },
+      {
+        "key": "anbiyolar-draft",
+        "title": "O'zbekcha ma'no tarjimasi — loyiha ishchi tarjimasi (mutaxassis tekshiruvi talab qilinadi)"
+      },
+      {
+        "key": "bukhari",
+        "title": "Al-Jome' as-sahih",
+        "author": "Imom Buxoriy"
+      },
+      {
+        "key": "ibn-kathir-tafsir",
+        "title": "Tafsir al-Qur'on al-Azim",
+        "author": "Ibn Kasir"
+      },
+      {
+        "key": "qurtubi",
+        "title": "Al-Jome' li ahkom al-Qur'on",
+        "author": "Qurtubiy"
+      },
+      {
+        "key": "ibn-kathir-qisas",
+        "title": "Qisas al-anbiyo",
+        "author": "Ibn Kasir"
+      }
+    ]
+  }
+}

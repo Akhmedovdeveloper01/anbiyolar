@@ -1,0 +1,668 @@
+{
+  "id": "yaqub",
+  "name": {
+    "uz": "Ya'qub",
+    "ar": "يعقوب"
+  },
+  "honorific": "alayhissalom",
+  "status": "draft",
+  "updated": "2026-11-30",
+  "sections": {
+    "identity": {
+      "titles": [
+        {
+          "text": "«Quvvat va basirat egalari»dan.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 38,
+              "ayah_from": 45,
+              "ayah_to": null,
+              "ref": "Sod surasi, 45",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Ibrohimga qo'shimcha in'om (nofila) sifatida berildi; solihlardan va hidoyat imomlaridan.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 21,
+              "ayah_from": 72,
+              "ayah_to": 73,
+              "ref": "Anbiyo surasi, 72–73",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Isroil — Ya'qubning ismi ekani: Qur'onda «Isroil o'ziga harom qilgan» deyiladi va mufassirlar uni Ya'qub deb tafsir qilgan.",
+          "grade": "hasan",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 3,
+              "ayah_from": 93,
+              "ayah_to": null,
+              "ref": "Oli Imron surasi, 93",
+              "verified": true
+            },
+            {
+              "type": "quran",
+              "surah": 19,
+              "ayah_from": 58,
+              "ayah_to": null,
+              "ref": "Maryam surasi, 58",
+              "verified": true
+            },
+            {
+              "type": "tafsir",
+              "work": "Tafsir al-Qur'on al-Azim",
+              "author": "Ibn Kasir",
+              "edition": null,
+              "volume": null,
+              "page": null,
+              "on_ayah": "Oli Imron: 93",
+              "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Oli Imron: 93 oyat tafsiri",
+              "verified": false
+            }
+          ]
+        }
+      ],
+      "quran_mentions": {
+        "count": 16,
+        "method": "Tanzil Usmoniy matnida harakatlar olib tashlanib, «يعقوب» shakl(lar)i old qo'shimchalar (و، ف، يا، ل، ب، ك) va tanwinli alif bilan avtomatik sanaldi; «Isroil» nomi alohida sanalmadi. Skript: scripts/count-mentions.mjs",
+        "verified": true
+      }
+    },
+    "lineage": {
+      "nasab": [
+        {
+          "text": "Ishoqning o'g'li, Ibrohimning nabirasi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 11,
+              "ayah_from": 71,
+              "ayah_to": null,
+              "ref": "Hud surasi, 71",
+              "verified": true
+            },
+            {
+              "type": "quran",
+              "surah": 12,
+              "ayah_from": 6,
+              "ayah_to": null,
+              "ref": "Yusuf surasi, 6",
+              "verified": true
+            },
+            {
+              "type": "quran",
+              "surah": 12,
+              "ayah_from": 38,
+              "ayah_to": null,
+              "ref": "Yusuf surasi, 38",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "O'n bir o'g'il va Yusuf; Yusuf tushida o'n bir yulduzni ko'rgan.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 12,
+              "ayah_from": 4,
+              "ayah_to": null,
+              "ref": "Yusuf surasi, 4",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Uning avlodi — «asbot».",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 2,
+              "ayah_from": 136,
+              "ayah_to": null,
+              "ref": "Baqara surasi, 136",
+              "verified": true
+            },
+            {
+              "type": "quran",
+              "surah": 2,
+              "ayah_from": 140,
+              "ayah_to": null,
+              "ref": "Baqara surasi, 140",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "place": [
+        {
+          "text": "Kan'on (Falastin) yerida yashagan degan qavl tafsir va tarix kitoblarida keladi. [Manba tekshirilishi kerak]",
+          "grade": "hasan",
+          "sources": [],
+          "needs_source": true,
+          "approximate": true
+        },
+        {
+          "text": "Oxirida oilasi bilan Misrga ko'chdi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 12,
+              "ayah_from": 99,
+              "ayah_to": 100,
+              "ref": "Yusuf surasi, 99–100",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "region_ids": [
+        "shom",
+        "misr"
+      ],
+      "people": []
+    },
+    "era": {
+      "relative": [
+        {
+          "text": "Ishoqdan keyin; Yusufning otasi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 11,
+              "ayah_from": 71,
+              "ayah_to": null,
+              "ref": "Hud surasi, 71",
+              "verified": true
+            },
+            {
+              "type": "quran",
+              "surah": 12,
+              "ayah_from": 6,
+              "ayah_to": null,
+              "ref": "Yusuf surasi, 6",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "after": [
+        "ishoq"
+      ],
+      "before": [
+        "yusuf"
+      ],
+      "contemporaries": [
+        "yusuf"
+      ]
+    },
+    "dawah": {
+      "message": [
+        {
+          "text": "O'g'illariga vasiyat qildi: «Alloh sizlar uchun dinni tanladi, faqat musulmon holda vafot etinglar».",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 2,
+              "ayah_from": 132,
+              "ayah_to": null,
+              "ref": "Baqara surasi, 132",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "O'lim oldida o'g'illaridan: «Mendan keyin nimaga ibodat qilasizlar?» deb so'radi; ular yagona ilohga ibodat qilishlarini aytdilar.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 2,
+              "ayah_from": 133,
+              "ayah_to": null,
+              "ref": "Baqara surasi, 133",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "response": []
+    },
+    "miracles": [],
+    "events": [
+      {
+        "title": "Yusufning tushi",
+        "claims": [
+          {
+            "text": "Yusufga tushini aka-ukalariga aytmaslikni tayinladi, chunki shayton insonning ochiq dushmani.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 12,
+                "ayah_from": 5,
+                "ayah_to": null,
+                "ref": "Yusuf surasi, 5",
+                "verified": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Yusufning yo'qolishi",
+        "claims": [
+          {
+            "text": "O'g'illari qonga bo'yalgan ko'ylak keltirganda: «Yo'q, nafslaringiz sizlarga bir ishni chiroyli ko'rsatdi. Endi chiroyli sabr», dedi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 12,
+                "ayah_from": 18,
+                "ayah_to": null,
+                "ref": "Yusuf surasi, 18",
+                "verified": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Binyomindan ajralish va qayg'u",
+        "claims": [
+          {
+            "text": "Ikkinchi o'g'lidan ham ajralgach, «Ey Yusuf, attang!» dedi; qayg'udan ko'zlari oqardi, lekin u g'amini ichiga yutar edi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 12,
+                "ayah_from": 83,
+                "ayah_to": 84,
+                "ref": "Yusuf surasi, 83–84",
+                "verified": true
+              }
+            ]
+          },
+          {
+            "text": "«Men g'am-qayg'uimni faqat Allohga shikoyat qilaman», dedi va o'g'illarini Allohning rahmatidan umid uzmaslikka buyurdi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 12,
+                "ayah_from": 86,
+                "ayah_to": 87,
+                "ref": "Yusuf surasi, 86–87",
+                "verified": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Ko'zining ochilishi",
+        "claims": [
+          {
+            "text": "Yusufning ko'ylagi uning yuziga tashlanganda, ko'zi ochildi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 12,
+                "ayah_from": 93,
+                "ayah_to": null,
+                "ref": "Yusuf surasi, 93",
+                "verified": true
+              },
+              {
+                "type": "quran",
+                "surah": 12,
+                "ayah_from": 96,
+                "ayah_to": null,
+                "ref": "Yusuf surasi, 96",
+                "verified": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Misrga ko'chish",
+        "claims": [
+          {
+            "text": "Oilasi bilan Misrga keldi; ota-onasi va aka-ukalari Yusufga sajda qildilar.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 12,
+                "ayah_from": 99,
+                "ayah_to": 100,
+                "ref": "Yusuf surasi, 99–100",
+                "verified": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "O'ziga harom qilgan taom",
+        "claims": [
+          {
+            "text": "Isroil (Ya'qub) o'ziga harom qilgan taom tuya go'shti va suti bo'lgan: u siyatik (son og'rig'i) kasaliga chalinib, nazr qilgan edi. Bu Payg'ambar ﷺ ning yahudiylar savoliga bergan javobida keladi.",
+            "grade": "sahih",
+            "sources": [
+              {
+                "type": "hadith",
+                "collection": "Termiziy",
+                "book": null,
+                "chapter": null,
+                "number": "3117",
+                "numbering": "sunnah.com raqamlashi (hadith-api)",
+                "narrator": "Ibn Abbos",
+                "authenticity": {
+                  "grade": "sahih",
+                  "by": "Albony, Ahmad Shokir: sahih; Bashshor Avvod Ma'ruf: hasan"
+                },
+                "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi; baholar hadith-api ma'lumotidan",
+                "verified": true
+              },
+              {
+                "type": "quran",
+                "surah": 3,
+                "ayah_from": 93,
+                "ayah_to": null,
+                "ref": "Oli Imron surasi, 93",
+                "verified": true
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "scripture": {
+      "books": [],
+      "claims": [
+        {
+          "text": "Ya'qubga nozil qilingan narsaga iymon keltirish buyurilgan.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 2,
+              "ayah_from": 136,
+              "ayah_to": null,
+              "ref": "Baqara surasi, 136",
+              "verified": true
+            },
+            {
+              "type": "quran",
+              "surah": 4,
+              "ayah_from": 163,
+              "ayah_to": null,
+              "ref": "Niso surasi, 163",
+              "verified": true
+            }
+          ]
+        }
+      ]
+    },
+    "ayat": [
+      {
+        "surah": 2,
+        "surah_name": "Baqara",
+        "ayah_from": 132,
+        "ayah_to": 133,
+        "arabic": "وَوَصَّىٰ بِهَآ إِبْرَٰهِـۧمُ بَنِيهِ وَيَعْقُوبُ يَٰبَنِىَّ إِنَّ ٱللَّهَ ٱصْطَفَىٰ لَكُمُ ٱلدِّينَ فَلَا تَمُوتُنَّ إِلَّا وَأَنتُم مُّسْلِمُونَ ۝١٣٢ أَمْ كُنتُمْ شُهَدَآءَ إِذْ حَضَرَ يَعْقُوبَ ٱلْمَوْتُ إِذْ قَالَ لِبَنِيهِ مَا تَعْبُدُونَ مِنۢ بَعْدِى قَالُوا۟ نَعْبُدُ إِلَٰهَكَ وَإِلَٰهَ ءَابَآئِكَ إِبْرَٰهِـۧمَ وَإِسْمَٰعِيلَ وَإِسْحَٰقَ إِلَٰهًا وَٰحِدًا وَنَحْنُ لَهُۥ مُسْلِمُونَ ۝١٣٣",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "Ibrohim buni o'g'illariga vasiyat qildi, Ya'qub ham: «Ey o'g'illarim, albatta, Alloh sizlar uchun dinni tanladi, bas, faqat musulmon holingizda vafot etinglar». Balki Ya'qubga o'lim kelganda hozir bo'lganmisizlar? O'shanda u o'g'illariga: «Mendan keyin nimaga ibodat qilasizlar?» dedi. Ular: «Sening ilohingga va ota-bobolaring Ibrohim, Ismoil va Ishoqning ilohiga — yagona ilohga ibodat qilamiz va biz Unga musulmonmiz», dedilar.",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Vasiyat",
+        "verified": true
+      },
+      {
+        "surah": 12,
+        "surah_name": "Yusuf",
+        "ayah_from": 18,
+        "ayah_to": null,
+        "arabic": "وَجَآءُو عَلَىٰ قَمِيصِهِۦ بِدَمٍ كَذِبٍ قَالَ بَلْ سَوَّلَتْ لَكُمْ أَنفُسُكُمْ أَمْرًا فَصَبْرٌ جَمِيلٌ وَٱللَّهُ ٱلْمُسْتَعَانُ عَلَىٰ مَا تَصِفُونَ ۝١٨",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "Va uning ko'ylagida yolg'on qon keltirdilar. U: «Yo'q, nafslaringiz sizlarga bir ishni chiroyli ko'rsatdi. Endi chiroyli sabr. Sizlar vasf qilayotgan narsaga qarshi Allohdan yordam so'raladi», dedi.",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Chiroyli sabr",
+        "verified": true
+      },
+      {
+        "surah": 12,
+        "surah_name": "Yusuf",
+        "ayah_from": 84,
+        "ayah_to": 87,
+        "arabic": "وَتَوَلَّىٰ عَنْهُمْ وَقَالَ يَٰٓأَسَفَىٰ عَلَىٰ يُوسُفَ وَٱبْيَضَّتْ عَيْنَاهُ مِنَ ٱلْحُزْنِ فَهُوَ كَظِيمٌ ۝٨٤ قَالُوا۟ تَٱللَّهِ تَفْتَؤُا۟ تَذْكُرُ يُوسُفَ حَتَّىٰ تَكُونَ حَرَضًا أَوْ تَكُونَ مِنَ ٱلْهَٰلِكِينَ ۝٨٥ قَالَ إِنَّمَآ أَشْكُوا۟ بَثِّى وَحُزْنِىٓ إِلَى ٱللَّهِ وَأَعْلَمُ مِنَ ٱللَّهِ مَا لَا تَعْلَمُونَ ۝٨٦ يَٰبَنِىَّ ٱذْهَبُوا۟ فَتَحَسَّسُوا۟ مِن يُوسُفَ وَأَخِيهِ وَلَا تَا۟يْـَٔسُوا۟ مِن رَّوْحِ ٱللَّهِ إِنَّهُۥ لَا يَا۟يْـَٔسُ مِن رَّوْحِ ٱللَّهِ إِلَّا ٱلْقَوْمُ ٱلْكَٰفِرُونَ ۝٨٧",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "Va ulardan yuz o'girib: «Ey Yusuf, attang!» dedi. Qayg'udan ko'zlari oqardi, u (g'amini) ichiga yutuvchi edi. Ular: «Allohga qasamki, sen Yusufni eslashdan to'xtamaysan, toki halok bo'lguningcha yoki o'lguningcha», dedilar. U dedi: «Men g'am-qayg'uimni faqat Allohga shikoyat qilaman va Allohdan sizlar bilmagan narsani bilaman. Ey o'g'illarim, boringlar, Yusufni va uning ukasini qidiringlar va Allohning rahmatidan umid uzmanglar. Albatta, Allohning rahmatidan faqat kofir qavmgina umid uzadi».",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Qayg'u va umid",
+        "verified": true
+      },
+      {
+        "surah": 12,
+        "surah_name": "Yusuf",
+        "ayah_from": 96,
+        "ayah_to": null,
+        "arabic": "فَلَمَّآ أَن جَآءَ ٱلْبَشِيرُ أَلْقَىٰهُ عَلَىٰ وَجْهِهِۦ فَٱرْتَدَّ بَصِيرًا قَالَ أَلَمْ أَقُل لَّكُمْ إِنِّىٓ أَعْلَمُ مِنَ ٱللَّهِ مَا لَا تَعْلَمُونَ ۝٩٦",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "Xushxabarchi kelib, uni (ko'ylakni) uning yuziga tashlaganda, ko'zi ochildi. U: «Sizlarga, albatta men Allohdan sizlar bilmagan narsani bilaman, demaganmidim?» dedi.",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Ko'zining ochilishi",
+        "verified": true
+      }
+    ],
+    "hadiths": [
+      {
+        "text": "Karimning o'g'li karim, uning o'g'li karim, uning o'g'li karim: Yusuf ibn Ya'qub ibn Ishoq ibn Ibrohim.",
+        "arabic": null,
+        "grade": "sahih",
+        "source": {
+          "type": "hadith",
+          "collection": "Buxoriy",
+          "book": "Kitob ahodis al-anbiyo",
+          "chapter": null,
+          "number": "3382, 3390",
+          "numbering": "Muhammad Fuod Abdulboqiy",
+          "narrator": "Ibn Umar",
+          "authenticity": {
+            "grade": "sahih",
+            "by": "Buxoriy (Sahih kitobiga kiritgan)"
+          },
+          "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+          "verified": true
+        }
+      }
+    ],
+    "lessons": [
+      {
+        "text": "Musibatda «chiroyli sabr» — shikoyatni faqat Allohga qilish.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 12,
+            "ayah_from": 18,
+            "ayah_to": null,
+            "ref": "Yusuf surasi, 18",
+            "verified": true
+          },
+          {
+            "type": "quran",
+            "surah": 12,
+            "ayah_from": 86,
+            "ayah_to": null,
+            "ref": "Yusuf surasi, 86",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "Allohning rahmatidan umid uzmaslik.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 12,
+            "ayah_from": 87,
+            "ayah_to": null,
+            "ref": "Yusuf surasi, 87",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "Farzandlarga tavhidni vasiyat qilish.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 2,
+            "ayah_from": 132,
+            "ayah_to": 133,
+            "ref": "Baqara surasi, 132–133",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "Ehtiyot choralarini ko'rish tavakkulga zid emas.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 12,
+            "ayah_from": 67,
+            "ayah_to": null,
+            "ref": "Yusuf surasi, 67",
+            "verified": true
+          }
+        ]
+      }
+    ],
+    "disputed": [
+      {
+        "text": "Ya'qubning farishta bilan kurashgani va «Isroil» ismini shundan olgani haqidagi Tavrot qissasi isroiliyyotdan.",
+        "grade": "isroiliyyot",
+        "sources": [
+          {
+            "type": "tarix",
+            "work": "Qisas al-anbiyo",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": null,
+            "ref": "Ibn Kasir, «Qisas al-anbiyo», Ya'qub qissasi",
+            "verified": false
+          }
+        ]
+      },
+      {
+        "text": "«Isroil» so'zining ma'nosi «Allohning bandasi» degan tafsir bor.",
+        "grade": "ixtilofli",
+        "sources": [
+          {
+            "type": "tafsir",
+            "work": "Tafsir al-Qur'on al-Azim",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": "Baqara: 40",
+            "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Baqara: 40 oyat tafsiri",
+            "verified": false
+          },
+          {
+            "type": "tafsir",
+            "work": "Jome' al-bayon",
+            "author": "Tabariy",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": "Baqara: 40",
+            "ref": "Tabariy, «Jome' al-bayon», Baqara: 40 oyat tafsiri",
+            "verified": false
+          }
+        ]
+      },
+      {
+        "text": "Ya'qub Yusufdan necha yil ajralgani (40, 80 yil va h.k.) haqidagi raqamlar sahih manbada yo'q.",
+        "grade": "ixtilofli",
+        "sources": [
+          {
+            "type": "tafsir",
+            "work": "Tafsir al-Qur'on al-Azim",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": "Yusuf: 100",
+            "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Yusuf: 100 oyat tafsiri",
+            "verified": false
+          }
+        ]
+      }
+    ],
+    "bibliography": [
+      {
+        "key": "tanzil-uthmani",
+        "title": "Qur'oni Karim, Usmoniy matn (Tanzil Project, v1.1)",
+        "author": "Tanzil Project",
+        "edition": "tanzil.net, CC BY 3.0"
+      },
+      {
+        "key": "anbiyolar-draft",
+        "title": "O'zbekcha ma'no tarjimasi — loyiha ishchi tarjimasi (mutaxassis tekshiruvi talab qilinadi)"
+      },
+      {
+        "key": "bukhari",
+        "title": "Al-Jome' as-sahih",
+        "author": "Imom Buxoriy"
+      },
+      {
+        "key": "tirmidhi",
+        "title": "Sunan (Al-Jome')",
+        "author": "Imom Termiziy"
+      },
+      {
+        "key": "ibn-kathir-tafsir",
+        "title": "Tafsir al-Qur'on al-Azim",
+        "author": "Ibn Kasir"
+      },
+      {
+        "key": "tabari",
+        "title": "Jome' al-bayon an ta'vil oy al-Qur'on",
+        "author": "Ibn Jarir Tabariy"
+      },
+      {
+        "key": "ibn-kathir-qisas",
+        "title": "Qisas al-anbiyo",
+        "author": "Ibn Kasir"
+      }
+    ]
+  }
+}

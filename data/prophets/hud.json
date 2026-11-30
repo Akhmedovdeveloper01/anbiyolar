@@ -1,0 +1,858 @@
+{
+  "id": "hud",
+  "name": {
+    "uz": "Hud",
+    "ar": "هود"
+  },
+  "honorific": "alayhissalom",
+  "status": "draft",
+  "updated": "2026-11-30",
+  "sections": {
+    "identity": {
+      "titles": [
+        {
+          "text": "Od qavmiga yuborilgan, ularning «birodari».",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 7,
+              "ayah_from": 65,
+              "ayah_to": null,
+              "ref": "A'rof surasi, 65",
+              "verified": true
+            },
+            {
+              "type": "quran",
+              "surah": 11,
+              "ayah_from": 50,
+              "ayah_to": null,
+              "ref": "Hud surasi, 50",
+              "verified": true
+            },
+            {
+              "type": "quran",
+              "surah": 26,
+              "ayah_from": 124,
+              "ayah_to": null,
+              "ref": "Shuaro surasi, 124",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "O'z qavmiga «ishonchli rasul».",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 26,
+              "ayah_from": 125,
+              "ayah_to": null,
+              "ref": "Shuaro surasi, 125",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "quran_mentions": {
+        "count": 7,
+        "method": "Tanzil Usmoniy matnida harakatlar olib tashlanib, «هود» shakl(lar)i old qo'shimchalar (و، ف، يا، ل، ب، ك) va tanwinli alif bilan avtomatik sanaldi; «yahudiylar» ma'nosidagi «هودا» (Baqara 111, 135, 140) chiqarib tashlandi. Skript: scripts/count-mentions.mjs",
+        "verified": true
+      }
+    },
+    "lineage": {
+      "nasab": [
+        {
+          "text": "Qavmining birodari, ya'ni ular orasidan chiqqan.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 7,
+              "ayah_from": 65,
+              "ayah_to": null,
+              "ref": "A'rof surasi, 65",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Tarix kitoblarida nasabi Nuhning o'g'li Somga yetkaziladi; tafsilotlari turlicha.",
+          "grade": "ixtilofli",
+          "sources": [
+            {
+              "type": "tarix",
+              "work": "Qisas al-anbiyo",
+              "author": "Ibn Kasir",
+              "edition": null,
+              "volume": null,
+              "page": null,
+              "on_ayah": null,
+              "ref": "Ibn Kasir, «Qisas al-anbiyo», Hud qissasi",
+              "verified": false
+            }
+          ]
+        }
+      ],
+      "place": [
+        {
+          "text": "Od qavmi «Ahqof»da (qum tepaliklari) yashagan.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 46,
+              "ayah_from": 21,
+              "ayah_to": null,
+              "ref": "Ahqof surasi, 21",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Ahqof Arabiston yarim orolining janubida (Yaman, Hadramavt va Ummon oralig'ida) joylashgan deyiladi.",
+          "grade": "hasan",
+          "sources": [
+            {
+              "type": "tafsir",
+              "work": "Tafsir al-Qur'on al-Azim",
+              "author": "Ibn Kasir",
+              "edition": null,
+              "volume": null,
+              "page": null,
+              "on_ayah": "Ahqof: 21",
+              "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Ahqof: 21 oyat tafsiri",
+              "verified": false
+            },
+            {
+              "type": "tafsir",
+              "work": "Al-Jome' li ahkom al-Qur'on",
+              "author": "Qurtubiy",
+              "edition": null,
+              "volume": null,
+              "page": null,
+              "on_ayah": "Ahqof: 21",
+              "ref": "Qurtubiy, «Al-Jome' li ahkom al-Qur'on», Ahqof: 21 oyat tafsiri",
+              "verified": false
+            }
+          ],
+          "approximate": true
+        }
+      ],
+      "region_ids": [
+        "ahqof"
+      ],
+      "people": [
+        {
+          "text": "Od qavmi Nuh qavmidan keyin xalifa qilingan va jismoniy jihatdan kuchli qilingan edi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 7,
+              "ayah_from": 69,
+              "ayah_to": null,
+              "ref": "A'rof surasi, 69",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Ular «Bizdan kuchliroq kim bor?» deb kibr qilganlar.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 41,
+              "ayah_from": 15,
+              "ayah_to": null,
+              "ref": "Fussilat surasi, 15",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Har bir tepalikka behuda belgi-imoratlar qurar va abadiy qolishni umid qilib qasrlar barpo etar edilar.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 26,
+              "ayah_from": 128,
+              "ayah_to": 129,
+              "ref": "Shuaro surasi, 128–129",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "«Iram — ustunlar egasi»; shaharlarda uning misli yaratilmagan.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 89,
+              "ayah_from": 6,
+              "ayah_to": 8,
+              "ref": "Fajr surasi, 6–8",
+              "verified": true
+            }
+          ]
+        }
+      ]
+    },
+    "era": {
+      "relative": [
+        {
+          "text": "Hud Nuhdan keyin kelgan: «Nuh qavmidan keyin sizlarni xalifalar qildi».",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 7,
+              "ayah_from": 69,
+              "ayah_to": null,
+              "ref": "A'rof surasi, 69",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Solihdan oldin: Solih Samud qavmiga «Oddan keyin sizlarni xalifalar qildi», deydi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 7,
+              "ayah_from": 74,
+              "ayah_to": null,
+              "ref": "A'rof surasi, 74",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "after": [
+        "nuh"
+      ],
+      "before": [
+        "solih"
+      ],
+      "contemporaries": []
+    },
+    "dawah": {
+      "message": [
+        {
+          "text": "Yolg'iz Allohga ibodat qilishga chaqirdi: «Sizlar uchun Undan o'zga iloh yo'q».",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 7,
+              "ayah_from": 65,
+              "ayah_to": null,
+              "ref": "A'rof surasi, 65",
+              "verified": true
+            },
+            {
+              "type": "quran",
+              "surah": 11,
+              "ayah_from": 50,
+              "ayah_to": null,
+              "ref": "Hud surasi, 50",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Istig'forga chaqirib, uning samarasini aytdi: osmondan mo'l yomg'ir va kuchlariga kuch qo'shilishi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 11,
+              "ayah_from": 52,
+              "ayah_to": null,
+              "ref": "Hud surasi, 52",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Da'vati uchun haq so'ramadi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 11,
+              "ayah_from": 51,
+              "ayah_to": null,
+              "ref": "Hud surasi, 51",
+              "verified": true
+            },
+            {
+              "type": "quran",
+              "surah": 26,
+              "ayah_from": 127,
+              "ayah_to": null,
+              "ref": "Shuaro surasi, 127",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Ne'matlarni eslatdi: chorva, farzandlar, bog'lar va buloqlar.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 26,
+              "ayah_from": 132,
+              "ayah_to": 134,
+              "ref": "Shuaro surasi, 132–134",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "response": [
+        {
+          "text": "Uni «ahmoqlikda» deb aybladilar va yolg'onchi deb gumon qildilar.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 7,
+              "ayah_from": 66,
+              "ayah_to": null,
+              "ref": "A'rof surasi, 66",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "«Bizga hech bir hujjat keltirmading, sening so'zing bilan ilohlarimizni tark etmaymiz», dedilar.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 11,
+              "ayah_from": 53,
+              "ayah_to": null,
+              "ref": "Hud surasi, 53",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "«Ilohlarimizdan biri seni yomonlikka uchratibdi», dedilar.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 11,
+              "ayah_from": 54,
+              "ayah_to": null,
+              "ref": "Hud surasi, 54",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Azobni shoshtirib so'radilar.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 7,
+              "ayah_from": 70,
+              "ayah_to": null,
+              "ref": "A'rof surasi, 70",
+              "verified": true
+            },
+            {
+              "type": "quran",
+              "surah": 46,
+              "ayah_from": 22,
+              "ayah_to": null,
+              "ref": "Ahqof surasi, 22",
+              "verified": true
+            }
+          ]
+        }
+      ]
+    },
+    "miracles": [
+      {
+        "text": "U butun qavmiga: «Hammangiz menga qarshi hiyla qilinglar, so'ng menga muhlat bermanglar» deb chaqiriq qildi va Allohga tavakkul qildi; ular unga zarar yetkaza olmadilar.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 11,
+            "ayah_from": 54,
+            "ayah_to": 56,
+            "ref": "Hud surasi, 54–56",
+            "verified": true
+          }
+        ],
+        "note": "Ayrim mufassirlar buni uning dalillaridan biri deb hisoblagan."
+      }
+    ],
+    "events": [
+      {
+        "title": "Bulut va azob",
+        "claims": [
+          {
+            "text": "Ular vodiylariga kelayotgan bulutni ko'rib, «Bu bizga yomg'ir yog'diruvchi bulut», dedilar. Yo'q, bu ular shoshtirgan narsa — alamli azobli shamol edi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 46,
+                "ayah_from": 24,
+                "ayah_to": 25,
+                "ref": "Ahqof surasi, 24–25",
+                "verified": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Halokat",
+        "claims": [
+          {
+            "text": "Ularga yetti kecha va sakkiz kun to'xtovsiz qattiq, sovuq shamol yuborildi; ular xurmoning qulagan to'nkalaridek yiqildilar.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 69,
+                "ayah_from": 6,
+                "ayah_to": 7,
+                "ref": "Hoqqa surasi, 6–7",
+                "verified": true
+              }
+            ]
+          },
+          {
+            "text": "Shamol «aqim» — hech qanday yaxshilik keltirmaydigan shamol edi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 51,
+                "ayah_from": 41,
+                "ayah_to": 42,
+                "ref": "Zoriyot surasi, 41–42",
+                "verified": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Najot",
+        "claims": [
+          {
+            "text": "Hud va u bilan birga iymon keltirganlar Allohning rahmati bilan qutqarildi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 7,
+                "ayah_from": 72,
+                "ayah_to": null,
+                "ref": "A'rof surasi, 72",
+                "verified": true
+              },
+              {
+                "type": "quran",
+                "surah": 11,
+                "ayah_from": 58,
+                "ayah_to": null,
+                "ref": "Hud surasi, 58",
+                "verified": true
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "scripture": {
+      "books": [],
+      "claims": [
+        {
+          "text": "Qur'onda Hudga nomi bilan kitob berilgani zikr qilinmagan.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 11,
+              "ayah_from": 50,
+              "ayah_to": null,
+              "ref": "Hud surasi, 50",
+              "verified": true
+            }
+          ],
+          "note": "Salbiy xulosa: matnda bunday zikr yo'q."
+        }
+      ]
+    },
+    "ayat": [
+      {
+        "surah": 7,
+        "surah_name": "A'rof",
+        "ayah_from": 65,
+        "ayah_to": null,
+        "arabic": "وَإِلَىٰ عَادٍ أَخَاهُمْ هُودًا قَالَ يَٰقَوْمِ ٱعْبُدُوا۟ ٱللَّهَ مَا لَكُم مِّنْ إِلَٰهٍ غَيْرُهُۥٓ أَفَلَا تَتَّقُونَ ۝٦٥",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "Od (qavmi)ga birodarlari Hudni (yubordik). U dedi: «Ey qavmim, Allohga ibodat qilinglar, sizlar uchun Undan o'zga iloh yo'q. Taqvo qilmaysizlarmi?»",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Odga yuborilishi",
+        "verified": true
+      },
+      {
+        "surah": 11,
+        "surah_name": "Hud",
+        "ayah_from": 52,
+        "ayah_to": null,
+        "arabic": "وَيَٰقَوْمِ ٱسْتَغْفِرُوا۟ رَبَّكُمْ ثُمَّ تُوبُوٓا۟ إِلَيْهِ يُرْسِلِ ٱلسَّمَآءَ عَلَيْكُم مِّدْرَارًا وَيَزِدْكُمْ قُوَّةً إِلَىٰ قُوَّتِكُمْ وَلَا تَتَوَلَّوْا۟ مُجْرِمِينَ ۝٥٢",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "«Ey qavmim, Robbingizdan mag'firat so'ranglar, so'ngra Unga tavba qilinglar. U osmondan sizlarga mo'l-ko'l yomg'ir yuboradi va kuchingizga kuch qo'shadi. Gunohkor bo'lgan holda yuz o'girmanglar.»",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Istig'forga da'vat",
+        "verified": true
+      },
+      {
+        "surah": 11,
+        "surah_name": "Hud",
+        "ayah_from": 53,
+        "ayah_to": 56,
+        "arabic": "قَالُوا۟ يَٰهُودُ مَا جِئْتَنَا بِبَيِّنَةٍ وَمَا نَحْنُ بِتَارِكِىٓ ءَالِهَتِنَا عَن قَوْلِكَ وَمَا نَحْنُ لَكَ بِمُؤْمِنِينَ ۝٥٣ إِن نَّقُولُ إِلَّا ٱعْتَرَىٰكَ بَعْضُ ءَالِهَتِنَا بِسُوٓءٍ قَالَ إِنِّىٓ أُشْهِدُ ٱللَّهَ وَٱشْهَدُوٓا۟ أَنِّى بَرِىٓءٌ مِّمَّا تُشْرِكُونَ ۝٥٤ مِن دُونِهِۦ فَكِيدُونِى جَمِيعًا ثُمَّ لَا تُنظِرُونِ ۝٥٥ إِنِّى تَوَكَّلْتُ عَلَى ٱللَّهِ رَبِّى وَرَبِّكُم مَّا مِن دَآبَّةٍ إِلَّا هُوَ ءَاخِذٌۢ بِنَاصِيَتِهَآ إِنَّ رَبِّى عَلَىٰ صِرَٰطٍ مُّسْتَقِيمٍ ۝٥٦",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "Ular dedilar: «Ey Hud, bizga hech bir ochiq hujjat keltirmading. Biz sening so'zing bilan ilohlarimizni tark etuvchi emasmiz va senga iymon keltiruvchi ham emasmiz. Biz faqat: «Ilohlarimizdan biri seni yomonlikka uchratibdi», deymiz». U dedi: «Men Allohni guvoh qilaman, sizlar ham guvoh bo'linglar, men sizlar shirk keltirayotgan narsalardan beziman — Undan o'zga (butlardan). Bas, hammangiz menga qarshi hiyla qilinglar, so'ng menga muhlat bermanglar. Albatta, men mening Robbim va sizlarning Robbingiz bo'lgan Allohga tavakkul qildim. Har bir jonzotning peshonasi Uning qo'lidadir. Albatta, Robbim to'g'ri yo'l ustidadir.»",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Qavmning rad etishi va Hudning tavakkuli",
+        "verified": true
+      },
+      {
+        "surah": 26,
+        "surah_name": "Shuaro",
+        "ayah_from": 128,
+        "ayah_to": 130,
+        "arabic": "أَتَبْنُونَ بِكُلِّ رِيعٍ ءَايَةً تَعْبَثُونَ ۝١٢٨ وَتَتَّخِذُونَ مَصَانِعَ لَعَلَّكُمْ تَخْلُدُونَ ۝١٢٩ وَإِذَا بَطَشْتُم بَطَشْتُمْ جَبَّارِينَ ۝١٣٠",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "«Har bir tepalikka o'yin uchun belgi quryapsizlarmi? Abadiy qolishingizni umid qilib, mustahkam qasrlar barpo qilyapsizlarmi? Va qachon ushlasangiz, zolim bo'lib ushlaysizlar.»",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Isrof va zulmdan qaytarish",
+        "verified": true
+      },
+      {
+        "surah": 46,
+        "surah_name": "Ahqof",
+        "ayah_from": 21,
+        "ayah_to": null,
+        "arabic": "وَٱذْكُرْ أَخَا عَادٍ إِذْ أَنذَرَ قَوْمَهُۥ بِٱلْأَحْقَافِ وَقَدْ خَلَتِ ٱلنُّذُرُ مِنۢ بَيْنِ يَدَيْهِ وَمِنْ خَلْفِهِۦٓ أَلَّا تَعْبُدُوٓا۟ إِلَّا ٱللَّهَ إِنِّىٓ أَخَافُ عَلَيْكُمْ عَذَابَ يَوْمٍ عَظِيمٍ ۝٢١",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "Od(qavmi)ning birodarini eslang: u Ahqofda qavmini ogohlantirdi — undan oldin ham, keyin ham ogohlantiruvchilar o'tgan: «Allohdan boshqaga ibodat qilmanglar. Albatta, men sizlarga ulug' kunning azobi kelishidan qo'rqaman».",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Ahqofda ogohlantirish",
+        "verified": true
+      },
+      {
+        "surah": 46,
+        "surah_name": "Ahqof",
+        "ayah_from": 24,
+        "ayah_to": 25,
+        "arabic": "فَلَمَّا رَأَوْهُ عَارِضًا مُّسْتَقْبِلَ أَوْدِيَتِهِمْ قَالُوا۟ هَٰذَا عَارِضٌ مُّمْطِرُنَا بَلْ هُوَ مَا ٱسْتَعْجَلْتُم بِهِۦ رِيحٌ فِيهَا عَذَابٌ أَلِيمٌ ۝٢٤ تُدَمِّرُ كُلَّ شَىْءٍۭ بِأَمْرِ رَبِّهَا فَأَصْبَحُوا۟ لَا يُرَىٰٓ إِلَّا مَسَٰكِنُهُمْ كَذَٰلِكَ نَجْزِى ٱلْقَوْمَ ٱلْمُجْرِمِينَ ۝٢٥",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "Uni o'z vodiylariga qarab kelayotgan bulut holida ko'rganlarida: «Bu bizga yomg'ir yog'diruvchi bulut», dedilar. Yo'q, u sizlar shoshtirgan narsa — ichida alamli azob bo'lgan shamoldir. U Robbisining amri bilan hamma narsani vayron qiladi. Bas, ular shunday holga keldilarki, maskanlaridan boshqa hech narsa ko'rinmay qoldi. Jinoyatchi qavmni Biz shunday jazolaymiz.",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Bulut ko'rinishidagi azob",
+        "verified": true
+      },
+      {
+        "surah": 69,
+        "surah_name": "Hoqqa",
+        "ayah_from": 6,
+        "ayah_to": 8,
+        "arabic": "وَأَمَّا عَادٌ فَأُهْلِكُوا۟ بِرِيحٍ صَرْصَرٍ عَاتِيَةٍ ۝٦ سَخَّرَهَا عَلَيْهِمْ سَبْعَ لَيَالٍ وَثَمَٰنِيَةَ أَيَّامٍ حُسُومًا فَتَرَى ٱلْقَوْمَ فِيهَا صَرْعَىٰ كَأَنَّهُمْ أَعْجَازُ نَخْلٍ خَاوِيَةٍ ۝٧ فَهَلْ تَرَىٰ لَهُم مِّنۢ بَاقِيَةٍ ۝٨",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "Od esa qattiq, sovuq va haddan oshgan shamol bilan halok qilindi. (Alloh) uni ularga yetti kecha va sakkiz kun uzluksiz musallat qildi. Qavmni unda ichi bo'sh xurmo to'nkalaridek yiqilib yotgan holda ko'rasan. Ulardan birorta qolganini ko'ryapsanmi?",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Halokat",
+        "verified": true
+      }
+    ],
+    "hadiths": [
+      {
+        "text": "Men sabo (sharqdan esadigan) shamol bilan nusrat berildim, Od esa dabur (g'arbdan esadigan) shamol bilan halok qilindi.",
+        "arabic": null,
+        "grade": "sahih",
+        "source": {
+          "type": "hadith",
+          "collection": "Buxoriy",
+          "book": "Kitob al-istisqo; Kitob bad' al-xalq; Kitob al-mag'oziy",
+          "chapter": null,
+          "number": "1035, 3205, 4105",
+          "numbering": "Muhammad Fuod Abdulboqiy",
+          "narrator": "Ibn Abbos",
+          "authenticity": {
+            "grade": "sahih",
+            "by": "Buxoriy (Sahih kitobiga kiritgan)"
+          },
+          "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+          "verified": true
+        },
+        "also_in": [
+          {
+            "type": "hadith",
+            "collection": "Muslim",
+            "book": "Kitob salot al-istisqo",
+            "chapter": null,
+            "number": "900",
+            "numbering": "Muhammad Fuod Abdulboqiy",
+            "narrator": "Ibn Abbos",
+            "authenticity": {
+              "grade": "sahih",
+              "by": "Muslim (Sahih kitobiga kiritgan)"
+            },
+            "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "Oisha (r.a.) aytadi: Payg'ambar ﷺ bulut yoki shamolni ko'rsa, yuzida (xavotir) bilinardi. Men: «Odamlar bulutni ko'rsa, yomg'ir deb xursand bo'ladi», desam, u: «Ey Oisha, unda azob bo'lmasligiga meni nima kafolatlaydi? Bir qavm shamol bilan azoblangan, bir qavm azobni ko'rib, «Bu bizga yomg'ir yog'diruvchi bulut», degan edi», dedi. (hadisning mazmuni)",
+        "arabic": null,
+        "grade": "sahih",
+        "source": {
+          "type": "hadith",
+          "collection": "Buxoriy",
+          "book": "Kitob at-tafsir (Ahqof surasi)",
+          "chapter": null,
+          "number": "4828, 4829",
+          "numbering": "Muhammad Fuod Abdulboqiy",
+          "narrator": "Oisha",
+          "authenticity": {
+            "grade": "sahih",
+            "by": "Buxoriy (Sahih kitobiga kiritgan)"
+          },
+          "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+          "verified": true
+        },
+        "also_in": [
+          {
+            "type": "hadith",
+            "collection": "Muslim",
+            "book": "Kitob salot al-istisqo",
+            "chapter": null,
+            "number": "899",
+            "numbering": "Muhammad Fuod Abdulboqiy",
+            "narrator": "Oisha",
+            "authenticity": {
+              "grade": "sahih",
+              "by": "Muslim (Sahih kitobiga kiritgan)"
+            },
+            "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+            "verified": true
+          }
+        ]
+      }
+    ],
+    "lessons": [
+      {
+        "text": "Kuch va farovonlik Allohning azobidan saqlay olmaydi.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 41,
+            "ayah_from": 15,
+            "ayah_to": 16,
+            "ref": "Fussilat surasi, 15–16",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "Istig'for kuch va baraka sababi.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 11,
+            "ayah_from": 52,
+            "ayah_to": null,
+            "ref": "Hud surasi, 52",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "Haq yo'ldagi da'vatchi Allohga tavakkul qiladi va odamlarning ko'pligidan qo'rqmaydi.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 11,
+            "ayah_from": 55,
+            "ayah_to": 56,
+            "ref": "Hud surasi, 55–56",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "Ko'rinishdagi ne'mat ichida azob bo'lishi mumkin; Allohning oyatlari oldida beparvo bo'lmaslik kerak.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 46,
+            "ayah_from": 24,
+            "ayah_to": null,
+            "ref": "Ahqof surasi, 24",
+            "verified": true
+          }
+        ]
+      }
+    ],
+    "disputed": [
+      {
+        "text": "Iram — shahar nomimi yoki qabila (bobokalon) nomimi — ixtilofli.",
+        "grade": "ixtilofli",
+        "sources": [
+          {
+            "type": "tafsir",
+            "work": "Tafsir al-Qur'on al-Azim",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": "Fajr: 7",
+            "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Fajr: 7 oyat tafsiri",
+            "verified": false
+          },
+          {
+            "type": "tafsir",
+            "work": "Jome' al-bayon",
+            "author": "Tabariy",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": "Fajr: 7",
+            "ref": "Tabariy, «Jome' al-bayon», Fajr: 7 oyat tafsiri",
+            "verified": false
+          }
+        ]
+      },
+      {
+        "text": "Od qavmining bo'ylari g'oyat baland bo'lgani haqidagi aniq o'lchamlar isroiliyyotdan.",
+        "grade": "isroiliyyot",
+        "sources": [
+          {
+            "type": "tafsir",
+            "work": "Tafsir al-Qur'on al-Azim",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": "Fajr: 7",
+            "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Fajr: 7 oyat tafsiri",
+            "verified": false
+          }
+        ]
+      },
+      {
+        "text": "Hudning qabri Hadramavtda yoki Makkada degan turli qavllar bor.",
+        "grade": "ixtilofli",
+        "sources": [
+          {
+            "type": "tarix",
+            "work": "Qisas al-anbiyo",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": null,
+            "ref": "Ibn Kasir, «Qisas al-anbiyo», Hud qissasi",
+            "verified": false
+          }
+        ]
+      },
+      {
+        "text": "«To'rt arab payg'ambari: Hud, Solih, Shuayb va sening payg'ambaring» degan Abu Zarr rivoyati Ibn Hibbonda keladi; sanadi tanqid qilingan.",
+        "grade": "zaif",
+        "sources": [
+          {
+            "type": "hadith",
+            "collection": "Boshqa",
+            "book": null,
+            "chapter": null,
+            "number": null,
+            "numbering": "[Manba tekshirilishi kerak]",
+            "narrator": "Abu Zarr",
+            "authenticity": {
+              "grade": "noma'lum",
+              "by": "[Manba tekshirilishi kerak]"
+            },
+            "ref": "[Manba tekshirilishi kerak]",
+            "verified": false,
+            "collection_other": "Ibn Hibbon, Sahih"
+          }
+        ]
+      }
+    ],
+    "bibliography": [
+      {
+        "key": "tanzil-uthmani",
+        "title": "Qur'oni Karim, Usmoniy matn (Tanzil Project, v1.1)",
+        "author": "Tanzil Project",
+        "edition": "tanzil.net, CC BY 3.0"
+      },
+      {
+        "key": "anbiyolar-draft",
+        "title": "O'zbekcha ma'no tarjimasi — loyiha ishchi tarjimasi (mutaxassis tekshiruvi talab qilinadi)"
+      },
+      {
+        "key": "bukhari",
+        "title": "Al-Jome' as-sahih",
+        "author": "Imom Buxoriy"
+      },
+      {
+        "key": "muslim",
+        "title": "Al-Musnad as-sahih",
+        "author": "Imom Muslim"
+      },
+      {
+        "key": "ibn-hibban",
+        "title": "Sahih",
+        "author": "Ibn Hibbon"
+      },
+      {
+        "key": "ibn-kathir-tafsir",
+        "title": "Tafsir al-Qur'on al-Azim",
+        "author": "Ibn Kasir"
+      },
+      {
+        "key": "tabari",
+        "title": "Jome' al-bayon an ta'vil oy al-Qur'on",
+        "author": "Ibn Jarir Tabariy"
+      },
+      {
+        "key": "qurtubi",
+        "title": "Al-Jome' li ahkom al-Qur'on",
+        "author": "Qurtubiy"
+      },
+      {
+        "key": "ibn-kathir-qisas",
+        "title": "Qisas al-anbiyo",
+        "author": "Ibn Kasir"
+      }
+    ]
+  }
+}

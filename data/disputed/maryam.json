@@ -1,0 +1,312 @@
+{
+  "id": "maryam",
+  "name": {
+    "uz": "Maryam",
+    "ar": "مريم"
+  },
+  "status": "draft",
+  "summary": [
+    {
+      "text": "Alloh uni tanladi, pokladi va olamlar ayollari uzra afzal qildi; farishtalar unga xitob qildi.",
+      "grade": "quran",
+      "sources": [
+        {
+          "type": "quran",
+          "surah": 3,
+          "ayah_from": 42,
+          "ayah_to": null,
+          "ref": "Oli Imron surasi, 42",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "text": "«Siddiqa» (o'ta rostgo'y ayol) deb sifatlangan.",
+      "grade": "quran",
+      "sources": [
+        {
+          "type": "quran",
+          "surah": 5,
+          "ayah_from": 75,
+          "ayah_to": null,
+          "ref": "Moida surasi, 75",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "text": "Mo'minlar uchun misol qilingan: Robbisining so'zlari va kitoblarini tasdiqladi va itoatkorlardan edi.",
+      "grade": "quran",
+      "sources": [
+        {
+          "type": "quran",
+          "surah": 66,
+          "ayah_from": 12,
+          "ayah_to": null,
+          "ref": "Tahrim surasi, 12",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "text": "Qur'onda nomi bilan zikr qilingan yagona ayol; uning nomi bilan sura atalgan.",
+      "grade": "quran",
+      "sources": [
+        {
+          "type": "quran",
+          "surah": 19,
+          "ayah_from": 16,
+          "ayah_to": null,
+          "ref": "Maryam surasi, 16",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "question": "Maryam payg'ambar (nabiya) bo'lganmi? Payg'ambarlik faqat erkaklarga xosmi?",
+  "views": [
+    {
+      "position": "Payg'ambar emas, balki siddiqa — payg'ambarlik erkaklarga xos",
+      "held_by": [
+        "Jumhur ulamolar",
+        "[Manba tekshirilishi kerak]"
+      ],
+      "grade": "ixtilofli",
+      "sources": [
+        {
+          "type": "quran",
+          "surah": 12,
+          "ayah_from": 109,
+          "ayah_to": null,
+          "ref": "Yusuf surasi, 109",
+          "verified": true
+        },
+        {
+          "type": "quran",
+          "surah": 16,
+          "ayah_from": 43,
+          "ayah_to": null,
+          "ref": "Nahl surasi, 43",
+          "verified": true
+        },
+        {
+          "type": "quran",
+          "surah": 5,
+          "ayah_from": 75,
+          "ayah_to": null,
+          "ref": "Moida surasi, 75",
+          "verified": true
+        },
+        {
+          "type": "tafsir",
+          "work": "Tafsir al-Qur'on al-Azim",
+          "author": "Ibn Kasir",
+          "edition": null,
+          "volume": null,
+          "page": null,
+          "on_ayah": "Oli Imron: 42",
+          "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Oli Imron: 42 oyat tafsiri",
+          "verified": false
+        }
+      ],
+      "evidence": "«Sendan oldin ham faqat erkaklarni yubordik» (12:109, 16:43); 5:75 da u «siddiqa» deyilgan, payg'ambar deyilmagan.",
+      "needs_source": true
+    },
+    {
+      "position": "Nabiya bo'lgan — farishtalar unga Allohdan xabar keltirgan",
+      "held_by": [
+        "Ibn Hazm, Qurtubiy, Ash'ariydan rivoyat qilingan",
+        "[Manba tekshirilishi kerak]"
+      ],
+      "grade": "ixtilofli",
+      "sources": [
+        {
+          "type": "quran",
+          "surah": 3,
+          "ayah_from": 42,
+          "ayah_to": null,
+          "ref": "Oli Imron surasi, 42",
+          "verified": true
+        },
+        {
+          "type": "tafsir",
+          "work": "Al-Jome' li ahkom al-Qur'on",
+          "author": "Qurtubiy",
+          "edition": null,
+          "volume": null,
+          "page": null,
+          "on_ayah": "Oli Imron: 42",
+          "ref": "Qurtubiy, «Al-Jome' li ahkom al-Qur'on», Oli Imron: 42 oyat tafsiri",
+          "verified": false
+        }
+      ],
+      "evidence": "Farishtalarning xitobi vahiy turidir; oyatlar faqat «rasul» bo'lishni erkaklarga xoslaydi, «nabiy»ni emas.",
+      "needs_source": true
+    }
+  ],
+  "ayat": [
+    {
+      "surah": 3,
+      "surah_name": "Oli Imron",
+      "ayah_from": 42,
+      "ayah_to": 43,
+      "arabic": "وَإِذْ قَالَتِ ٱلْمَلَٰٓئِكَةُ يَٰمَرْيَمُ إِنَّ ٱللَّهَ ٱصْطَفَىٰكِ وَطَهَّرَكِ وَٱصْطَفَىٰكِ عَلَىٰ نِسَآءِ ٱلْعَٰلَمِينَ ۝٤٢ يَٰمَرْيَمُ ٱقْنُتِى لِرَبِّكِ وَٱسْجُدِى وَٱرْكَعِى مَعَ ٱلرَّٰكِعِينَ ۝٤٣",
+      "arabic_source": "tanzil-uthmani",
+      "translation": "Eslang, farishtalar dedilar: «Ey Maryam, albatta Alloh seni tanladi, pokladi va olamlar ayollari uzra tanladi. Ey Maryam, Robbingga itoat qil, sajda qil va ruku' qiluvchilar bilan ruku' qil».",
+      "translation_source": "anbiyolar-draft",
+      "topic": "Tanlangan ayol",
+      "verified": true
+    },
+    {
+      "surah": 66,
+      "surah_name": "Tahrim",
+      "ayah_from": 12,
+      "ayah_to": null,
+      "arabic": "وَمَرْيَمَ ٱبْنَتَ عِمْرَٰنَ ٱلَّتِىٓ أَحْصَنَتْ فَرْجَهَا فَنَفَخْنَا فِيهِ مِن رُّوحِنَا وَصَدَّقَتْ بِكَلِمَٰتِ رَبِّهَا وَكُتُبِهِۦ وَكَانَتْ مِنَ ٱلْقَٰنِتِينَ ۝١٢",
+      "arabic_source": "tanzil-uthmani",
+      "translation": "Va farjini pok saqlagan Imron qizi Maryamni (misol qildi). Unga ruhimizdan pufladik. U Robbisining so'zlari va kitoblarini tasdiqladi va itoatkorlardan edi.",
+      "translation_source": "anbiyolar-draft",
+      "topic": "Mo'minlar uchun misol",
+      "verified": true
+    },
+    {
+      "surah": 5,
+      "surah_name": "Moida",
+      "ayah_from": 75,
+      "ayah_to": null,
+      "arabic": "مَّا ٱلْمَسِيحُ ٱبْنُ مَرْيَمَ إِلَّا رَسُولٌ قَدْ خَلَتْ مِن قَبْلِهِ ٱلرُّسُلُ وَأُمُّهُۥ صِدِّيقَةٌ كَانَا يَأْكُلَانِ ٱلطَّعَامَ ٱنظُرْ كَيْفَ نُبَيِّنُ لَهُمُ ٱلْـَٔايَٰتِ ثُمَّ ٱنظُرْ أَنَّىٰ يُؤْفَكُونَ ۝٧٥",
+      "arabic_source": "tanzil-uthmani",
+      "translation": "Maryam o'g'li Masih faqat bir rasuldir — undan oldin ham rasullar o'tgan. Onasi esa siddiqadir. Ikkalasi taom yer edilar. Qara, ularga oyatlarni qanday bayon qilyapmiz, so'ng qara, qanday burilib ketyaptilar!",
+      "translation_source": "anbiyolar-draft",
+      "topic": "Siddiqa",
+      "verified": true
+    }
+  ],
+  "hadiths": [
+    {
+      "text": "Erkaklardan ko'pchilik kamolga yetdi, ayollardan esa faqat Imron qizi Maryam va Fir'avnning xotini Osiya kamolga yetdi. Oishaning ayollardan afzalligi esa sarid (taom)ning boshqa taomlardan afzalligi kabidir.",
+      "arabic": null,
+      "grade": "sahih",
+      "source": {
+        "type": "hadith",
+        "collection": "Buxoriy",
+        "book": "Kitob ahodis al-anbiyo",
+        "chapter": null,
+        "number": "3411",
+        "numbering": "Muhammad Fuod Abdulboqiy",
+        "narrator": "Abu Muso al-Ash'ariy",
+        "authenticity": {
+          "grade": "sahih",
+          "by": "Buxoriy (Sahih kitobiga kiritgan)"
+        },
+        "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+        "verified": true
+      },
+      "also_in": [
+        {
+          "type": "hadith",
+          "collection": "Muslim",
+          "book": "Kitob fazoil as-sahoba",
+          "chapter": null,
+          "number": "2431",
+          "numbering": "Muhammad Fuod Abdulboqiy",
+          "narrator": "Abu Muso al-Ash'ariy",
+          "authenticity": {
+            "grade": "sahih",
+            "by": "Muslim (Sahih kitobiga kiritgan)"
+          },
+          "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "text": "(O'z davri) ayollarining eng yaxshisi Imron qizi Maryam, (bu ummat) ayollarining eng yaxshisi Xadicha.",
+      "arabic": null,
+      "grade": "sahih",
+      "source": {
+        "type": "hadith",
+        "collection": "Buxoriy",
+        "book": "Kitob ahodis al-anbiyo",
+        "chapter": null,
+        "number": "3432",
+        "numbering": "Muhammad Fuod Abdulboqiy",
+        "narrator": "Ali ibn Abu Tolib",
+        "authenticity": {
+          "grade": "sahih",
+          "by": "Buxoriy (Sahih kitobiga kiritgan)"
+        },
+        "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+        "verified": true
+      },
+      "also_in": [
+        {
+          "type": "hadith",
+          "collection": "Muslim",
+          "book": "Kitob fazoil as-sahoba",
+          "chapter": null,
+          "number": "2430",
+          "numbering": "Muhammad Fuod Abdulboqiy",
+          "narrator": "Ali ibn Abu Tolib",
+          "authenticity": {
+            "grade": "sahih",
+            "by": "Muslim (Sahih kitobiga kiritgan)"
+          },
+          "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "weak_reports": [
+    {
+      "text": "Maryamning Yusuf ismli duradgorga unashtirilgani haqidagi ma'lumot ahli kitob manbalaridan.",
+      "grade": "isroiliyyot",
+      "sources": [
+        {
+          "type": "tafsir",
+          "work": "Tafsir al-Qur'on al-Azim",
+          "author": "Ibn Kasir",
+          "edition": null,
+          "volume": null,
+          "page": null,
+          "on_ayah": "Maryam: 22",
+          "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Maryam: 22 oyat tafsiri",
+          "verified": false
+        }
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "key": "tanzil-uthmani",
+      "title": "Qur'oni Karim, Usmoniy matn (Tanzil Project, v1.1)",
+      "author": "Tanzil Project",
+      "edition": "tanzil.net, CC BY 3.0"
+    },
+    {
+      "key": "anbiyolar-draft",
+      "title": "O'zbekcha ma'no tarjimasi — loyiha ishchi tarjimasi (mutaxassis tekshiruvi talab qilinadi)"
+    },
+    {
+      "key": "bukhari",
+      "title": "Al-Jome' as-sahih",
+      "author": "Imom Buxoriy"
+    },
+    {
+      "key": "muslim",
+      "title": "Al-Musnad as-sahih",
+      "author": "Imom Muslim"
+    },
+    {
+      "key": "ibn-kathir-tafsir",
+      "title": "Tafsir al-Qur'on al-Azim",
+      "author": "Ibn Kasir"
+    },
+    {
+      "key": "qurtubi",
+      "title": "Al-Jome' li ahkom al-Qur'on",
+      "author": "Qurtubiy"
+    }
+  ]
+}

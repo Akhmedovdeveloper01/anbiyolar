@@ -1,0 +1,761 @@
+{
+  "version": 1,
+  "filters": {
+    "ulul_azm": {
+      "text": "\"Ulul-azm\" iborasi Ahqof surasida keladi. Ko'pchilik ulamolar ularni Ahzob 7 va Shuro 13 oyatlarida birga zikr qilingan besh payg'ambar — Nuh, Ibrohim, Muso, Iso va Muhammad ﷺ deb bilgan; boshqa qavllar ham bor (kirish bo'limida batafsil).",
+      "grade": "ixtilofli",
+      "sources": [
+        {
+          "type": "quran",
+          "surah": 46,
+          "ayah_from": 35,
+          "ayah_to": null,
+          "ref": "Ahqof surasi, 35",
+          "verified": true
+        },
+        {
+          "type": "quran",
+          "surah": 33,
+          "ayah_from": 7,
+          "ayah_to": null,
+          "ref": "Ahzob surasi, 7",
+          "verified": true
+        },
+        {
+          "type": "quran",
+          "surah": 42,
+          "ayah_from": 13,
+          "ayah_to": null,
+          "ref": "Shuro surasi, 13",
+          "verified": true
+        }
+      ]
+    },
+    "books": {
+      "text": "Filtrda faqat Qur'onda nomi bilan zikr qilingan kitob va sahifalar hisobga olinadi.",
+      "grade": "quran",
+      "sources": [
+        {
+          "type": "quran",
+          "surah": 87,
+          "ayah_from": 18,
+          "ayah_to": 19,
+          "ref": "A'lo surasi, 18–19",
+          "verified": true
+        },
+        {
+          "type": "quran",
+          "surah": 4,
+          "ayah_from": 163,
+          "ayah_to": null,
+          "ref": "Niso surasi, 163",
+          "verified": true
+        }
+      ]
+    }
+  },
+  "books": {
+    "suhuf": {
+      "uz": "Sahifalar (Suhuf)",
+      "ar": "صحف",
+      "basis": {
+        "text": "Ibrohim va Musoga sahifalar berilgani.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 87,
+            "ayah_from": 18,
+            "ayah_to": 19,
+            "ref": "A'lo surasi, 18–19",
+            "verified": true
+          },
+          {
+            "type": "quran",
+            "surah": 53,
+            "ayah_from": 36,
+            "ayah_to": 37,
+            "ref": "Najm surasi, 36–37",
+            "verified": true
+          }
+        ]
+      }
+    },
+    "tavrot": {
+      "uz": "Tavrot",
+      "ar": "التوراة",
+      "basis": {
+        "text": "Musoga kitob (Tavrot) berilgani.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 17,
+            "ayah_from": 2,
+            "ayah_to": null,
+            "ref": "Isro surasi, 2",
+            "verified": true
+          },
+          {
+            "type": "quran",
+            "surah": 5,
+            "ayah_from": 44,
+            "ayah_to": null,
+            "ref": "Moida surasi, 44",
+            "verified": true
+          }
+        ]
+      }
+    },
+    "zabur": {
+      "uz": "Zabur",
+      "ar": "الزبور",
+      "basis": {
+        "text": "Dovudga Zabur berilgani.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 4,
+            "ayah_from": 163,
+            "ayah_to": null,
+            "ref": "Niso surasi, 163",
+            "verified": true
+          },
+          {
+            "type": "quran",
+            "surah": 17,
+            "ayah_from": 55,
+            "ayah_to": null,
+            "ref": "Isro surasi, 55",
+            "verified": true
+          }
+        ]
+      }
+    },
+    "injil": {
+      "uz": "Injil",
+      "ar": "الإنجيل",
+      "basis": {
+        "text": "Isoga Injil berilgani.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 5,
+            "ayah_from": 46,
+            "ayah_to": null,
+            "ref": "Moida surasi, 46",
+            "verified": true
+          },
+          {
+            "type": "quran",
+            "surah": 57,
+            "ayah_from": 27,
+            "ayah_to": null,
+            "ref": "Hadid surasi, 27",
+            "verified": true
+          }
+        ]
+      }
+    },
+    "quran": {
+      "uz": "Qur'oni Karim",
+      "ar": "القرآن",
+      "basis": {
+        "text": "Qur'on Muhammad ﷺ ga nozil qilingani.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 47,
+            "ayah_from": 2,
+            "ayah_to": null,
+            "ref": "Muhammad surasi, 2",
+            "verified": true
+          }
+        ]
+      }
+    }
+  },
+  "entries": [
+    {
+      "id": "odam",
+      "category": "prophet",
+      "order": 1,
+      "order_disputed": false,
+      "name": {
+        "uz": "Odam",
+        "ar": "آدم"
+      },
+      "honorific": "alayhissalom",
+      "ulul_azm": false,
+      "books": [],
+      "region_ids": [],
+      "file": "prophets/odam.json",
+      "status": "draft"
+    },
+    {
+      "id": "idris",
+      "category": "prophet",
+      "order": 2,
+      "order_disputed": true,
+      "name": {
+        "uz": "Idris",
+        "ar": "إدريس"
+      },
+      "honorific": "alayhissalom",
+      "ulul_azm": false,
+      "books": [],
+      "region_ids": [],
+      "file": "prophets/idris.json",
+      "status": "draft",
+      "order_note": {
+        "text": "Idrisning Nuhdan oldin yashagani ko'pchilik tarixchilar qavli; ayrim rivoyatlarda Idris va Ilyos bir shaxs deyiladi. [Manba tekshirilishi kerak]",
+        "grade": "ixtilofli",
+        "sources": [],
+        "needs_source": true
+      }
+    },
+    {
+      "id": "nuh",
+      "category": "prophet",
+      "order": 3,
+      "order_disputed": false,
+      "name": {
+        "uz": "Nuh",
+        "ar": "نوح"
+      },
+      "honorific": "alayhissalom",
+      "ulul_azm": true,
+      "books": [],
+      "region_ids": [
+        "iroq-janubi",
+        "judi"
+      ],
+      "file": "prophets/nuh.json",
+      "status": "draft"
+    },
+    {
+      "id": "hud",
+      "category": "prophet",
+      "order": 4,
+      "order_disputed": false,
+      "name": {
+        "uz": "Hud",
+        "ar": "هود"
+      },
+      "honorific": "alayhissalom",
+      "ulul_azm": false,
+      "books": [],
+      "region_ids": [
+        "ahqof"
+      ],
+      "file": "prophets/hud.json",
+      "status": "draft"
+    },
+    {
+      "id": "solih",
+      "category": "prophet",
+      "order": 5,
+      "order_disputed": false,
+      "name": {
+        "uz": "Solih",
+        "ar": "صالح"
+      },
+      "honorific": "alayhissalom",
+      "ulul_azm": false,
+      "books": [],
+      "region_ids": [
+        "hijr"
+      ],
+      "file": "prophets/solih.json",
+      "status": "draft"
+    },
+    {
+      "id": "ibrohim",
+      "category": "prophet",
+      "order": 6,
+      "order_disputed": false,
+      "name": {
+        "uz": "Ibrohim",
+        "ar": "إبراهيم"
+      },
+      "honorific": "alayhissalom",
+      "ulul_azm": true,
+      "books": [
+        "suhuf"
+      ],
+      "region_ids": [
+        "iroq-janubi",
+        "shom",
+        "makka"
+      ],
+      "file": "prophets/ibrohim.json",
+      "status": "draft"
+    },
+    {
+      "id": "lut",
+      "category": "prophet",
+      "order": 7,
+      "order_disputed": false,
+      "name": {
+        "uz": "Lut",
+        "ar": "لوط"
+      },
+      "honorific": "alayhissalom",
+      "ulul_azm": false,
+      "books": [],
+      "region_ids": [
+        "olik-dengiz"
+      ],
+      "file": "prophets/lut.json",
+      "status": "draft"
+    },
+    {
+      "id": "ismoil",
+      "category": "prophet",
+      "order": 8,
+      "order_disputed": false,
+      "name": {
+        "uz": "Ismoil",
+        "ar": "إسماعيل"
+      },
+      "honorific": "alayhissalom",
+      "ulul_azm": false,
+      "books": [],
+      "region_ids": [
+        "makka"
+      ],
+      "file": "prophets/ismoil.json",
+      "status": "draft"
+    },
+    {
+      "id": "ishoq",
+      "category": "prophet",
+      "order": 9,
+      "order_disputed": false,
+      "name": {
+        "uz": "Ishoq",
+        "ar": "إسحاق"
+      },
+      "honorific": "alayhissalom",
+      "ulul_azm": false,
+      "books": [],
+      "region_ids": [
+        "shom"
+      ],
+      "file": "prophets/ishoq.json",
+      "status": "draft"
+    },
+    {
+      "id": "yaqub",
+      "category": "prophet",
+      "order": 10,
+      "order_disputed": false,
+      "name": {
+        "uz": "Ya'qub",
+        "ar": "يعقوب"
+      },
+      "honorific": "alayhissalom",
+      "ulul_azm": false,
+      "books": [],
+      "region_ids": [
+        "shom",
+        "misr"
+      ],
+      "file": "prophets/yaqub.json",
+      "status": "draft"
+    },
+    {
+      "id": "yusuf",
+      "category": "prophet",
+      "order": 11,
+      "order_disputed": false,
+      "name": {
+        "uz": "Yusuf",
+        "ar": "يوسف"
+      },
+      "honorific": "alayhissalom",
+      "ulul_azm": false,
+      "books": [],
+      "region_ids": [
+        "shom",
+        "misr"
+      ],
+      "file": "prophets/yusuf.json",
+      "status": "draft"
+    },
+    {
+      "id": "ayyub",
+      "category": "prophet",
+      "order": 12,
+      "order_disputed": true,
+      "name": {
+        "uz": "Ayyub",
+        "ar": "أيوب"
+      },
+      "honorific": "alayhissalom",
+      "ulul_azm": false,
+      "books": [],
+      "region_ids": [],
+      "file": "prophets/ayyub.json",
+      "status": "draft",
+      "order_note": {
+        "text": "Ayyubning davri manbalarda turlicha: Yusufdan keyin va Musodan oldin deyilgan qavl bor, boshqa qavllar ham mavjud. [Manba tekshirilishi kerak]",
+        "grade": "ixtilofli",
+        "sources": [],
+        "needs_source": true
+      }
+    },
+    {
+      "id": "shuayb",
+      "category": "prophet",
+      "order": 13,
+      "order_disputed": true,
+      "name": {
+        "uz": "Shuayb",
+        "ar": "شعيب"
+      },
+      "honorific": "alayhissalom",
+      "ulul_azm": false,
+      "books": [],
+      "region_ids": [
+        "madyan"
+      ],
+      "file": "prophets/shuayb.json",
+      "status": "draft",
+      "order_note": {
+        "text": "Shuaybning o'rni (Ismoil–Yusuf avlodlariga nisbatan, Musodan oldin) manbalarda turlicha. [Manba tekshirilishi kerak]",
+        "grade": "ixtilofli",
+        "sources": [],
+        "needs_source": true
+      }
+    },
+    {
+      "id": "muso",
+      "category": "prophet",
+      "order": 14,
+      "order_disputed": false,
+      "name": {
+        "uz": "Muso",
+        "ar": "موسى"
+      },
+      "honorific": "alayhissalom",
+      "ulul_azm": true,
+      "books": [
+        "suhuf",
+        "tavrot"
+      ],
+      "region_ids": [
+        "misr",
+        "madyan",
+        "sinay"
+      ],
+      "file": "prophets/muso.json",
+      "status": "draft"
+    },
+    {
+      "id": "horun",
+      "category": "prophet",
+      "order": 15,
+      "order_disputed": false,
+      "name": {
+        "uz": "Horun",
+        "ar": "هارون"
+      },
+      "honorific": "alayhissalom",
+      "ulul_azm": false,
+      "books": [],
+      "region_ids": [
+        "misr",
+        "sinay"
+      ],
+      "file": "prophets/horun.json",
+      "status": "draft"
+    },
+    {
+      "id": "zulkifl",
+      "category": "prophet",
+      "order": 16,
+      "order_disputed": true,
+      "name": {
+        "uz": "Zulkifl",
+        "ar": "ذو الكفل"
+      },
+      "honorific": "alayhissalom",
+      "ulul_azm": false,
+      "books": [],
+      "region_ids": [],
+      "file": "prophets/zulkifl.json",
+      "status": "draft",
+      "order_note": {
+        "text": "Zulkiflning davri ham, kimligi ham manbalarda turlicha. [Manba tekshirilishi kerak]",
+        "grade": "ixtilofli",
+        "sources": [],
+        "needs_source": true
+      }
+    },
+    {
+      "id": "dovud",
+      "category": "prophet",
+      "order": 17,
+      "order_disputed": false,
+      "name": {
+        "uz": "Dovud",
+        "ar": "داود"
+      },
+      "honorific": "alayhissalom",
+      "ulul_azm": false,
+      "books": [
+        "zabur"
+      ],
+      "region_ids": [
+        "quds"
+      ],
+      "file": "prophets/dovud.json",
+      "status": "draft"
+    },
+    {
+      "id": "sulaymon",
+      "category": "prophet",
+      "order": 18,
+      "order_disputed": false,
+      "name": {
+        "uz": "Sulaymon",
+        "ar": "سليمان"
+      },
+      "honorific": "alayhissalom",
+      "ulul_azm": false,
+      "books": [],
+      "region_ids": [
+        "quds",
+        "saba"
+      ],
+      "file": "prophets/sulaymon.json",
+      "status": "draft"
+    },
+    {
+      "id": "ilyos",
+      "category": "prophet",
+      "order": 19,
+      "order_disputed": true,
+      "name": {
+        "uz": "Ilyos",
+        "ar": "إلياس"
+      },
+      "honorific": "alayhissalom",
+      "ulul_azm": false,
+      "books": [],
+      "region_ids": [
+        "shom"
+      ],
+      "file": "prophets/ilyos.json",
+      "status": "draft",
+      "order_note": {
+        "text": "Ilyosning davri (Sulaymondan keyin) taxminiy; Idris bilan bir shaxs degan qavl ham bor. [Manba tekshirilishi kerak]",
+        "grade": "ixtilofli",
+        "sources": [],
+        "needs_source": true
+      }
+    },
+    {
+      "id": "alyasa",
+      "category": "prophet",
+      "order": 20,
+      "order_disputed": true,
+      "name": {
+        "uz": "Alyasa'",
+        "ar": "اليسع"
+      },
+      "honorific": "alayhissalom",
+      "ulul_azm": false,
+      "books": [],
+      "region_ids": [],
+      "file": "prophets/alyasa.json",
+      "status": "draft",
+      "order_note": {
+        "text": "Alyasa' Ilyosdan keyin kelgani haqidagi qavl tarix kitoblariga tayanadi. [Manba tekshirilishi kerak]",
+        "grade": "ixtilofli",
+        "sources": [],
+        "needs_source": true
+      }
+    },
+    {
+      "id": "yunus",
+      "category": "prophet",
+      "order": 21,
+      "order_disputed": true,
+      "name": {
+        "uz": "Yunus",
+        "ar": "يونس"
+      },
+      "honorific": "alayhissalom",
+      "ulul_azm": false,
+      "books": [],
+      "region_ids": [
+        "naynavo"
+      ],
+      "file": "prophets/yunus.json",
+      "status": "draft",
+      "order_note": {
+        "text": "Yunusning boshqa Bani Isroil payg'ambarlariga nisbatan o'rni manbalarda turlicha. [Manba tekshirilishi kerak]",
+        "grade": "ixtilofli",
+        "sources": [],
+        "needs_source": true
+      }
+    },
+    {
+      "id": "zakariyo",
+      "category": "prophet",
+      "order": 22,
+      "order_disputed": false,
+      "name": {
+        "uz": "Zakariyo",
+        "ar": "زكريا"
+      },
+      "honorific": "alayhissalom",
+      "ulul_azm": false,
+      "books": [],
+      "region_ids": [
+        "quds"
+      ],
+      "file": "prophets/zakariyo.json",
+      "status": "draft"
+    },
+    {
+      "id": "yahyo",
+      "category": "prophet",
+      "order": 23,
+      "order_disputed": false,
+      "name": {
+        "uz": "Yahyo",
+        "ar": "يحيى"
+      },
+      "honorific": "alayhissalom",
+      "ulul_azm": false,
+      "books": [],
+      "region_ids": [
+        "quds"
+      ],
+      "file": "prophets/yahyo.json",
+      "status": "draft"
+    },
+    {
+      "id": "iso",
+      "category": "prophet",
+      "order": 24,
+      "order_disputed": false,
+      "name": {
+        "uz": "Iso",
+        "ar": "عيسى"
+      },
+      "honorific": "alayhissalom",
+      "ulul_azm": true,
+      "books": [
+        "injil"
+      ],
+      "region_ids": [
+        "quds"
+      ],
+      "file": "prophets/iso.json",
+      "status": "draft"
+    },
+    {
+      "id": "muhammad",
+      "category": "prophet",
+      "order": 25,
+      "order_disputed": false,
+      "name": {
+        "uz": "Muhammad",
+        "ar": "محمد"
+      },
+      "honorific": "sollallohu alayhi vasallam",
+      "ulul_azm": true,
+      "books": [
+        "quran"
+      ],
+      "region_ids": [
+        "makka",
+        "madina"
+      ],
+      "file": "prophets/muhammad.json",
+      "status": "draft"
+    },
+    {
+      "id": "xizr",
+      "category": "disputed",
+      "order": null,
+      "name": {
+        "uz": "Xizr",
+        "ar": "الخضر"
+      },
+      "honorific": "",
+      "ulul_azm": false,
+      "books": [],
+      "region_ids": [],
+      "file": "disputed/xizr.json",
+      "status": "draft"
+    },
+    {
+      "id": "zulqarnayn",
+      "category": "disputed",
+      "order": null,
+      "name": {
+        "uz": "Zulqarnayn",
+        "ar": "ذو القرنين"
+      },
+      "honorific": "",
+      "ulul_azm": false,
+      "books": [],
+      "region_ids": [],
+      "file": "disputed/zulqarnayn.json",
+      "status": "draft"
+    },
+    {
+      "id": "luqmon",
+      "category": "disputed",
+      "order": null,
+      "name": {
+        "uz": "Luqmon",
+        "ar": "لقمان"
+      },
+      "honorific": "",
+      "ulul_azm": false,
+      "books": [],
+      "region_ids": [],
+      "file": "disputed/luqmon.json",
+      "status": "draft"
+    },
+    {
+      "id": "uzayr",
+      "category": "disputed",
+      "order": null,
+      "name": {
+        "uz": "Uzayr",
+        "ar": "عزير"
+      },
+      "honorific": "",
+      "ulul_azm": false,
+      "books": [],
+      "region_ids": [],
+      "file": "disputed/uzayr.json",
+      "status": "draft"
+    },
+    {
+      "id": "maryam",
+      "category": "disputed",
+      "order": null,
+      "name": {
+        "uz": "Maryam",
+        "ar": "مريم"
+      },
+      "honorific": "alayhassalom",
+      "ulul_azm": false,
+      "books": [],
+      "region_ids": [],
+      "file": "disputed/maryam.json",
+      "status": "draft"
+    }
+  ]
+}

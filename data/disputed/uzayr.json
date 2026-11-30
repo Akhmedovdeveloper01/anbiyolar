@@ -1,0 +1,190 @@
+{
+  "id": "uzayr",
+  "name": {
+    "uz": "Uzayr",
+    "ar": "عزير"
+  },
+  "status": "draft",
+  "summary": [
+    {
+      "text": "Yahudiylar «Uzayr Allohning o'g'li» deganlar; Qur'on bu so'zni rad etadi.",
+      "grade": "quran",
+      "sources": [
+        {
+          "type": "quran",
+          "surah": 9,
+          "ayah_from": 30,
+          "ayah_to": null,
+          "ref": "Tavba surasi, 30",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "question": "Uzayr payg'ambarmi? Baqara 259-oyatdagi vayrona shahar yonidan o'tgan kishi umi?",
+  "views": [
+    {
+      "position": "Payg'ambarligi noma'lum — Payg'ambar ﷺ: «Uzayr payg'ambarmi yoki yo'qmi, bilmayman», degan",
+      "held_by": [
+        "Abu Dovud rivoyati"
+      ],
+      "grade": "ixtilofli",
+      "sources": [
+        {
+          "type": "hadith",
+          "collection": "Abu Dovud",
+          "book": "Kitob as-sunna",
+          "chapter": null,
+          "number": "4674",
+          "numbering": "sunnah.com raqamlashi (hadith-api)",
+          "narrator": "Abu Hurayra",
+          "authenticity": {
+            "grade": "sahih",
+            "by": "Albony: sahih; Muhammad Muhyiddin Abdulhamid: sahih; Zubayr Ali Zay: isnodi sahih"
+          },
+          "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi; baholar hadith-api ma'lumotidan",
+          "verified": true
+        }
+      ],
+      "evidence": "Abu Dovud rivoyati; Albony sahih degan."
+    },
+    {
+      "position": "Bani Isroilning solih olimi yoki payg'ambari; Tavrotni yod bilgani tarix kitoblarida keladi",
+      "held_by": [
+        "[Manba tekshirilishi kerak]"
+      ],
+      "grade": "ixtilofli",
+      "sources": [
+        {
+          "type": "tarix",
+          "work": "Qisas al-anbiyo",
+          "author": "Ibn Kasir",
+          "edition": null,
+          "volume": null,
+          "page": null,
+          "on_ayah": null,
+          "ref": "Ibn Kasir, «Qisas al-anbiyo», Uzayr qissasi",
+          "verified": false
+        }
+      ],
+      "needs_source": true
+    }
+  ],
+  "ayat": [
+    {
+      "surah": 9,
+      "surah_name": "Tavba",
+      "ayah_from": 30,
+      "ayah_to": null,
+      "arabic": "وَقَالَتِ ٱلْيَهُودُ عُزَيْرٌ ٱبْنُ ٱللَّهِ وَقَالَتِ ٱلنَّصَٰرَى ٱلْمَسِيحُ ٱبْنُ ٱللَّهِ ذَٰلِكَ قَوْلُهُم بِأَفْوَٰهِهِمْ يُضَٰهِـُٔونَ قَوْلَ ٱلَّذِينَ كَفَرُوا۟ مِن قَبْلُ قَٰتَلَهُمُ ٱللَّهُ أَنَّىٰ يُؤْفَكُونَ ۝٣٠",
+      "arabic_source": "tanzil-uthmani",
+      "translation": "Yahudiylar: «Uzayr Allohning o'g'li», dedilar. Nasroniylar: «Masih Allohning o'g'li», dedilar. Bu ularning og'izlaridagi so'zlaridir — ilgari kofir bo'lganlarning so'ziga o'xshatadilar. Alloh ularni la'natlasin, qanday burilib ketyaptilar!",
+      "translation_source": "anbiyolar-draft",
+      "topic": "Yahudiylarning da'vosi",
+      "verified": true
+    },
+    {
+      "surah": 2,
+      "surah_name": "Baqara",
+      "ayah_from": 259,
+      "ayah_to": null,
+      "arabic": "أَوْ كَٱلَّذِى مَرَّ عَلَىٰ قَرْيَةٍ وَهِىَ خَاوِيَةٌ عَلَىٰ عُرُوشِهَا قَالَ أَنَّىٰ يُحْىِۦ هَٰذِهِ ٱللَّهُ بَعْدَ مَوْتِهَا فَأَمَاتَهُ ٱللَّهُ مِا۟ئَةَ عَامٍ ثُمَّ بَعَثَهُۥ قَالَ كَمْ لَبِثْتَ قَالَ لَبِثْتُ يَوْمًا أَوْ بَعْضَ يَوْمٍ قَالَ بَل لَّبِثْتَ مِا۟ئَةَ عَامٍ فَٱنظُرْ إِلَىٰ طَعَامِكَ وَشَرَابِكَ لَمْ يَتَسَنَّهْ وَٱنظُرْ إِلَىٰ حِمَارِكَ وَلِنَجْعَلَكَ ءَايَةً لِّلنَّاسِ وَٱنظُرْ إِلَى ٱلْعِظَامِ كَيْفَ نُنشِزُهَا ثُمَّ نَكْسُوهَا لَحْمًا فَلَمَّا تَبَيَّنَ لَهُۥ قَالَ أَعْلَمُ أَنَّ ٱللَّهَ عَلَىٰ كُلِّ شَىْءٍ قَدِيرٌ ۝٢٥٩",
+      "arabic_source": "tanzil-uthmani",
+      "translation": "Yoki tomlari ustiga qulab tushgan shahar yonidan o'tgan kishi kabini (ko'rmadingmi)? U: «Alloh buni o'limidan keyin qanday tiriltiradi?» dedi. Bas, Alloh uni yuz yil o'ldirib qo'ydi, so'ng tiriltirdi. «Qancha turding?» dedi. U: «Bir kun yoki kunning bir qismi turdim», dedi. «Yo'q, yuz yil turding. Taomingga va ichimligingga qara — buzilmagan. Eshagingga qara. Seni odamlar uchun oyat qilish uchun (shunday qildik). Suyaklarga qara, ularni qanday tiklab, so'ng go'sht bilan qoplaymiz». Unga ayon bo'lgach: «Albatta, Alloh har narsaga qodir ekanini bilaman», dedi.",
+      "translation_source": "anbiyolar-draft",
+      "topic": "Vayrona shahar yonidan o'tgan kishi",
+      "verified": true
+    }
+  ],
+  "hadiths": [],
+  "weak_reports": [
+    {
+      "text": "Baqara 259-oyatdagi kishi Uzayr ekani ko'pchilik qavli; Armiyo (Yeremiyo) yoki boshqa kishi degan qavllar ham bor.",
+      "grade": "ixtilofli",
+      "sources": [
+        {
+          "type": "tafsir",
+          "work": "Tafsir al-Qur'on al-Azim",
+          "author": "Ibn Kasir",
+          "edition": null,
+          "volume": null,
+          "page": null,
+          "on_ayah": "Baqara: 259",
+          "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Baqara: 259 oyat tafsiri",
+          "verified": false
+        },
+        {
+          "type": "tafsir",
+          "work": "Jome' al-bayon",
+          "author": "Tabariy",
+          "edition": null,
+          "volume": null,
+          "page": null,
+          "on_ayah": "Baqara: 259",
+          "ref": "Tabariy, «Jome' al-bayon», Baqara: 259 oyat tafsiri",
+          "verified": false
+        }
+      ]
+    },
+    {
+      "text": "Uzayrning Tavrotni yoddan qayta yozib bergani va shuning uchun yahudiylar uni ilohiylashtirgani haqidagi qissa tarix va isroiliyyot manbalaridan.",
+      "grade": "isroiliyyot",
+      "sources": [
+        {
+          "type": "tafsir",
+          "work": "Tafsir al-Qur'on al-Azim",
+          "author": "Ibn Kasir",
+          "edition": null,
+          "volume": null,
+          "page": null,
+          "on_ayah": "Tavba: 30",
+          "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Tavba: 30 oyat tafsiri",
+          "verified": false
+        },
+        {
+          "type": "tarix",
+          "work": "Qisas al-anbiyo",
+          "author": "Ibn Kasir",
+          "edition": null,
+          "volume": null,
+          "page": null,
+          "on_ayah": null,
+          "ref": "Ibn Kasir, «Qisas al-anbiyo», Uzayr qissasi",
+          "verified": false
+        }
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "key": "tanzil-uthmani",
+      "title": "Qur'oni Karim, Usmoniy matn (Tanzil Project, v1.1)",
+      "author": "Tanzil Project",
+      "edition": "tanzil.net, CC BY 3.0"
+    },
+    {
+      "key": "anbiyolar-draft",
+      "title": "O'zbekcha ma'no tarjimasi — loyiha ishchi tarjimasi (mutaxassis tekshiruvi talab qilinadi)"
+    },
+    {
+      "key": "abu-dawud",
+      "title": "Sunan",
+      "author": "Abu Dovud"
+    },
+    {
+      "key": "ibn-kathir-tafsir",
+      "title": "Tafsir al-Qur'on al-Azim",
+      "author": "Ibn Kasir"
+    },
+    {
+      "key": "tabari",
+      "title": "Jome' al-bayon an ta'vil oy al-Qur'on",
+      "author": "Ibn Jarir Tabariy"
+    },
+    {
+      "key": "ibn-kathir-qisas",
+      "title": "Qisas al-anbiyo",
+      "author": "Ibn Kasir"
+    }
+  ]
+}

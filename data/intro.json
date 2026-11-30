@@ -1,0 +1,454 @@
+{
+  "sections": [
+    {
+      "id": "nabiy-rasul",
+      "title": "Nabiy va rasul farqi",
+      "claims": [
+        {
+          "text": "Qur'on «rasul» va «nabiy»ni alohida zikr qiladi, bu ikkisi orasida farq borligiga ishora.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 22,
+              "ayah_from": 52,
+              "ayah_to": null,
+              "ref": "Haj surasi, 52",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Ba'zi payg'ambarlar ham rasul, ham nabiy deb sifatlangan.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 19,
+              "ayah_from": 51,
+              "ayah_to": null,
+              "ref": "Maryam surasi, 51",
+              "verified": true
+            },
+            {
+              "type": "quran",
+              "surah": 19,
+              "ayah_from": 54,
+              "ayah_to": null,
+              "ref": "Maryam surasi, 54",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Har bir rasul nabiydir, lekin har bir nabiy rasul emas — bu ulamolarning ko'pchiligi qavli.",
+          "grade": "hasan",
+          "sources": [
+            {
+              "type": "tafsir",
+              "work": "Tafsir al-Qur'on al-Azim",
+              "author": "Ibn Kasir",
+              "edition": null,
+              "volume": null,
+              "page": null,
+              "on_ayah": "Haj: 52",
+              "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Haj: 52 oyat tafsiri",
+              "verified": false
+            }
+          ]
+        },
+        {
+          "text": "Farqning mohiyati haqida ulamolar turli ta'riflar bergan.",
+          "grade": "ixtilofli",
+          "sources": [
+            {
+              "type": "tafsir",
+              "work": "Tafsir al-Qur'on al-Azim",
+              "author": "Ibn Kasir",
+              "edition": null,
+              "volume": null,
+              "page": null,
+              "on_ayah": "Haj: 52",
+              "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Haj: 52 oyat tafsiri",
+              "verified": false
+            },
+            {
+              "type": "tafsir",
+              "work": "Al-Jome' li ahkom al-Qur'on",
+              "author": "Qurtubiy",
+              "edition": null,
+              "volume": null,
+              "page": null,
+              "on_ayah": "Haj: 52",
+              "ref": "Qurtubiy, «Al-Jome' li ahkom al-Qur'on», Haj: 52 oyat tafsiri",
+              "verified": false
+            }
+          ],
+          "views": [
+            {
+              "position": "Rasul — yangi shariat bilan yuborilgan va uni yetkazishga buyurilgan; nabiy — oldingi rasulning shariatiga da'vat qiladi",
+              "held_by": [
+                "Ko'plab mutakallim va mufassirlar",
+                "[Manba tekshirilishi kerak]"
+              ],
+              "grade": "ixtilofli",
+              "sources": [
+                {
+                  "type": "tafsir",
+                  "work": "Al-Jome' li ahkom al-Qur'on",
+                  "author": "Qurtubiy",
+                  "edition": null,
+                  "volume": null,
+                  "page": null,
+                  "on_ayah": "Haj: 52",
+                  "ref": "Qurtubiy, «Al-Jome' li ahkom al-Qur'on», Haj: 52 oyat tafsiri",
+                  "verified": false
+                }
+              ],
+              "needs_source": true
+            },
+            {
+              "position": "Rasul — kofir qavmga yuborilgan; nabiy — oldingi shariatga ergashuvchi mo'min qavm ichida yuborilgan",
+              "held_by": [
+                "Ibn Taymiya («An-Nubuvvot»)",
+                "[Manba tekshirilishi kerak]"
+              ],
+              "grade": "ixtilofli",
+              "sources": [],
+              "needs_source": true
+            },
+            {
+              "position": "Ikki so'z ma'nodosh",
+              "held_by": [
+                "Ozchilik qavli",
+                "[Manba tekshirilishi kerak]"
+              ],
+              "grade": "ixtilofli",
+              "sources": [],
+              "needs_source": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ulul-azm",
+      "title": "Ulul-azm payg'ambarlar",
+      "claims": [
+        {
+          "text": "«Ulul-azm» (qat'iyat egalari) iborasi Qur'onda keladi: «Rasullardan ulul-azmlar sabr qilganidek sabr qil».",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 46,
+              "ayah_from": 35,
+              "ayah_to": null,
+              "ref": "Ahqof surasi, 35",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Nuh, Ibrohim, Muso, Iso va Muhammad ﷺ ikki oyatda boshqa payg'ambarlardan alohida zikr qilinadi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 33,
+              "ayah_from": 7,
+              "ayah_to": null,
+              "ref": "Ahzob surasi, 7",
+              "verified": true
+            },
+            {
+              "type": "quran",
+              "surah": 42,
+              "ayah_from": 13,
+              "ayah_to": null,
+              "ref": "Shuro surasi, 13",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Ulul-azm kimlar ekani ixtilofli.",
+          "grade": "ixtilofli",
+          "sources": [
+            {
+              "type": "tafsir",
+              "work": "Tafsir al-Qur'on al-Azim",
+              "author": "Ibn Kasir",
+              "edition": null,
+              "volume": null,
+              "page": null,
+              "on_ayah": "Ahqof: 35",
+              "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Ahqof: 35 oyat tafsiri",
+              "verified": false
+            },
+            {
+              "type": "tafsir",
+              "work": "Jome' al-bayon",
+              "author": "Tabariy",
+              "edition": null,
+              "volume": null,
+              "page": null,
+              "on_ayah": "Ahqof: 35",
+              "ref": "Tabariy, «Jome' al-bayon», Ahqof: 35 oyat tafsiri",
+              "verified": false
+            }
+          ],
+          "views": [
+            {
+              "position": "Besh payg'ambar: Nuh, Ibrohim, Muso, Iso va Muhammad ﷺ",
+              "held_by": [
+                "Ibn Abbos va Qatodadan rivoyat qilingan; keyingi ulamolarning ko'pchiligi",
+                "[Manba tekshirilishi kerak]"
+              ],
+              "grade": "ixtilofli",
+              "sources": [
+                {
+                  "type": "tafsir",
+                  "work": "Tafsir al-Qur'on al-Azim",
+                  "author": "Ibn Kasir",
+                  "edition": null,
+                  "volume": null,
+                  "page": null,
+                  "on_ayah": "Ahqof: 35",
+                  "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Ahqof: 35 oyat tafsiri",
+                  "verified": false
+                }
+              ],
+              "evidence": "Ahzob 7 va Shuro 13 oyatlarida bu beshtasi alohida zikr qilingan.",
+              "needs_source": true
+            },
+            {
+              "position": "Barcha rasullar ulul-azmdir — oyatdagi «min» bayon uchun",
+              "held_by": [
+                "[Manba tekshirilishi kerak]"
+              ],
+              "grade": "ixtilofli",
+              "sources": [
+                {
+                  "type": "tafsir",
+                  "work": "Jome' al-bayon",
+                  "author": "Tabariy",
+                  "edition": null,
+                  "volume": null,
+                  "page": null,
+                  "on_ayah": "Ahqof: 35",
+                  "ref": "Tabariy, «Jome' al-bayon», Ahqof: 35 oyat tafsiri",
+                  "verified": false
+                }
+              ],
+              "needs_source": true
+            },
+            {
+              "position": "Boshqa ro'yxatlar (masalan, jihod buyurilganlar yoki ma'lum sinovga uchraganlar)",
+              "held_by": [
+                "[Manba tekshirilishi kerak]"
+              ],
+              "grade": "ixtilofli",
+              "sources": [
+                {
+                  "type": "tafsir",
+                  "work": "Al-Jome' li ahkom al-Qur'on",
+                  "author": "Qurtubiy",
+                  "edition": null,
+                  "volume": null,
+                  "page": null,
+                  "on_ayah": "Ahqof: 35",
+                  "ref": "Qurtubiy, «Al-Jome' li ahkom al-Qur'on», Ahqof: 35 oyat tafsiri",
+                  "verified": false
+                }
+              ],
+              "needs_source": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "soni",
+      "title": "Payg'ambarlarning soni",
+      "claims": [
+        {
+          "text": "Alloh ba'zi rasullarning qissasini aytgan, ba'zilarinikini aytmagan.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 4,
+              "ayah_from": 164,
+              "ayah_to": null,
+              "ref": "Niso surasi, 164",
+              "verified": true
+            },
+            {
+              "type": "quran",
+              "surah": 40,
+              "ayah_from": 78,
+              "ayah_to": null,
+              "ref": "G'ofir surasi, 78",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Har bir ummatga ogohlantiruvchi yuborilgan.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 35,
+              "ayah_from": 24,
+              "ayah_to": null,
+              "ref": "Fotir surasi, 24",
+              "verified": true
+            },
+            {
+              "type": "quran",
+              "surah": 16,
+              "ayah_from": 36,
+              "ayah_to": null,
+              "ref": "Nahl surasi, 36",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Qur'onda 25 payg'ambarning nomi zikr qilingan; ulardan 18 tasi An'om surasining 83–86-oyatlarida birga keladi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 6,
+              "ayah_from": 83,
+              "ayah_to": 86,
+              "ref": "An'om surasi, 83–86",
+              "verified": true
+            }
+          ],
+          "note": "Qolgan yettitasi: Odam, Idris, Hud, Solih, Shuayb, Zulkifl va Muhammad ﷺ — boshqa suralarda."
+        },
+        {
+          "text": "Payg'ambarlar soni 124 ming, rasullar 313 (yoki 315) degan rivoyat Abu Zarr va Abu Umomadan keladi. Sanadlari haqida muhaddislar ixtilof qilgan: ko'pchilik zaif degan, ayrimlari turli yo'llari bilan quvvatlangan deb hisoblagan.",
+          "grade": "ixtilofli",
+          "sources": [
+            {
+              "type": "hadith",
+              "collection": "Boshqa",
+              "book": null,
+              "chapter": null,
+              "number": null,
+              "numbering": "[Manba tekshirilishi kerak]",
+              "narrator": "Abu Zarr; Abu Umoma",
+              "authenticity": {
+                "grade": "noma'lum",
+                "by": "[Manba tekshirilishi kerak]"
+              },
+              "ref": "[Manba tekshirilishi kerak]",
+              "verified": false,
+              "collection_other": "Ahmad, Musnad; Ibn Hibbon, Sahih"
+            }
+          ],
+          "note": "Aniq son aqida masalasi emas; barcha payg'ambarlarga ijmolan iymon keltirish vojib."
+        }
+      ]
+    },
+    {
+      "id": "iymon",
+      "title": "Payg'ambarlarga iymon",
+      "claims": [
+        {
+          "text": "Mo'minlar Allohning rasullaridan hech birini ajratmasdan barchasiga iymon keltiradilar.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 2,
+              "ayah_from": 285,
+              "ayah_to": null,
+              "ref": "Baqara surasi, 285",
+              "verified": true
+            },
+            {
+              "type": "quran",
+              "surah": 2,
+              "ayah_from": 136,
+              "ayah_to": null,
+              "ref": "Baqara surasi, 136",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Alloh payg'ambarlarning ba'zisini ba'zisidan afzal qilgan.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 2,
+              "ayah_from": 253,
+              "ayah_to": null,
+              "ref": "Baqara surasi, 253",
+              "verified": true
+            },
+            {
+              "type": "quran",
+              "surah": 17,
+              "ayah_from": 55,
+              "ayah_to": null,
+              "ref": "Isro surasi, 55",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Payg'ambarlar inson bo'lgan: taom yeganlar, bozorlarda yurganlar.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 25,
+              "ayah_from": 20,
+              "ayah_to": null,
+              "ref": "Furqon surasi, 20",
+              "verified": true
+            },
+            {
+              "type": "quran",
+              "surah": 14,
+              "ayah_from": 11,
+              "ayah_to": null,
+              "ref": "Ibrohim surasi, 11",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Barcha payg'ambarlarning asosiy da'vati — yagona Allohga ibodat qilish.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 21,
+              "ayah_from": 25,
+              "ayah_to": null,
+              "ref": "Anbiyo surasi, 25",
+              "verified": true
+            },
+            {
+              "type": "quran",
+              "surah": 16,
+              "ayah_from": 36,
+              "ayah_to": null,
+              "ref": "Nahl surasi, 36",
+              "verified": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

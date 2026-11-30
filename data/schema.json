@@ -1,0 +1,470 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://anbiyolar.local/schema.json",
+  "title": "Anbiyolar — ma'lumotlar sxemasi",
+  "description": "Barcha /data fayllari uchun yagona sxema. Har bir fayl turi $defs ichidagi alohida ta'rif bilan tekshiriladi (scripts/validate.mjs ga qarang).",
+
+  "$defs": {
+
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9-]*$",
+      "description": "Lotin kichik harflar, raqam va chiziqcha. Fayl nomi bilan bir xil bo'ladi (masalan: nuh, ibrohim, zulkifl)."
+    },
+
+    "grade": {
+      "type": "string",
+      "enum": ["quran", "sahih", "hasan", "zaif", "isroiliyyot", "ixtilofli"],
+      "description": "Ishonchlilik belgisi (README 6-bo'lim). quran=🟢, sahih=🟢, hasan=🟡, zaif=🟠, isroiliyyot=🔴, ixtilofli=⚪"
+    },
+
+    "weakGrade": {
+      "type": "string",
+      "enum": ["zaif", "isroiliyyot", "ixtilofli"],
+      "description": "Faqat 'Ixtilofli masalalar va zaif rivoyatlar' blokida ishlatiladigan belgilar."
+    },
+
+    "placeholder": {
+      "const": "[Manba tekshirilishi kerak]"
+    },
+
+    "localizedName": {
+      "type": "object",
+      "required": ["uz", "ar"],
+      "additionalProperties": false,
+      "properties": {
+        "uz": { "type": "string", "minLength": 1, "description": "O'zbekcha (lotin) nomi" },
+        "ar": { "type": "string", "minLength": 1, "description": "Arabcha yozilishi (harakatsiz yoki harakatli)" }
+      }
+    },
+
+    "authenticity": {
+      "type": "object",
+      "description": "Muhaddis bahosi va uni bergan olim. Buxoriy va Muslim uchun grade='sahih', by='Buxoriy/Muslim (Sahih kitobiga kiritilgan)'.",
+      "required": ["grade", "by"],
+      "additionalProperties": false,
+      "properties": {
+        "grade": { "type": "string", "enum": ["sahih", "hasan", "zaif", "noma'lum"] },
+        "by": { "type": "string", "minLength": 1, "description": "Bahoni bergan muhaddis, masalan: 'Termiziy (hasan sahih)', 'Albony'" },
+        "note": { "type": "string" }
+      }
+    },
+
+    "sourceQuran": {
+      "type": "object",
+      "required": ["type", "surah", "ayah_from", "ref", "verified"],
+      "additionalProperties": false,
+      "properties": {
+        "type": { "const": "quran" },
+        "surah": { "type": "integer", "minimum": 1, "maximum": 114 },
+        "ayah_from": { "type": "integer", "minimum": 1 },
+        "ayah_to": { "type": ["integer", "null"], "minimum": 1, "description": "Oraliq bo'lsa oxirgi oyat; bitta oyat bo'lsa null" },
+        "ref": { "type": "string", "description": "Inson o'qiydigan manzil: 'Hud surasi, 25–26'" },
+        "verified": { "type": "boolean" }
+      }
+    },
+
+    "sourceHadith": {
+      "type": "object",
+      "required": ["type", "collection", "number", "numbering", "authenticity", "verified"],
+      "additionalProperties": false,
+      "properties": {
+        "type": { "const": "hadith" },
+        "collection": {
+          "type": "string",
+          "enum": ["Buxoriy", "Muslim", "Abu Dovud", "Termiziy", "Nasoiy", "Ibn Moja", "Ahmad", "Boshqa"]
+        },
+        "collection_other": { "type": "string", "description": "collection='Boshqa' bo'lsa to'plam nomi" },
+        "book": { "type": ["string", "null"], "description": "Kitob nomi (masalan: 'Kitob ahodis al-anbiyo')" },
+        "chapter": { "type": ["string", "null"], "description": "Bob nomi" },
+        "number": { "type": ["string", "null"], "description": "Hadis raqami; tekshirilmagan bo'lsa null" },
+        "numbering": { "type": "string", "description": "Raqamlash tizimi, masalan: 'Muhammad Fuod Abdulboqiy', 'Fath al-Boriy'. SOURCES.md dagi kalit bilan mos bo'lsin." },
+        "narrator": { "type": ["string", "null"], "description": "Sahobiy roviy" },
+        "authenticity": { "$ref": "#/$defs/authenticity" },
+        "ref": { "type": "string" },
+        "verified": { "type": "boolean" }
+      }
+    },
+
+    "sourceBook": {
+      "type": "object",
+      "description": "Tafsir yoki tarix/qisas kitobi",
+      "required": ["type", "work", "author", "verified"],
+      "additionalProperties": false,
+      "properties": {
+        "type": { "enum": ["tafsir", "tarix"] },
+        "work": { "type": "string", "description": "Asar nomi: 'Tafsir al-Qur'on al-Azim', 'Al-Bidoya van-Nihoya'" },
+        "author": { "type": "string", "description": "Ibn Kasir, Tabariy, Qurtubiy, ..." },
+        "edition": { "type": ["string", "null"], "description": "Nashr (jild/sahifa ko'rsatilsa majburiy)" },
+        "volume": { "type": ["string", "null"] },
+        "page": { "type": ["string", "null"] },
+        "on_ayah": { "type": ["string", "null"], "description": "Tafsir bo'lsa: qaysi oyat tafsiri ('Hud: 40')" },
+        "ref": { "type": "string" },
+        "verified": { "type": "boolean" }
+      }
+    },
+
+    "source": {
+      "oneOf": [
+        { "$ref": "#/$defs/sourceQuran" },
+        { "$ref": "#/$defs/sourceHadith" },
+        { "$ref": "#/$defs/sourceBook" }
+      ]
+    },
+
+    "claim": {
+      "type": "object",
+      "description": "Bitta ma'lumot birligi (da'vo). Manbasiz bo'lsa: needs_source=true, sources=[] va matnda [Manba tekshirilishi kerak].",
+      "required": ["text", "grade", "sources"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "string", "description": "Ixtiyoriy barqaror identifikator (VERIFICATION.md da havola uchun)" },
+        "text": { "type": "string", "minLength": 1 },
+        "grade": { "$ref": "#/$defs/grade" },
+        "sources": { "type": "array", "items": { "$ref": "#/$defs/source" } },
+        "needs_source": { "type": "boolean", "default": false },
+        "approximate": { "type": "boolean", "default": false, "description": "Joy/vaqt taxminiy bo'lsa true; UI 'taxminan' deb ko'rsatadi" },
+        "note": { "type": "string" },
+        "views": {
+          "type": "array",
+          "description": "grade='ixtilofli' bo'lganda har bir qarash alohida",
+          "items": { "$ref": "#/$defs/view" }
+        }
+      },
+      "allOf": [
+        {
+          "if": { "properties": { "needs_source": { "const": true } }, "required": ["needs_source"] },
+          "then": { "properties": { "text": { "pattern": "\\[Manba tekshirilishi kerak\\]" } } },
+          "else": { "properties": { "sources": { "minItems": 1 } } }
+        }
+      ]
+    },
+
+    "view": {
+      "type": "object",
+      "description": "Ixtilofli masaladagi bitta qarash",
+      "required": ["position", "held_by", "grade", "sources"],
+      "additionalProperties": false,
+      "properties": {
+        "position": { "type": "string", "description": "Qarash mazmuni" },
+        "held_by": { "type": "array", "items": { "type": "string" }, "description": "Bu qarashni aytgan ulamolar" },
+        "evidence": { "type": "string", "description": "Dalillari (qisqacha)" },
+        "grade": { "$ref": "#/$defs/grade", "description": "Dalilning ishonchlilik darajasi" },
+        "sources": { "type": "array", "items": { "$ref": "#/$defs/source" } },
+        "needs_source": { "type": "boolean" }
+      }
+    },
+
+    "weakClaim": {
+      "description": "Ixtilofli/zaif blok uchun da'vo — belgisi faqat zaif, isroiliyyot yoki ixtilofli bo'ladi",
+      "allOf": [
+        { "$ref": "#/$defs/claim" },
+        { "properties": { "grade": { "$ref": "#/$defs/weakGrade" } } }
+      ]
+    },
+
+    "ayah": {
+      "type": "object",
+      "description": "U haqda kelgan oyat (5-bo'lim, 8-band). Arabcha matn qo'lda yozilmaydi — Tanzil Usmoniy matnidan skript orqali olinadi.",
+      "required": ["surah", "ayah_from", "surah_name", "arabic", "arabic_source", "translation", "translation_source", "verified"],
+      "additionalProperties": false,
+      "properties": {
+        "surah": { "type": "integer", "minimum": 1, "maximum": 114 },
+        "surah_name": { "type": "string", "description": "O'zbekcha nomi: 'Hud'" },
+        "ayah_from": { "type": "integer", "minimum": 1 },
+        "ayah_to": { "type": ["integer", "null"], "minimum": 1 },
+        "arabic": { "type": ["string", "null"], "description": "null — hali manbadan olinmagan; UI 'matn yuklanmagan' deb ko'rsatadi" },
+        "arabic_source": { "type": "string", "enum": ["tanzil-uthmani", "pending"] },
+        "translation": { "type": ["string", "null"] },
+        "translation_source": { "type": "string", "description": "SOURCES.md dagi tarjima kaliti yoki 'pending'" },
+        "topic": { "type": "string", "description": "Oyat nima haqida (qisqa)" },
+        "verified": { "type": "boolean" }
+      }
+    },
+
+    "hadithEntry": {
+      "type": "object",
+      "description": "U haqda kelgan hadis (5-bo'lim, 9-band). Faqat sahih/hasan; zaif rivoyatlar 'disputed' blokiga.",
+      "required": ["text", "grade", "source"],
+      "additionalProperties": false,
+      "properties": {
+        "text": { "type": "string", "description": "O'zbekcha ma'no tarjimasi" },
+        "arabic": { "type": ["string", "null"] },
+        "grade": { "enum": ["sahih", "hasan"] },
+        "source": { "$ref": "#/$defs/sourceHadith" },
+        "also_in": { "type": "array", "items": { "$ref": "#/$defs/sourceHadith" } },
+        "note": { "type": "string" }
+      }
+    },
+
+    "event": {
+      "type": "object",
+      "required": ["title", "claims"],
+      "additionalProperties": false,
+      "properties": {
+        "title": { "type": "string" },
+        "claims": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/claim" } }
+      }
+    },
+
+    "bibliographyItem": {
+      "type": "object",
+      "required": ["key", "title"],
+      "additionalProperties": false,
+      "properties": {
+        "key": { "type": "string", "description": "SOURCES.md dagi kalit" },
+        "title": { "type": "string" },
+        "author": { "type": "string" },
+        "edition": { "type": "string" }
+      }
+    },
+
+    "prophetFile": {
+      "type": "object",
+      "description": "/data/prophets/<id>.json — 5-bo'limdagi 12 band tartibida",
+      "required": ["id", "name", "honorific", "status", "sections"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "name": { "$ref": "#/$defs/localizedName" },
+        "honorific": { "type": "string" },
+        "status": { "enum": ["draft", "review", "approved"] },
+        "updated": { "type": "string", "format": "date" },
+        "sections": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["identity", "lineage", "era", "dawah", "miracles", "events", "scripture", "ayat", "hadiths", "lessons", "disputed", "bibliography"],
+          "properties": {
+            "identity": {
+              "description": "1. Ismi, laqabi, Qur'onda zikr soni",
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["titles", "quran_mentions"],
+              "properties": {
+                "titles": { "type": "array", "items": { "$ref": "#/$defs/claim" } },
+                "quran_mentions": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": ["count", "method", "verified"],
+                  "properties": {
+                    "count": { "type": ["integer", "null"], "description": "null — hali sanalmagan" },
+                    "method": { "type": "string", "description": "Qanday sanalgani (faqat ism shakli; Tanzil matni bo'yicha avtomatik hisob va h.k.)" },
+                    "verified": { "type": "boolean" }
+                  }
+                }
+              }
+            },
+            "lineage": {
+              "description": "2. Nasabi, yashagan joyi, qavmi",
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["nasab", "place", "people"],
+              "properties": {
+                "nasab": { "type": "array", "items": { "$ref": "#/$defs/claim" } },
+                "place": { "type": "array", "items": { "$ref": "#/$defs/claim" } },
+                "region_ids": { "type": "array", "items": { "$ref": "#/$defs/id" } },
+                "people": { "type": "array", "items": { "$ref": "#/$defs/claim" } }
+              }
+            },
+            "era": {
+              "description": "3. Davri — nisbiy (aniq yilsiz)",
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["relative"],
+              "properties": {
+                "relative": { "type": "array", "items": { "$ref": "#/$defs/claim" } },
+                "after": { "type": "array", "items": { "$ref": "#/$defs/id" } },
+                "before": { "type": "array", "items": { "$ref": "#/$defs/id" } },
+                "contemporaries": { "type": "array", "items": { "$ref": "#/$defs/id" } }
+              }
+            },
+            "dawah": {
+              "description": "4. Da'vati va qavmining javobi",
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["message", "response"],
+              "properties": {
+                "message": { "type": "array", "items": { "$ref": "#/$defs/claim" } },
+                "response": { "type": "array", "items": { "$ref": "#/$defs/claim" } }
+              }
+            },
+            "miracles": { "description": "5. Mo'jizalari", "type": "array", "items": { "$ref": "#/$defs/claim" } },
+            "events": { "description": "6. Asosiy voqealar", "type": "array", "items": { "$ref": "#/$defs/event" } },
+            "scripture": {
+              "description": "7. Nozil bo'lgan kitob/sahifalar",
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["books", "claims"],
+              "properties": {
+                "books": { "type": "array", "items": { "enum": ["suhuf", "tavrot", "zabur", "injil", "quran"] } },
+                "claims": { "type": "array", "items": { "$ref": "#/$defs/claim" } }
+              }
+            },
+            "ayat": { "description": "8. U haqda kelgan oyatlar", "type": "array", "items": { "$ref": "#/$defs/ayah" } },
+            "hadiths": { "description": "9. Sahih hadislar", "type": "array", "items": { "$ref": "#/$defs/hadithEntry" } },
+            "lessons": { "description": "10. Ibratlar", "type": "array", "items": { "$ref": "#/$defs/claim" } },
+            "disputed": { "description": "11. Ixtilofli masalalar va zaif rivoyatlar", "type": "array", "items": { "$ref": "#/$defs/weakClaim" } },
+            "bibliography": { "description": "12. Manbalar ro'yxati", "type": "array", "items": { "$ref": "#/$defs/bibliographyItem" } }
+          }
+        }
+      }
+    },
+
+    "disputedFile": {
+      "type": "object",
+      "description": "/data/disputed/<id>.json — payg'ambarligi ixtilofli shaxslar (2.3)",
+      "required": ["id", "name", "status", "summary", "question", "views", "bibliography"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "name": { "$ref": "#/$defs/localizedName" },
+        "status": { "enum": ["draft", "review", "approved"] },
+        "summary": { "type": "array", "items": { "$ref": "#/$defs/claim" }, "description": "Qur'on/sahih hadisda u haqda kelgan aniq ma'lumotlar" },
+        "question": { "type": "string", "description": "Ixtilofning mohiyati" },
+        "views": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/view" } },
+        "ayat": { "type": "array", "items": { "$ref": "#/$defs/ayah" } },
+        "hadiths": { "type": "array", "items": { "$ref": "#/$defs/hadithEntry" } },
+        "weak_reports": { "type": "array", "items": { "$ref": "#/$defs/weakClaim" } },
+        "bibliography": { "type": "array", "items": { "$ref": "#/$defs/bibliographyItem" } }
+      }
+    },
+
+    "introFile": {
+      "type": "object",
+      "description": "/data/intro.json — kirish bo'limi (2.1)",
+      "required": ["sections"],
+      "additionalProperties": false,
+      "properties": {
+        "sections": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["id", "title", "claims"],
+            "additionalProperties": false,
+            "properties": {
+              "id": { "$ref": "#/$defs/id" },
+              "title": { "type": "string" },
+              "claims": { "type": "array", "items": { "$ref": "#/$defs/claim" } }
+            }
+          }
+        }
+      }
+    },
+
+    "indexEntry": {
+      "type": "object",
+      "required": ["id", "category", "name", "honorific", "file", "status"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "category": { "enum": ["prophet", "disputed"] },
+        "order": { "type": ["integer", "null"], "minimum": 1, "description": "Xronologik (taxminiy) tartib. Ixtilofli shaxslar uchun null." },
+        "order_disputed": { "type": "boolean", "description": "true — tartibdagi o'rni ixtilofli (⚪)" },
+        "order_note": { "$ref": "#/$defs/claim" },
+        "name": { "$ref": "#/$defs/localizedName" },
+        "honorific": { "type": "string" },
+        "ulul_azm": { "type": "boolean" },
+        "books": { "type": "array", "items": { "enum": ["suhuf", "tavrot", "zabur", "injil", "quran"] } },
+        "region_ids": { "type": "array", "items": { "$ref": "#/$defs/id" } },
+        "file": { "type": "string", "pattern": "^(prophets|disputed)/[a-z0-9-]+\\.json$" },
+        "status": { "enum": ["empty", "draft", "review", "approved"] }
+      }
+    },
+
+    "indexFile": {
+      "type": "object",
+      "required": ["version", "filters", "books", "entries"],
+      "additionalProperties": false,
+      "properties": {
+        "version": { "type": "integer" },
+        "filters": {
+          "type": "object",
+          "description": "Filtr maydonlarining tavsifi va ularning asosi",
+          "additionalProperties": { "$ref": "#/$defs/claim" }
+        },
+        "books": {
+          "type": "object",
+          "description": "Kitob kodlari -> nom va asos",
+          "additionalProperties": {
+            "type": "object",
+            "required": ["uz", "ar", "basis"],
+            "additionalProperties": false,
+            "properties": {
+              "uz": { "type": "string" },
+              "ar": { "type": "string" },
+              "basis": { "$ref": "#/$defs/claim" }
+            }
+          }
+        },
+        "entries": { "type": "array", "items": { "$ref": "#/$defs/indexEntry" } }
+      }
+    },
+
+    "regionsFile": {
+      "type": "object",
+      "description": "/data/regions.json — xarita hududlari",
+      "required": ["regions"],
+      "additionalProperties": false,
+      "properties": {
+        "regions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["id", "name", "geometry", "approximate", "basis"],
+            "additionalProperties": false,
+            "properties": {
+              "id": { "$ref": "#/$defs/id" },
+              "name": { "$ref": "#/$defs/localizedName" },
+              "geometry": {
+                "description": "Taxminiy hudud: markaz + radius (km) yoki GeoJSON Polygon koordinatalari [lng, lat]",
+                "oneOf": [
+                  {
+                    "type": "object", "required": ["type", "center", "radius_km"], "additionalProperties": false,
+                    "properties": {
+                      "type": { "const": "circle" },
+                      "center": { "type": "array", "prefixItems": [{ "type": "number" }, { "type": "number" }], "minItems": 2, "maxItems": 2, "description": "[lat, lng]" },
+                      "radius_km": { "type": "number", "exclusiveMinimum": 0 }
+                    }
+                  },
+                  {
+                    "type": "object", "required": ["type", "coordinates"], "additionalProperties": false,
+                    "properties": {
+                      "type": { "const": "Polygon" },
+                      "coordinates": { "type": "array" }
+                    }
+                  }
+                ]
+              },
+              "approximate": { "type": "boolean" },
+              "basis": { "$ref": "#/$defs/claim", "description": "Hudud qayerdan ma'lum (oyat/tafsir) va ishonchlilik belgisi" },
+              "prophets": { "type": "array", "items": { "$ref": "#/$defs/id" } }
+            }
+          }
+        }
+      }
+    },
+
+    "lineageFile": {
+      "type": "object",
+      "description": "/data/lineage.json — shajara aloqalari",
+      "required": ["links"],
+      "additionalProperties": false,
+      "properties": {
+        "links": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["from", "to", "relation", "basis"],
+            "additionalProperties": false,
+            "properties": {
+              "from": { "$ref": "#/$defs/id" },
+              "to": { "$ref": "#/$defs/id" },
+              "relation": { "enum": ["father_of", "brother_of", "descendant_of", "nephew_of", "relative_of"] },
+              "basis": { "$ref": "#/$defs/claim" }
+            }
+          }
+        }
+      }
+    }
+  }
+}

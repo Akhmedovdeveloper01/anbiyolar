@@ -1,0 +1,470 @@
+{
+  "id": "ishoq",
+  "name": {
+    "uz": "Ishoq",
+    "ar": "إسحاق"
+  },
+  "honorific": "alayhissalom",
+  "status": "draft",
+  "updated": "2026-11-30",
+  "sections": {
+    "identity": {
+      "titles": [
+        {
+          "text": "Solihlardan bo'lgan payg'ambar sifatida xushxabar berilgan.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 37,
+              "ayah_from": 112,
+              "ayah_to": null,
+              "ref": "Soffot surasi, 112",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Alloh unga va Ibrohimga baraka berdi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 37,
+              "ayah_from": 113,
+              "ayah_to": null,
+              "ref": "Soffot surasi, 113",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "«Quvvat va basirat egalari» — Ibrohim va Ya'qub bilan birga.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 38,
+              "ayah_from": 45,
+              "ayah_to": 47,
+              "ref": "Sod surasi, 45–47",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Amrimiz bilan hidoyat qiladigan imomlar qilindi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 21,
+              "ayah_from": 72,
+              "ayah_to": 73,
+              "ref": "Anbiyo surasi, 72–73",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "quran_mentions": {
+        "count": 17,
+        "method": "Tanzil Usmoniy matnida harakatlar olib tashlanib, «إسحق» shakl(lar)i old qo'shimchalar (و، ف، يا، ل، ب، ك) va tanwinli alif bilan avtomatik sanaldi. Skript: scripts/count-mentions.mjs",
+        "verified": true
+      }
+    },
+    "lineage": {
+      "nasab": [
+        {
+          "text": "Ibrohimning o'g'li; onasi keksa va tug'maydigan bo'lgan holda xushxabar berildi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 11,
+              "ayah_from": 71,
+              "ayah_to": 72,
+              "ref": "Hud surasi, 71–72",
+              "verified": true
+            },
+            {
+              "type": "quran",
+              "surah": 51,
+              "ayah_from": 29,
+              "ayah_to": null,
+              "ref": "Zoriyot surasi, 29",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Onasining ismi Soro ekani sahih hadisda keladi.",
+          "grade": "sahih",
+          "sources": [
+            {
+              "type": "hadith",
+              "collection": "Buxoriy",
+              "book": "Kitob ahodis al-anbiyo",
+              "chapter": null,
+              "number": "3358",
+              "numbering": "Muhammad Fuod Abdulboqiy",
+              "narrator": "Abu Hurayra",
+              "authenticity": {
+                "grade": "sahih",
+                "by": "Buxoriy (Sahih kitobiga kiritgan)"
+              },
+              "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+              "verified": true
+            },
+            {
+              "type": "hadith",
+              "collection": "Muslim",
+              "book": "Kitob al-foza'il",
+              "chapter": null,
+              "number": "2371",
+              "numbering": "Muhammad Fuod Abdulboqiy",
+              "narrator": "Abu Hurayra",
+              "authenticity": {
+                "grade": "sahih",
+                "by": "Muslim (Sahih kitobiga kiritgan)"
+              },
+              "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Undan keyin Ya'qub (o'g'li) xushxabari ham berildi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 11,
+              "ayah_from": 71,
+              "ayah_to": null,
+              "ref": "Hud surasi, 71",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "place": [
+        {
+          "text": "Ishoq Shom (Kan'on) yerida yashagan degan qavl tarix kitoblarida keladi. [Manba tekshirilishi kerak]",
+          "grade": "hasan",
+          "sources": [],
+          "needs_source": true,
+          "approximate": true
+        }
+      ],
+      "region_ids": [
+        "shom"
+      ],
+      "people": []
+    },
+    "era": {
+      "relative": [
+        {
+          "text": "Ibrohimning o'g'li, Ya'qubning otasi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 11,
+              "ayah_from": 71,
+              "ayah_to": null,
+              "ref": "Hud surasi, 71",
+              "verified": true
+            },
+            {
+              "type": "quran",
+              "surah": 21,
+              "ayah_from": 72,
+              "ayah_to": null,
+              "ref": "Anbiyo surasi, 72",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "after": [
+        "ibrohim"
+      ],
+      "before": [
+        "yaqub"
+      ],
+      "contemporaries": [
+        "ismoil"
+      ]
+    },
+    "dawah": {
+      "message": [
+        {
+          "text": "Ularga yaxshiliklar qilish, namozni qoim qilish va zakot berish vahiy qilindi; ular ibodat qiluvchilar edi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 21,
+              "ayah_from": 73,
+              "ayah_to": null,
+              "ref": "Anbiyo surasi, 73",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "response": []
+    },
+    "miracles": [],
+    "events": [
+      {
+        "title": "Tug'ilishi xushxabari",
+        "claims": [
+          {
+            "text": "Farishtalar Ibrohimga Ishoq xushxabarini berdilar; uning xotini kulib: «Voy, men kampir, erim chol bo'lsa ham tug'amanmi?» dedi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 11,
+                "ayah_from": 71,
+                "ayah_to": 72,
+                "ref": "Hud surasi, 71–72",
+                "verified": true
+              }
+            ]
+          },
+          {
+            "text": "Farishtalar: «Allohning amridan ajablanasanmi? Ey ahli bayt, sizlarga Allohning rahmati va barakalari bo'lsin», dedilar.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 11,
+                "ayah_from": 73,
+                "ayah_to": null,
+                "ref": "Hud surasi, 73",
+                "verified": true
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "scripture": {
+      "books": [],
+      "claims": [
+        {
+          "text": "Ishoqqa nozil qilingan narsaga iymon keltirish buyurilgan.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 2,
+              "ayah_from": 136,
+              "ayah_to": null,
+              "ref": "Baqara surasi, 136",
+              "verified": true
+            },
+            {
+              "type": "quran",
+              "surah": 4,
+              "ayah_from": 163,
+              "ayah_to": null,
+              "ref": "Niso surasi, 163",
+              "verified": true
+            }
+          ]
+        }
+      ]
+    },
+    "ayat": [
+      {
+        "surah": 11,
+        "surah_name": "Hud",
+        "ayah_from": 71,
+        "ayah_to": 73,
+        "arabic": "وَٱمْرَأَتُهُۥ قَآئِمَةٌ فَضَحِكَتْ فَبَشَّرْنَٰهَا بِإِسْحَٰقَ وَمِن وَرَآءِ إِسْحَٰقَ يَعْقُوبَ ۝٧١ قَالَتْ يَٰوَيْلَتَىٰٓ ءَأَلِدُ وَأَنَا۠ عَجُوزٌ وَهَٰذَا بَعْلِى شَيْخًا إِنَّ هَٰذَا لَشَىْءٌ عَجِيبٌ ۝٧٢ قَالُوٓا۟ أَتَعْجَبِينَ مِنْ أَمْرِ ٱللَّهِ رَحْمَتُ ٱللَّهِ وَبَرَكَٰتُهُۥ عَلَيْكُمْ أَهْلَ ٱلْبَيْتِ إِنَّهُۥ حَمِيدٌ مَّجِيدٌ ۝٧٣",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "Uning xotini turgan edi, kuldi. Bas, unga Ishoq bilan va Ishoqdan keyin Ya'qub bilan xushxabar berdik. U: «Voy sho'rim, men kampir bo'lsam, erim ham chol bo'lsa, tug'amanmi? Bu, albatta, ajib narsa», dedi. Ular: «Allohning amridan ajablanasanmi? Ey ahli bayt, sizlarga Allohning rahmati va barakalari bo'lsin. Albatta, U maqtovga loyiq, ulug' Zotdir», dedilar.",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Ishoq xushxabari",
+        "verified": true
+      },
+      {
+        "surah": 37,
+        "surah_name": "Soffot",
+        "ayah_from": 112,
+        "ayah_to": 113,
+        "arabic": "وَبَشَّرْنَٰهُ بِإِسْحَٰقَ نَبِيًّا مِّنَ ٱلصَّٰلِحِينَ ۝١١٢ وَبَٰرَكْنَا عَلَيْهِ وَعَلَىٰٓ إِسْحَٰقَ وَمِن ذُرِّيَّتِهِمَا مُحْسِنٌ وَظَالِمٌ لِّنَفْسِهِۦ مُبِينٌ ۝١١٣",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "Va unga solihlardan bo'lgan payg'ambar Ishoq xushxabarini berdik. Unga ham, Ishoqqa ham baraka berdik. Ikkalasining zurriyotidan yaxshilik qiluvchi ham bor, o'ziga ochiq zulm qiluvchi ham bor.",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Payg'ambar sifatida xushxabar",
+        "verified": true
+      },
+      {
+        "surah": 21,
+        "surah_name": "Anbiyo",
+        "ayah_from": 72,
+        "ayah_to": 73,
+        "arabic": "وَوَهَبْنَا لَهُۥٓ إِسْحَٰقَ وَيَعْقُوبَ نَافِلَةً وَكُلًّا جَعَلْنَا صَٰلِحِينَ ۝٧٢ وَجَعَلْنَٰهُمْ أَئِمَّةً يَهْدُونَ بِأَمْرِنَا وَأَوْحَيْنَآ إِلَيْهِمْ فِعْلَ ٱلْخَيْرَٰتِ وَإِقَامَ ٱلصَّلَوٰةِ وَإِيتَآءَ ٱلزَّكَوٰةِ وَكَانُوا۟ لَنَا عَٰبِدِينَ ۝٧٣",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "Va unga Ishoqni hamda qo'shimcha (in'om) qilib Ya'qubni berdik va hammasini solihlar qildik. Ularni amrimiz bilan hidoyat qiladigan imomlar qildik, ularga yaxshiliklar qilishni, namozni qoim qilishni va zakot berishni vahiy qildik. Ular Bizga ibodat qiluvchilar edi.",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Hidoyat imomlari",
+        "verified": true
+      },
+      {
+        "surah": 38,
+        "surah_name": "Sod",
+        "ayah_from": 45,
+        "ayah_to": 47,
+        "arabic": "وَٱذْكُرْ عِبَٰدَنَآ إِبْرَٰهِيمَ وَإِسْحَٰقَ وَيَعْقُوبَ أُو۟لِى ٱلْأَيْدِى وَٱلْأَبْصَٰرِ ۝٤٥ إِنَّآ أَخْلَصْنَٰهُم بِخَالِصَةٍ ذِكْرَى ٱلدَّارِ ۝٤٦ وَإِنَّهُمْ عِندَنَا لَمِنَ ٱلْمُصْطَفَيْنَ ٱلْأَخْيَارِ ۝٤٧",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "Bandalarimiz Ibrohim, Ishoq va Ya'qubni ham zikr qil — quvvat va basirat egalari. Albatta, Biz ularni xos bir xislat — oxirat diyorini eslatish uchun xoslab oldik. Albatta, ular huzurimizda tanlangan yaxshilardandir.",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Quvvat va basirat egalari",
+        "verified": true
+      }
+    ],
+    "hadiths": [
+      {
+        "text": "Karimning o'g'li karim, uning o'g'li karim, uning o'g'li karim: Yusuf ibn Ya'qub ibn Ishoq ibn Ibrohim.",
+        "arabic": null,
+        "grade": "sahih",
+        "source": {
+          "type": "hadith",
+          "collection": "Buxoriy",
+          "book": "Kitob ahodis al-anbiyo",
+          "chapter": null,
+          "number": "3382, 3390",
+          "numbering": "Muhammad Fuod Abdulboqiy",
+          "narrator": "Ibn Umar",
+          "authenticity": {
+            "grade": "sahih",
+            "by": "Buxoriy (Sahih kitobiga kiritgan)"
+          },
+          "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+          "verified": true
+        }
+      }
+    ],
+    "lessons": [
+      {
+        "text": "Alloh uchun hech narsa imkonsiz emas: keksa va tug'maydigan ayolga farzand berildi.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 11,
+            "ayah_from": 72,
+            "ayah_to": 73,
+            "ref": "Hud surasi, 72–73",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "Solih zurriyot — Allohning ne'mati, lekin zurriyotdan ham yaxshi, ham zolim chiqishi mumkin.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 37,
+            "ayah_from": 113,
+            "ayah_to": null,
+            "ref": "Soffot surasi, 113",
+            "verified": true
+          }
+        ]
+      }
+    ],
+    "disputed": [
+      {
+        "text": "Zabih Ishoq degan qavl ham bor (Ibrohim sahifasiga qarang).",
+        "grade": "ixtilofli",
+        "sources": [
+          {
+            "type": "tafsir",
+            "work": "Jome' al-bayon",
+            "author": "Tabariy",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": "Soffot: 107",
+            "ref": "Tabariy, «Jome' al-bayon», Soffot: 107 oyat tafsiri",
+            "verified": false
+          }
+        ]
+      },
+      {
+        "text": "Ishoqning xotini Rifqa va uning yoshi haqidagi ma'lumotlar ahli kitob manbalaridan.",
+        "grade": "isroiliyyot",
+        "sources": [
+          {
+            "type": "tarix",
+            "work": "Qisas al-anbiyo",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": null,
+            "ref": "Ibn Kasir, «Qisas al-anbiyo», Ishoq qissasi",
+            "verified": false
+          }
+        ]
+      },
+      {
+        "text": "Ya'qub otasi Ishoqning duosini (barakasini) hiyla bilan olgani haqidagi Tavrot qissasi payg'ambarlarning ismatiga zid va qabul qilinmaydi.",
+        "grade": "isroiliyyot",
+        "sources": [
+          {
+            "type": "tarix",
+            "work": "Qisas al-anbiyo",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": null,
+            "ref": "Ibn Kasir, «Qisas al-anbiyo», Ya'qub qissasi",
+            "verified": false
+          }
+        ]
+      }
+    ],
+    "bibliography": [
+      {
+        "key": "tanzil-uthmani",
+        "title": "Qur'oni Karim, Usmoniy matn (Tanzil Project, v1.1)",
+        "author": "Tanzil Project",
+        "edition": "tanzil.net, CC BY 3.0"
+      },
+      {
+        "key": "anbiyolar-draft",
+        "title": "O'zbekcha ma'no tarjimasi — loyiha ishchi tarjimasi (mutaxassis tekshiruvi talab qilinadi)"
+      },
+      {
+        "key": "bukhari",
+        "title": "Al-Jome' as-sahih",
+        "author": "Imom Buxoriy"
+      },
+      {
+        "key": "muslim",
+        "title": "Al-Musnad as-sahih",
+        "author": "Imom Muslim"
+      },
+      {
+        "key": "tabari",
+        "title": "Jome' al-bayon an ta'vil oy al-Qur'on",
+        "author": "Ibn Jarir Tabariy"
+      },
+      {
+        "key": "ibn-kathir-qisas",
+        "title": "Qisas al-anbiyo",
+        "author": "Ibn Kasir"
+      }
+    ]
+  }
+}

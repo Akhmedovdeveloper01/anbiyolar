@@ -1,0 +1,37 @@
+{
+  "name": "anbiyolar",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Anbiyolar — Payg'ambarlar silsilasi (Qur'on va sahih sunnat asosida)",
+  "scripts": {
+    "dev": "vite",
+    "build": "npm run validate && tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "validate": "node scripts/validate.mjs",
+    "fetch-ayat": "node scripts/fetch-ayat.mjs",
+    "check-refs": "node scripts/check-quran-refs.mjs",
+    "count-mentions": "node scripts/count-mentions.mjs",
+    "list-pending": "node scripts/list-pending.mjs",
+    "verification-report": "node scripts/verification-report.mjs > VERIFICATION.md",
+    "hadith-show": "node scripts/hadith-show.mjs"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "ajv": "^8.17.1",
+    "ajv-formats": "^3.0.1",
+    "topojson-client": "^3.1.0",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11",
+    "world-atlas": "^2.0.2"
+  },
+  "dependencies": {
+    "@fontsource/amiri": "^5.1.0",
+    "@fontsource/scheherazade-new": "^5.1.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.28.0"
+  }
+}

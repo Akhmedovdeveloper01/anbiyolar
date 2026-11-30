@@ -1,0 +1,503 @@
+{
+  "id": "yahyo",
+  "name": {
+    "uz": "Yahyo",
+    "ar": "يحيى"
+  },
+  "honorific": "alayhissalom",
+  "status": "draft",
+  "updated": "2026-11-30",
+  "sections": {
+    "identity": {
+      "titles": [
+        {
+          "text": "Allohdan bo'lgan kalimani (Isoni) tasdiqlovchi, sayyid, nafsini tiyuvchi (hasur) va solihlardan bo'lgan payg'ambar.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 3,
+              "ayah_from": 39,
+              "ayah_to": null,
+              "ref": "Oli Imron surasi, 39",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Undan oldin hech kimga bu ism qo'yilmagan.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 19,
+              "ayah_from": 7,
+              "ayah_to": null,
+              "ref": "Maryam surasi, 7",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Go'dakligida unga hikmat (hukm) berildi; mehribonlik va poklik berildi; taqvodor edi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 19,
+              "ayah_from": 12,
+              "ayah_to": 13,
+              "ref": "Maryam surasi, 12–13",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Ota-onasiga yaxshilik qiluvchi edi; zolim va osiy emas edi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 19,
+              "ayah_from": 14,
+              "ayah_to": null,
+              "ref": "Maryam surasi, 14",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Tug'ilgan kunida, vafot etadigan kunida va tirik holda qayta tiriladigan kunida unga salom bo'lsin.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 19,
+              "ayah_from": 15,
+              "ayah_to": null,
+              "ref": "Maryam surasi, 15",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "quran_mentions": {
+        "count": 5,
+        "method": "Tanzil Usmoniy matnida harakatlar olib tashlanib, «يحيى» shakl(lar)i old qo'shimchalar (و، ف، يا، ل، ب، ك) va tanwinli alif bilan avtomatik sanaldi; «yashaydi» ma'nosidagi fe'l (Anfol 42, Toho 74, A'lo 13) chiqarib tashlandi. Skript: scripts/count-mentions.mjs",
+        "verified": true
+      }
+    },
+    "lineage": {
+      "nasab": [
+        {
+          "text": "Zakariyoning o'g'li; onasi tug'maydigan edi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 19,
+              "ayah_from": 7,
+              "ayah_to": 8,
+              "ref": "Maryam surasi, 7–8",
+              "verified": true
+            },
+            {
+              "type": "quran",
+              "surah": 21,
+              "ayah_from": 90,
+              "ayah_to": null,
+              "ref": "Anbiyo surasi, 90",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Iso bilan xolavachcha.",
+          "grade": "sahih",
+          "sources": [
+            {
+              "type": "hadith",
+              "collection": "Buxoriy",
+              "book": "Kitob bad' al-xalq; Kitob manoqib al-ansor",
+              "chapter": null,
+              "number": "3207, 3887",
+              "numbering": "Muhammad Fuod Abdulboqiy",
+              "narrator": "Molik ibn Sa'sa'a",
+              "authenticity": {
+                "grade": "sahih",
+                "by": "Buxoriy (Sahih kitobiga kiritgan)"
+              },
+              "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+              "verified": true
+            },
+            {
+              "type": "hadith",
+              "collection": "Muslim",
+              "book": "Kitob al-iymon",
+              "chapter": null,
+              "number": "162",
+              "numbering": "Muhammad Fuod Abdulboqiy",
+              "narrator": "Anas ibn Molik",
+              "authenticity": {
+                "grade": "sahih",
+                "by": "Muslim (Sahih kitobiga kiritgan)"
+              },
+              "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "place": [
+        {
+          "text": "Falastinda (Quds atrofida) yashagan degan qavl tafsir va tarix kitoblarida keladi. [Manba tekshirilishi kerak]",
+          "grade": "hasan",
+          "sources": [],
+          "needs_source": true,
+          "approximate": true
+        }
+      ],
+      "region_ids": [
+        "quds"
+      ],
+      "people": []
+    },
+    "era": {
+      "relative": [
+        {
+          "text": "Isoning zamondoshi: Yahyo «Allohdan bo'lgan kalimani tasdiqlovchi» bo'lib keldi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 3,
+              "ayah_from": 39,
+              "ayah_to": null,
+              "ref": "Oli Imron surasi, 39",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "after": [],
+      "before": [],
+      "contemporaries": [
+        "zakariyo",
+        "iso"
+      ]
+    },
+    "dawah": {
+      "message": [
+        {
+          "text": "Kitobni (Tavrotni) quvvat bilan tutishga buyurildi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 19,
+              "ayah_from": 12,
+              "ayah_to": null,
+              "ref": "Maryam surasi, 12",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "response": []
+    },
+    "miracles": [],
+    "events": [
+      {
+        "title": "Tug'ilishi",
+        "claims": [
+          {
+            "text": "Keksa ota va tug'maydigan onadan Allohning xushxabari bilan tug'ildi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 19,
+                "ayah_from": 7,
+                "ayah_to": 9,
+                "ref": "Maryam surasi, 7–9",
+                "verified": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Go'daklikdagi hikmat",
+        "claims": [
+          {
+            "text": "«Ey Yahyo, Kitobni quvvat bilan tut», deyildi; go'dakligida hikmat berildi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 19,
+                "ayah_from": 12,
+                "ayah_to": null,
+                "ref": "Maryam surasi, 12",
+                "verified": true
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "scripture": {
+      "books": [],
+      "claims": [
+        {
+          "text": "Kitobni (ya'ni Tavrotni — tafsirga ko'ra) quvvat bilan tutishga buyurildi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 19,
+              "ayah_from": 12,
+              "ayah_to": null,
+              "ref": "Maryam surasi, 12",
+              "verified": true
+            }
+          ],
+          "note": "Bu yerda «Kitob» Tavrot ekani tafsirchilar qavli."
+        }
+      ]
+    },
+    "ayat": [
+      {
+        "surah": 19,
+        "surah_name": "Maryam",
+        "ayah_from": 7,
+        "ayah_to": null,
+        "arabic": "يَٰزَكَرِيَّآ إِنَّا نُبَشِّرُكَ بِغُلَٰمٍ ٱسْمُهُۥ يَحْيَىٰ لَمْ نَجْعَل لَّهُۥ مِن قَبْلُ سَمِيًّا ۝٧",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "«Ey Zakariyo, albatta Biz senga ismi Yahyo bo'lgan o'g'il xushxabarini beramiz. Undan oldin unga hech kimni ismdosh qilmaganmiz.»",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Ilk bor qo'yilgan ism",
+        "verified": true
+      },
+      {
+        "surah": 19,
+        "surah_name": "Maryam",
+        "ayah_from": 12,
+        "ayah_to": 15,
+        "arabic": "يَٰيَحْيَىٰ خُذِ ٱلْكِتَٰبَ بِقُوَّةٍ وَءَاتَيْنَٰهُ ٱلْحُكْمَ صَبِيًّا ۝١٢ وَحَنَانًا مِّن لَّدُنَّا وَزَكَوٰةً وَكَانَ تَقِيًّا ۝١٣ وَبَرًّۢا بِوَٰلِدَيْهِ وَلَمْ يَكُن جَبَّارًا عَصِيًّا ۝١٤ وَسَلَٰمٌ عَلَيْهِ يَوْمَ وُلِدَ وَيَوْمَ يَمُوتُ وَيَوْمَ يُبْعَثُ حَيًّا ۝١٥",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "«Ey Yahyo, Kitobni quvvat bilan tut». Va unga go'dakligida hikmat berdik. O'z huzurimizdan mehribonlik va poklik ham (berdik). U taqvodor edi. Ota-onasiga yaxshilik qiluvchi edi, zolim va osiy emas edi. Tug'ilgan kunida, vafot etadigan kunida va tirik holda qayta tiriladigan kunida unga salom bo'lsin.",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Yahyoning sifatlari",
+        "verified": true
+      },
+      {
+        "surah": 3,
+        "surah_name": "Oli Imron",
+        "ayah_from": 39,
+        "ayah_to": null,
+        "arabic": "فَنَادَتْهُ ٱلْمَلَٰٓئِكَةُ وَهُوَ قَآئِمٌ يُصَلِّى فِى ٱلْمِحْرَابِ أَنَّ ٱللَّهَ يُبَشِّرُكَ بِيَحْيَىٰ مُصَدِّقًۢا بِكَلِمَةٍ مِّنَ ٱللَّهِ وَسَيِّدًا وَحَصُورًا وَنَبِيًّا مِّنَ ٱلصَّٰلِحِينَ ۝٣٩",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "U mehrobda namoz o'qib turganida farishtalar unga nido qildilar: «Albatta, Alloh senga Yahyo xushxabarini beradi — Allohdan bo'lgan kalimani tasdiqlovchi, sayyid, nafsini tiyuvchi va solihlardan bo'lgan payg'ambar».",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Sayyid va hasur",
+        "verified": true
+      }
+    ],
+    "hadiths": [
+      {
+        "text": "Me'roj hadisida: «...so'ng ikkinchi osmonga ko'tarildik... u yerda ikki xolavachcha — Yahyo va Iso bor edi.»",
+        "arabic": null,
+        "grade": "sahih",
+        "source": {
+          "type": "hadith",
+          "collection": "Buxoriy",
+          "book": "Kitob bad' al-xalq; Kitob manoqib al-ansor",
+          "chapter": null,
+          "number": "3207, 3887",
+          "numbering": "Muhammad Fuod Abdulboqiy",
+          "narrator": "Molik ibn Sa'sa'a",
+          "authenticity": {
+            "grade": "sahih",
+            "by": "Buxoriy (Sahih kitobiga kiritgan)"
+          },
+          "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+          "verified": true
+        },
+        "also_in": [
+          {
+            "type": "hadith",
+            "collection": "Muslim",
+            "book": "Kitob al-iymon",
+            "chapter": null,
+            "number": "162",
+            "numbering": "Muhammad Fuod Abdulboqiy",
+            "narrator": "Anas ibn Molik",
+            "authenticity": {
+              "grade": "sahih",
+              "by": "Muslim (Sahih kitobiga kiritgan)"
+            },
+            "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "Alloh Yahyo ibn Zakariyoga besh kalimani amal qilish va Bani Isroilga ham amal qilishni buyurish bilan buyurdi: Allohga shirk keltirmaslik, namoz, ro'za, sadaqa va Allohni zikr qilish... (uzun hadisning mazmuni)",
+        "arabic": null,
+        "grade": "sahih",
+        "source": {
+          "type": "hadith",
+          "collection": "Termiziy",
+          "book": "Kitob al-amsol",
+          "chapter": null,
+          "number": "2863",
+          "numbering": "sunnah.com raqamlashi (hadith-api)",
+          "narrator": "Horis al-Ash'ariy",
+          "authenticity": {
+            "grade": "sahih",
+            "by": "Albony, Ahmad Shokir: sahih; Bashshor Avvod Ma'ruf: hasan sahih"
+          },
+          "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi; baholar hadith-api ma'lumotidan",
+          "verified": true
+        }
+      }
+    ],
+    "lessons": [
+      {
+        "text": "Yoshlikdan ilm va hikmatga intilish.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 19,
+            "ayah_from": 12,
+            "ayah_to": null,
+            "ref": "Maryam surasi, 12",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "Ota-onaga yaxshilik va kibrdan uzoq bo'lish — payg'ambar sifati.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 19,
+            "ayah_from": 14,
+            "ayah_to": null,
+            "ref": "Maryam surasi, 14",
+            "verified": true
+          }
+        ]
+      }
+    ],
+    "disputed": [
+      {
+        "text": "«Hasur» so'zining ma'nosi — nafsini gunohdan tiyuvchi; jismoniy nuqson degan ma'no rad etilgan.",
+        "grade": "ixtilofli",
+        "sources": [
+          {
+            "type": "tafsir",
+            "work": "Tafsir al-Qur'on al-Azim",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": "Oli Imron: 39",
+            "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Oli Imron: 39 oyat tafsiri",
+            "verified": false
+          },
+          {
+            "type": "tafsir",
+            "work": "Al-Jome' li ahkom al-Qur'on",
+            "author": "Qurtubiy",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": "Oli Imron: 39",
+            "ref": "Qurtubiy, «Al-Jome' li ahkom al-Qur'on», Oli Imron: 39 oyat tafsiri",
+            "verified": false
+          }
+        ]
+      },
+      {
+        "text": "Yahyoning bir podshoh (yoki uning ayoli) talabi bilan o'ldirilgani haqidagi qissa tarix kitoblaridan.",
+        "grade": "ixtilofli",
+        "sources": [
+          {
+            "type": "tarix",
+            "work": "Qisas al-anbiyo",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": null,
+            "ref": "Ibn Kasir, «Qisas al-anbiyo», Yahyo qissasi",
+            "verified": false
+          }
+        ]
+      },
+      {
+        "text": "Yahyoning boshi Damashqdagi masjidda dafn qilingani haqidagi rivoyat ixtilofli.",
+        "grade": "ixtilofli",
+        "sources": [
+          {
+            "type": "tarix",
+            "work": "Qisas al-anbiyo",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": null,
+            "ref": "Ibn Kasir, «Qisas al-anbiyo», Yahyo qissasi",
+            "verified": false
+          }
+        ]
+      }
+    ],
+    "bibliography": [
+      {
+        "key": "tanzil-uthmani",
+        "title": "Qur'oni Karim, Usmoniy matn (Tanzil Project, v1.1)",
+        "author": "Tanzil Project",
+        "edition": "tanzil.net, CC BY 3.0"
+      },
+      {
+        "key": "anbiyolar-draft",
+        "title": "O'zbekcha ma'no tarjimasi — loyiha ishchi tarjimasi (mutaxassis tekshiruvi talab qilinadi)"
+      },
+      {
+        "key": "bukhari",
+        "title": "Al-Jome' as-sahih",
+        "author": "Imom Buxoriy"
+      },
+      {
+        "key": "muslim",
+        "title": "Al-Musnad as-sahih",
+        "author": "Imom Muslim"
+      },
+      {
+        "key": "tirmidhi",
+        "title": "Sunan (Al-Jome')",
+        "author": "Imom Termiziy"
+      },
+      {
+        "key": "ibn-kathir-tafsir",
+        "title": "Tafsir al-Qur'on al-Azim",
+        "author": "Ibn Kasir"
+      },
+      {
+        "key": "qurtubi",
+        "title": "Al-Jome' li ahkom al-Qur'on",
+        "author": "Qurtubiy"
+      },
+      {
+        "key": "ibn-kathir-qisas",
+        "title": "Qisas al-anbiyo",
+        "author": "Ibn Kasir"
+      }
+    ]
+  }
+}

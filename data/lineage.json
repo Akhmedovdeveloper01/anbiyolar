@@ -1,0 +1,604 @@
+{
+  "links": [
+    {
+      "from": "ibrohim",
+      "to": "ismoil",
+      "relation": "father_of",
+      "basis": {
+        "text": "Ibrohimga keksaligida Ismoil va Ishoq berildi.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 14,
+            "ayah_from": 39,
+            "ayah_to": null,
+            "ref": "Ibrohim surasi, 39",
+            "verified": true
+          }
+        ]
+      }
+    },
+    {
+      "from": "ibrohim",
+      "to": "ishoq",
+      "relation": "father_of",
+      "basis": {
+        "text": "Ibrohimga keksaligida Ismoil va Ishoq berildi.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 14,
+            "ayah_from": 39,
+            "ayah_to": null,
+            "ref": "Ibrohim surasi, 39",
+            "verified": true
+          }
+        ]
+      }
+    },
+    {
+      "from": "ishoq",
+      "to": "yaqub",
+      "relation": "father_of",
+      "basis": {
+        "text": "Ishoq va undan keyin Ya'qub xushxabari.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 11,
+            "ayah_from": 71,
+            "ayah_to": null,
+            "ref": "Hud surasi, 71",
+            "verified": true
+          }
+        ]
+      }
+    },
+    {
+      "from": "yaqub",
+      "to": "yusuf",
+      "relation": "father_of",
+      "basis": {
+        "text": "Yusuf otasi Ya'qubga tushini aytdi.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 12,
+            "ayah_from": 4,
+            "ayah_to": 6,
+            "ref": "Yusuf surasi, 4–6",
+            "verified": true
+          }
+        ]
+      }
+    },
+    {
+      "from": "dovud",
+      "to": "sulaymon",
+      "relation": "father_of",
+      "basis": {
+        "text": "Dovudga Sulaymonni berdik.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 38,
+            "ayah_from": 30,
+            "ayah_to": null,
+            "ref": "Sod surasi, 30",
+            "verified": true
+          },
+          {
+            "type": "quran",
+            "surah": 27,
+            "ayah_from": 16,
+            "ayah_to": null,
+            "ref": "Naml surasi, 16",
+            "verified": true
+          }
+        ]
+      }
+    },
+    {
+      "from": "zakariyo",
+      "to": "yahyo",
+      "relation": "father_of",
+      "basis": {
+        "text": "Zakariyoga Yahyo berildi.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 19,
+            "ayah_from": 7,
+            "ayah_to": null,
+            "ref": "Maryam surasi, 7",
+            "verified": true
+          },
+          {
+            "type": "quran",
+            "surah": 21,
+            "ayah_from": 90,
+            "ayah_to": null,
+            "ref": "Anbiyo surasi, 90",
+            "verified": true
+          }
+        ]
+      }
+    },
+    {
+      "from": "horun",
+      "to": "muso",
+      "relation": "brother_of",
+      "basis": {
+        "text": "«Akam Horun».",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 20,
+            "ayah_from": 30,
+            "ayah_to": null,
+            "ref": "Toho surasi, 30",
+            "verified": true
+          },
+          {
+            "type": "quran",
+            "surah": 28,
+            "ayah_from": 34,
+            "ayah_to": null,
+            "ref": "Qasas surasi, 34",
+            "verified": true
+          }
+        ]
+      }
+    },
+    {
+      "from": "yahyo",
+      "to": "iso",
+      "relation": "relative_of",
+      "basis": {
+        "text": "Yahyo va Iso — xolavachchalar.",
+        "grade": "sahih",
+        "sources": [
+          {
+            "type": "hadith",
+            "collection": "Muslim",
+            "book": "Kitob al-iymon",
+            "chapter": null,
+            "number": "162",
+            "numbering": "Muhammad Fuod Abdulboqiy",
+            "narrator": "Anas ibn Molik",
+            "authenticity": {
+              "grade": "sahih",
+              "by": "Muslim (Sahih kitobiga kiritgan)"
+            },
+            "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+            "verified": true
+          }
+        ]
+      }
+    },
+    {
+      "from": "lut",
+      "to": "ibrohim",
+      "relation": "nephew_of",
+      "basis": {
+        "text": "Lut — Ibrohimning jiyani (tarix va tafsir).",
+        "grade": "hasan",
+        "sources": [
+          {
+            "type": "tarix",
+            "work": "Qisas al-anbiyo",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": null,
+            "ref": "Ibn Kasir, «Qisas al-anbiyo», Lut qissasi",
+            "verified": false
+          },
+          {
+            "type": "tafsir",
+            "work": "Tafsir al-Qur'on al-Azim",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": "Ankabut: 26",
+            "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Ankabut: 26 oyat tafsiri",
+            "verified": false
+          }
+        ]
+      }
+    },
+    {
+      "from": "nuh",
+      "to": "odam",
+      "relation": "descendant_of",
+      "basis": {
+        "text": "Payg'ambarlar «Odam zurriyotidan va Nuh bilan ko'targanlarimizdan».",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 19,
+            "ayah_from": 58,
+            "ayah_to": null,
+            "ref": "Maryam surasi, 58",
+            "verified": true
+          }
+        ]
+      }
+    },
+    {
+      "from": "ibrohim",
+      "to": "nuh",
+      "relation": "descendant_of",
+      "basis": {
+        "text": "Nuh va Ibrohim zurriyotida payg'ambarlik va kitob qilindi; Ibrohim Nuh zurriyotidan.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 57,
+            "ayah_from": 26,
+            "ayah_to": null,
+            "ref": "Hadid surasi, 26",
+            "verified": true
+          },
+          {
+            "type": "quran",
+            "surah": 19,
+            "ayah_from": 58,
+            "ayah_to": null,
+            "ref": "Maryam surasi, 58",
+            "verified": true
+          }
+        ]
+      }
+    },
+    {
+      "from": "yaqub",
+      "to": "ibrohim",
+      "relation": "descendant_of",
+      "basis": {
+        "text": "«Ibrohim va Isroil zurriyotidan».",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 19,
+            "ayah_from": 58,
+            "ayah_to": null,
+            "ref": "Maryam surasi, 58",
+            "verified": true
+          }
+        ]
+      }
+    },
+    {
+      "from": "muhammad",
+      "to": "ismoil",
+      "relation": "descendant_of",
+      "basis": {
+        "text": "Alloh Ismoil bolalaridan Kinonani... va Bani Hoshimdan meni tanladi.",
+        "grade": "sahih",
+        "sources": [
+          {
+            "type": "hadith",
+            "collection": "Muslim",
+            "book": "Kitob al-foza'il",
+            "chapter": null,
+            "number": "2276",
+            "numbering": "Muhammad Fuod Abdulboqiy",
+            "narrator": "Vosila ibn al-Asqa'",
+            "authenticity": {
+              "grade": "sahih",
+              "by": "Muslim (Sahih kitobiga kiritgan)"
+            },
+            "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+            "verified": true
+          }
+        ]
+      }
+    },
+    {
+      "from": "muso",
+      "to": "yaqub",
+      "relation": "descendant_of",
+      "basis": {
+        "text": "Muso va Horun — Bani Isroil (Ya'qub avlodi)dan.",
+        "grade": "hasan",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 19,
+            "ayah_from": 58,
+            "ayah_to": null,
+            "ref": "Maryam surasi, 58",
+            "verified": true
+          },
+          {
+            "type": "tafsir",
+            "work": "Tafsir al-Qur'on al-Azim",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": "Maryam: 58",
+            "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Maryam: 58 oyat tafsiri",
+            "verified": false
+          }
+        ]
+      }
+    },
+    {
+      "from": "dovud",
+      "to": "yaqub",
+      "relation": "descendant_of",
+      "basis": {
+        "text": "Dovud — Bani Isroildan (Yahudo sibti).",
+        "grade": "hasan",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 6,
+            "ayah_from": 84,
+            "ayah_to": null,
+            "ref": "An'om surasi, 84",
+            "verified": true
+          },
+          {
+            "type": "tarix",
+            "work": "Qisas al-anbiyo",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": null,
+            "ref": "Ibn Kasir, «Qisas al-anbiyo», Dovud qissasi",
+            "verified": false
+          }
+        ]
+      }
+    },
+    {
+      "from": "zakariyo",
+      "to": "yaqub",
+      "relation": "descendant_of",
+      "basis": {
+        "text": "Zakariyo — Bani Isroildan; Ya'qub oilasiga merosxo'r so'ragan.",
+        "grade": "hasan",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 19,
+            "ayah_from": 6,
+            "ayah_to": null,
+            "ref": "Maryam surasi, 6",
+            "verified": true
+          }
+        ]
+      }
+    },
+    {
+      "from": "iso",
+      "to": "yaqub",
+      "relation": "descendant_of",
+      "basis": {
+        "text": "Iso onasi Maryam orqali Imron oilasidan — Bani Isroildan.",
+        "grade": "hasan",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 3,
+            "ayah_from": 33,
+            "ayah_to": null,
+            "ref": "Oli Imron surasi, 33",
+            "verified": true
+          },
+          {
+            "type": "quran",
+            "surah": 61,
+            "ayah_from": 6,
+            "ayah_to": null,
+            "ref": "Sof surasi, 6",
+            "verified": true
+          },
+          {
+            "type": "tafsir",
+            "work": "Tafsir al-Qur'on al-Azim",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": "Oli Imron: 33",
+            "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Oli Imron: 33 oyat tafsiri",
+            "verified": false
+          }
+        ]
+      }
+    },
+    {
+      "from": "yunus",
+      "to": "yaqub",
+      "relation": "descendant_of",
+      "basis": {
+        "text": "Yunus — Bani Isroil payg'ambarlaridan.",
+        "grade": "ixtilofli",
+        "sources": [
+          {
+            "type": "tarix",
+            "work": "Qisas al-anbiyo",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": null,
+            "ref": "Ibn Kasir, «Qisas al-anbiyo», Yunus qissasi",
+            "verified": false
+          }
+        ]
+      }
+    },
+    {
+      "from": "ilyos",
+      "to": "horun",
+      "relation": "descendant_of",
+      "basis": {
+        "text": "Ilyosning nasabi Horunga yetkaziladi (tarix).",
+        "grade": "isroiliyyot",
+        "sources": [
+          {
+            "type": "tarix",
+            "work": "Qisas al-anbiyo",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": null,
+            "ref": "Ibn Kasir, «Qisas al-anbiyo», Ilyos qissasi",
+            "verified": false
+          }
+        ]
+      }
+    },
+    {
+      "from": "idris",
+      "to": "odam",
+      "relation": "descendant_of",
+      "basis": {
+        "text": "Idris (Axnux) — Odamning avlodi (tarix).",
+        "grade": "isroiliyyot",
+        "sources": [
+          {
+            "type": "tarix",
+            "work": "Qisas al-anbiyo",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": null,
+            "ref": "Ibn Kasir, «Qisas al-anbiyo», Idris qissasi",
+            "verified": false
+          }
+        ]
+      }
+    },
+    {
+      "from": "nuh",
+      "to": "idris",
+      "relation": "descendant_of",
+      "basis": {
+        "text": "Nuh — Idrisning (Axnuxning) chevarasi degan nasabnoma.",
+        "grade": "isroiliyyot",
+        "sources": [
+          {
+            "type": "tarix",
+            "work": "Qisas al-anbiyo",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": null,
+            "ref": "Ibn Kasir, «Qisas al-anbiyo», Nuh qissasi",
+            "verified": false
+          }
+        ]
+      }
+    },
+    {
+      "from": "hud",
+      "to": "nuh",
+      "relation": "descendant_of",
+      "basis": {
+        "text": "Hud — Nuhning o'g'li Som avlodidan (tarix).",
+        "grade": "ixtilofli",
+        "sources": [
+          {
+            "type": "tarix",
+            "work": "Qisas al-anbiyo",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": null,
+            "ref": "Ibn Kasir, «Qisas al-anbiyo», Hud qissasi",
+            "verified": false
+          }
+        ]
+      }
+    },
+    {
+      "from": "solih",
+      "to": "nuh",
+      "relation": "descendant_of",
+      "basis": {
+        "text": "Solih — Nuh avlodidan (tarix).",
+        "grade": "ixtilofli",
+        "sources": [
+          {
+            "type": "tarix",
+            "work": "Qisas al-anbiyo",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": null,
+            "ref": "Ibn Kasir, «Qisas al-anbiyo», Solih qissasi",
+            "verified": false
+          }
+        ]
+      }
+    },
+    {
+      "from": "ayyub",
+      "to": "ishoq",
+      "relation": "descendant_of",
+      "basis": {
+        "text": "Ayyub — Ishoq avlodidan (Iys orqali) degan nasab.",
+        "grade": "isroiliyyot",
+        "sources": [
+          {
+            "type": "tarix",
+            "work": "Qisas al-anbiyo",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": null,
+            "ref": "Ibn Kasir, «Qisas al-anbiyo», Ayyub qissasi",
+            "verified": false
+          }
+        ]
+      }
+    },
+    {
+      "from": "shuayb",
+      "to": "ibrohim",
+      "relation": "descendant_of",
+      "basis": {
+        "text": "Shuayb — Ibrohim avlodidan (Madyan orqali) degan qavl.",
+        "grade": "ixtilofli",
+        "sources": [
+          {
+            "type": "tarix",
+            "work": "Qisas al-anbiyo",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": null,
+            "ref": "Ibn Kasir, «Qisas al-anbiyo», Shuayb qissasi",
+            "verified": false
+          }
+        ]
+      }
+    }
+  ]
+}

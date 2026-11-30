@@ -1,0 +1,228 @@
+{
+  "id": "luqmon",
+  "name": {
+    "uz": "Luqmon",
+    "ar": "لقمان"
+  },
+  "status": "draft",
+  "summary": [
+    {
+      "text": "Alloh Luqmonga hikmat berdi: «Allohga shukr qil».",
+      "grade": "quran",
+      "sources": [
+        {
+          "type": "quran",
+          "surah": 31,
+          "ayah_from": 12,
+          "ayah_to": null,
+          "ref": "Luqmon surasi, 12",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "text": "O'g'liga nasihat qildi: «Allohga shirk keltirma, albatta shirk ulug' zulmdir».",
+      "grade": "quran",
+      "sources": [
+        {
+          "type": "quran",
+          "surah": 31,
+          "ayah_from": 13,
+          "ayah_to": null,
+          "ref": "Luqmon surasi, 13",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "text": "Namoz, amri ma'ruf, sabr, kibrdan saqlanish va odobga oid nasihatlar qildi.",
+      "grade": "quran",
+      "sources": [
+        {
+          "type": "quran",
+          "surah": 31,
+          "ayah_from": 16,
+          "ayah_to": 19,
+          "ref": "Luqmon surasi, 16–19",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "question": "Luqmon payg'ambarmi yoki hikmat berilgan solih kishimi?",
+  "views": [
+    {
+      "position": "Hikmat berilgan solih kishi, payg'ambar emas",
+      "held_by": [
+        "Salafning ko'pchiligi; Ibn Kasir shuni naql qilgan",
+        "[Manba tekshirilishi kerak]"
+      ],
+      "grade": "ixtilofli",
+      "sources": [
+        {
+          "type": "tafsir",
+          "work": "Tafsir al-Qur'on al-Azim",
+          "author": "Ibn Kasir",
+          "edition": null,
+          "volume": null,
+          "page": null,
+          "on_ayah": "Luqmon: 12",
+          "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Luqmon: 12 oyat tafsiri",
+          "verified": false
+        }
+      ],
+      "evidence": "Oyatda faqat «hikmat» berilgani aytilgan, payg'ambarlik zikr qilinmagan.",
+      "needs_source": true
+    },
+    {
+      "position": "Payg'ambar",
+      "held_by": [
+        "Ikrimadan rivoyat qilingan (ozchilik)",
+        "[Manba tekshirilishi kerak]"
+      ],
+      "grade": "ixtilofli",
+      "sources": [
+        {
+          "type": "tafsir",
+          "work": "Tafsir al-Qur'on al-Azim",
+          "author": "Ibn Kasir",
+          "edition": null,
+          "volume": null,
+          "page": null,
+          "on_ayah": "Luqmon: 12",
+          "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Luqmon: 12 oyat tafsiri",
+          "verified": false
+        }
+      ],
+      "needs_source": true
+    }
+  ],
+  "ayat": [
+    {
+      "surah": 31,
+      "surah_name": "Luqmon",
+      "ayah_from": 12,
+      "ayah_to": 13,
+      "arabic": "وَلَقَدْ ءَاتَيْنَا لُقْمَٰنَ ٱلْحِكْمَةَ أَنِ ٱشْكُرْ لِلَّهِ وَمَن يَشْكُرْ فَإِنَّمَا يَشْكُرُ لِنَفْسِهِۦ وَمَن كَفَرَ فَإِنَّ ٱللَّهَ غَنِىٌّ حَمِيدٌ ۝١٢ وَإِذْ قَالَ لُقْمَٰنُ لِٱبْنِهِۦ وَهُوَ يَعِظُهُۥ يَٰبُنَىَّ لَا تُشْرِكْ بِٱللَّهِ إِنَّ ٱلشِّرْكَ لَظُلْمٌ عَظِيمٌ ۝١٣",
+      "arabic_source": "tanzil-uthmani",
+      "translation": "Darhaqiqat, Luqmonga hikmat berdik: «Allohga shukr qil». Kim shukr qilsa, o'zi uchun shukr qiladi. Kim noshukrlik qilsa, albatta Alloh behojat va maqtovga loyiqdir. Eslang, Luqmon o'g'liga nasihat qilib dedi: «Ey o'g'ilcham, Allohga shirk keltirma. Albatta, shirk ulug' zulmdir».",
+      "translation_source": "anbiyolar-draft",
+      "topic": "Hikmat va birinchi nasihat",
+      "verified": true
+    },
+    {
+      "surah": 31,
+      "surah_name": "Luqmon",
+      "ayah_from": 17,
+      "ayah_to": 19,
+      "arabic": "يَٰبُنَىَّ أَقِمِ ٱلصَّلَوٰةَ وَأْمُرْ بِٱلْمَعْرُوفِ وَٱنْهَ عَنِ ٱلْمُنكَرِ وَٱصْبِرْ عَلَىٰ مَآ أَصَابَكَ إِنَّ ذَٰلِكَ مِنْ عَزْمِ ٱلْأُمُورِ ۝١٧ وَلَا تُصَعِّرْ خَدَّكَ لِلنَّاسِ وَلَا تَمْشِ فِى ٱلْأَرْضِ مَرَحًا إِنَّ ٱللَّهَ لَا يُحِبُّ كُلَّ مُخْتَالٍ فَخُورٍ ۝١٨ وَٱقْصِدْ فِى مَشْيِكَ وَٱغْضُضْ مِن صَوْتِكَ إِنَّ أَنكَرَ ٱلْأَصْوَٰتِ لَصَوْتُ ٱلْحَمِيرِ ۝١٩",
+      "arabic_source": "tanzil-uthmani",
+      "translation": "«Ey o'g'ilcham, namozni qoim qil, yaxshilikka buyur, yomonlikdan qaytar va senga yetgan musibatga sabr qil. Albatta, bu qat'iy ishlardandir. Odamlardan yuzingni burma va yerda kibr bilan yurma. Albatta, Alloh har bir kibrli, maqtanchoqni sevmaydi. Yurishingda o'rtacha bo'l va ovozingni past qil. Albatta, ovozlarning eng yomoni eshaklarning ovozidir.»",
+      "translation_source": "anbiyolar-draft",
+      "topic": "Nasihatlar",
+      "verified": true
+    }
+  ],
+  "hadiths": [
+    {
+      "text": "«Iymon keltirib, iymonlarini zulm bilan aralashtirmaganlar» (6:82) oyati nozil bo'lganda sahobalarga og'ir botdi. Payg'ambar ﷺ: «Bu siz o'ylagandek emas, bu Luqmon o'g'liga aytgan so'z: «Albatta, shirk ulug' zulmdir»», dedi.",
+      "arabic": null,
+      "grade": "sahih",
+      "source": {
+        "type": "hadith",
+        "collection": "Buxoriy",
+        "book": "Kitob al-iymon; Kitob ahodis al-anbiyo; Kitob at-tafsir",
+        "chapter": null,
+        "number": "32, 3360, 4776",
+        "numbering": "Muhammad Fuod Abdulboqiy",
+        "narrator": "Abdulloh ibn Mas'ud",
+        "authenticity": {
+          "grade": "sahih",
+          "by": "Buxoriy (Sahih kitobiga kiritgan)"
+        },
+        "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+        "verified": true
+      },
+      "also_in": [
+        {
+          "type": "hadith",
+          "collection": "Muslim",
+          "book": "Kitob al-iymon",
+          "chapter": null,
+          "number": "124",
+          "numbering": "Muhammad Fuod Abdulboqiy",
+          "narrator": "Abdulloh ibn Mas'ud",
+          "authenticity": {
+            "grade": "sahih",
+            "by": "Muslim (Sahih kitobiga kiritgan)"
+          },
+          "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "weak_reports": [
+    {
+      "text": "Luqmonning habash (yoki nubiyalik) qul, duradgor yoki tikuvchi bo'lgani haqidagi qavllar tafsirlarda keladi; aniq emas.",
+      "grade": "ixtilofli",
+      "sources": [
+        {
+          "type": "tafsir",
+          "work": "Tafsir al-Qur'on al-Azim",
+          "author": "Ibn Kasir",
+          "edition": null,
+          "volume": null,
+          "page": null,
+          "on_ayah": "Luqmon: 12",
+          "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Luqmon: 12 oyat tafsiri",
+          "verified": false
+        }
+      ]
+    },
+    {
+      "text": "Luqmonga nisbat berilgan ko'plab hikmatli so'zlarning aksariyati sanadsiz.",
+      "grade": "zaif",
+      "sources": [
+        {
+          "type": "tafsir",
+          "work": "Tafsir al-Qur'on al-Azim",
+          "author": "Ibn Kasir",
+          "edition": null,
+          "volume": null,
+          "page": null,
+          "on_ayah": "Luqmon: 12",
+          "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Luqmon: 12 oyat tafsiri",
+          "verified": false
+        }
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "key": "tanzil-uthmani",
+      "title": "Qur'oni Karim, Usmoniy matn (Tanzil Project, v1.1)",
+      "author": "Tanzil Project",
+      "edition": "tanzil.net, CC BY 3.0"
+    },
+    {
+      "key": "anbiyolar-draft",
+      "title": "O'zbekcha ma'no tarjimasi — loyiha ishchi tarjimasi (mutaxassis tekshiruvi talab qilinadi)"
+    },
+    {
+      "key": "bukhari",
+      "title": "Al-Jome' as-sahih",
+      "author": "Imom Buxoriy"
+    },
+    {
+      "key": "muslim",
+      "title": "Al-Musnad as-sahih",
+      "author": "Imom Muslim"
+    },
+    {
+      "key": "ibn-kathir-tafsir",
+      "title": "Tafsir al-Qur'on al-Azim",
+      "author": "Ibn Kasir"
+    }
+  ]
+}

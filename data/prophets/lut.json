@@ -1,0 +1,857 @@
+{
+  "id": "lut",
+  "name": {
+    "uz": "Lut",
+    "ar": "لوط"
+  },
+  "honorific": "alayhissalom",
+  "status": "draft",
+  "updated": "2026-11-30",
+  "sections": {
+    "identity": {
+      "titles": [
+        {
+          "text": "Yuborilgan rasullardan.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 37,
+              "ayah_from": 133,
+              "ayah_to": null,
+              "ref": "Soffot surasi, 133",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Alloh unga hukm va ilm berdi va uni solihlardan qildi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 21,
+              "ayah_from": 74,
+              "ayah_to": 75,
+              "ref": "Anbiyo surasi, 74–75",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Qavmining «birodari» va ularga «ishonchli rasul».",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 26,
+              "ayah_from": 161,
+              "ayah_to": 162,
+              "ref": "Shuaro surasi, 161–162",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "quran_mentions": {
+        "count": 27,
+        "method": "Tanzil Usmoniy matnida harakatlar olib tashlanib, «لوط» shakl(lar)i old qo'shimchalar (و، ف، يا، ل، ب، ك) va tanwinli alif bilan avtomatik sanaldi. Skript: scripts/count-mentions.mjs",
+        "verified": true
+      }
+    },
+    "lineage": {
+      "nasab": [
+        {
+          "text": "Ibrohimga iymon keltirgan va u bilan birga hijrat qilgan.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 29,
+              "ayah_from": 26,
+              "ayah_to": null,
+              "ref": "Ankabut surasi, 26",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Ibrohimning jiyani (akasi Horonning o'g'li) ekani tarix va tafsir kitoblarida keladi.",
+          "grade": "hasan",
+          "sources": [
+            {
+              "type": "tarix",
+              "work": "Qisas al-anbiyo",
+              "author": "Ibn Kasir",
+              "edition": null,
+              "volume": null,
+              "page": null,
+              "on_ayah": null,
+              "ref": "Ibn Kasir, «Qisas al-anbiyo», Lut qissasi",
+              "verified": false
+            },
+            {
+              "type": "tafsir",
+              "work": "Tafsir al-Qur'on al-Azim",
+              "author": "Ibn Kasir",
+              "edition": null,
+              "volume": null,
+              "page": null,
+              "on_ayah": "Ankabut: 26",
+              "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Ankabut: 26 oyat tafsiri",
+              "verified": false
+            }
+          ]
+        },
+        {
+          "text": "Xotini iymonsiz edi va u halok bo'lganlar bilan qoldi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 7,
+              "ayah_from": 83,
+              "ayah_to": null,
+              "ref": "A'rof surasi, 83",
+              "verified": true
+            },
+            {
+              "type": "quran",
+              "surah": 66,
+              "ayah_from": 10,
+              "ayah_to": null,
+              "ref": "Tahrim surasi, 10",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "place": [
+        {
+          "text": "Ibrohim bilan birga barakali yerga qutqarildi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 21,
+              "ayah_from": 71,
+              "ayah_to": null,
+              "ref": "Anbiyo surasi, 71",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Qavmining shaharlari «mu'tafikot» (ag'darilganlar) deb ataladi; ular hali mavjud yo'l ustida va qurayshliklar ertayu kech ular yonidan o'tadilar.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 9,
+              "ayah_from": 70,
+              "ayah_to": null,
+              "ref": "Tavba surasi, 70",
+              "verified": true
+            },
+            {
+              "type": "quran",
+              "surah": 15,
+              "ayah_from": 76,
+              "ayah_to": null,
+              "ref": "Hijr surasi, 76",
+              "verified": true
+            },
+            {
+              "type": "quran",
+              "surah": 37,
+              "ayah_from": 137,
+              "ayah_to": 138,
+              "ref": "Soffot surasi, 137–138",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Bu shaharlar O'lik dengiz (Bahr Lut) atrofida bo'lgani tafsir va tarix kitoblarida keladi.",
+          "grade": "hasan",
+          "sources": [
+            {
+              "type": "tafsir",
+              "work": "Tafsir al-Qur'on al-Azim",
+              "author": "Ibn Kasir",
+              "edition": null,
+              "volume": null,
+              "page": null,
+              "on_ayah": "Hijr: 76",
+              "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Hijr: 76 oyat tafsiri",
+              "verified": false
+            },
+            {
+              "type": "tarix",
+              "work": "Qisas al-anbiyo",
+              "author": "Ibn Kasir",
+              "edition": null,
+              "volume": null,
+              "page": null,
+              "on_ayah": null,
+              "ref": "Ibn Kasir, «Qisas al-anbiyo», Lut qissasi",
+              "verified": false
+            }
+          ],
+          "approximate": true
+        }
+      ],
+      "region_ids": [
+        "olik-dengiz"
+      ],
+      "people": [
+        {
+          "text": "Ulardan oldin olamlarda hech kim qilmagan fahsh ishni qilar edilar: ayollarni qo'yib, erkaklarga shahvat bilan borar edilar.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 7,
+              "ayah_from": 80,
+              "ayah_to": 81,
+              "ref": "A'rof surasi, 80–81",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Yo'l to'sar va majlislarida munkar ishlarni qilar edilar.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 29,
+              "ayah_from": 29,
+              "ayah_to": null,
+              "ref": "Ankabut surasi, 29",
+              "verified": true
+            }
+          ]
+        }
+      ]
+    },
+    "era": {
+      "relative": [
+        {
+          "text": "Ibrohimning zamondoshi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 29,
+              "ayah_from": 26,
+              "ayah_to": null,
+              "ref": "Ankabut surasi, 26",
+              "verified": true
+            },
+            {
+              "type": "quran",
+              "surah": 11,
+              "ayah_from": 74,
+              "ayah_to": null,
+              "ref": "Hud surasi, 74",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "after": [
+        "ibrohim"
+      ],
+      "before": [],
+      "contemporaries": [
+        "ibrohim"
+      ]
+    },
+    "dawah": {
+      "message": [
+        {
+          "text": "Taqvo va itoatga chaqirdi, da'vati uchun haq so'ramadi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 26,
+              "ayah_from": 161,
+              "ayah_to": 164,
+              "ref": "Shuaro surasi, 161–164",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Fahsh ishni tark etishga va Allohning juft qilib yaratganiga qaytishga chaqirdi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 26,
+              "ayah_from": 165,
+              "ayah_to": 166,
+              "ref": "Shuaro surasi, 165–166",
+              "verified": true
+            },
+            {
+              "type": "quran",
+              "surah": 7,
+              "ayah_from": 80,
+              "ayah_to": 81,
+              "ref": "A'rof surasi, 80–81",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "response": [
+        {
+          "text": "«Lut oilasini shahringizdan chiqaringlar, ular poklanadigan odamlar», dedilar.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 7,
+              "ayah_from": 82,
+              "ayah_to": null,
+              "ref": "A'rof surasi, 82",
+              "verified": true
+            },
+            {
+              "type": "quran",
+              "surah": 27,
+              "ayah_from": 56,
+              "ayah_to": null,
+              "ref": "Naml surasi, 56",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "«Agar rostgo'ylardan bo'lsang, bizga Allohning azobini keltir», dedilar.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 29,
+              "ayah_from": 29,
+              "ayah_to": null,
+              "ref": "Ankabut surasi, 29",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "«Agar to'xtamasang, albatta chiqarib yuborilganlardan bo'lasan», deb tahdid qildilar.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 26,
+              "ayah_from": 167,
+              "ayah_to": null,
+              "ref": "Shuaro surasi, 167",
+              "verified": true
+            }
+          ]
+        }
+      ]
+    },
+    "miracles": [
+      {
+        "text": "Farishtalar mehmonlariga hujum qilmoqchi bo'lganlarning ko'zlarini ko'r qildi.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 54,
+            "ayah_from": 37,
+            "ayah_to": null,
+            "ref": "Qamar surasi, 37",
+            "verified": true
+          }
+        ]
+      }
+    ],
+    "events": [
+      {
+        "title": "Farishtalar mehmon bo'lib kelishi",
+        "claims": [
+          {
+            "text": "Farishtalar Lutga kelganda, u ular sababli g'amgin bo'ldi va «Bu og'ir kun», dedi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 11,
+                "ayah_from": 77,
+                "ayah_to": null,
+                "ref": "Hud surasi, 77",
+                "verified": true
+              }
+            ]
+          },
+          {
+            "text": "Qavmi unga shoshib keldi. U: «Ey qavmim, mana bu qizlarim, ular sizlar uchun pokroq», dedi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 11,
+                "ayah_from": 78,
+                "ayah_to": null,
+                "ref": "Hud surasi, 78",
+                "verified": true
+              }
+            ]
+          },
+          {
+            "text": "«Qani endi sizlarga qarshi kuchim bo'lsa yoki mustahkam tayanchga suyansam», dedi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 11,
+                "ayah_from": 80,
+                "ayah_to": null,
+                "ref": "Hud surasi, 80",
+                "verified": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Tunda chiqib ketish buyrug'i",
+        "claims": [
+          {
+            "text": "Farishtalar: «Biz Robbingning elchilarimiz, ular senga yeta olmaydi. Ahling bilan tunda yo'lga chiq, hech biringiz ortga qaramasin, faqat xotining (qoladi)», dedilar.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 11,
+                "ayah_from": 81,
+                "ayah_to": null,
+                "ref": "Hud surasi, 81",
+                "verified": true
+              },
+              {
+                "type": "quran",
+                "surah": 15,
+                "ayah_from": 65,
+                "ayah_to": null,
+                "ref": "Hijr surasi, 65",
+                "verified": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Halokat",
+        "claims": [
+          {
+            "text": "Tong chog'ida shaharning yuqorisini quyisi qildik va ular ustiga sopol toshlar yog'dirdik.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 11,
+                "ayah_from": 82,
+                "ayah_to": null,
+                "ref": "Hud surasi, 82",
+                "verified": true
+              },
+              {
+                "type": "quran",
+                "surah": 15,
+                "ayah_from": 73,
+                "ayah_to": 74,
+                "ref": "Hijr surasi, 73–74",
+                "verified": true
+              }
+            ]
+          },
+          {
+            "text": "U yerdagi mo'minlardan faqat bir xonadon — musulmonlar xonadoni topildi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 51,
+                "ayah_from": 35,
+                "ayah_to": 36,
+                "ref": "Zoriyot surasi, 35–36",
+                "verified": true
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "scripture": {
+      "books": [],
+      "claims": [
+        {
+          "text": "Qur'onda Lutga alohida kitob berilgani zikr qilinmagan.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 21,
+              "ayah_from": 74,
+              "ayah_to": null,
+              "ref": "Anbiyo surasi, 74",
+              "verified": true
+            }
+          ],
+          "note": "Salbiy xulosa."
+        }
+      ]
+    },
+    "ayat": [
+      {
+        "surah": 7,
+        "surah_name": "A'rof",
+        "ayah_from": 80,
+        "ayah_to": 81,
+        "arabic": "وَلُوطًا إِذْ قَالَ لِقَوْمِهِۦٓ أَتَأْتُونَ ٱلْفَٰحِشَةَ مَا سَبَقَكُم بِهَا مِنْ أَحَدٍ مِّنَ ٱلْعَٰلَمِينَ ۝٨٠ إِنَّكُمْ لَتَأْتُونَ ٱلرِّجَالَ شَهْوَةً مِّن دُونِ ٱلنِّسَآءِ بَلْ أَنتُمْ قَوْمٌ مُّسْرِفُونَ ۝٨١",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "Lutni ham (yubordik). U qavmiga dedi: «Sizlardan oldin olamlarda hech kim qilmagan fahsh ishni qilasizlarmi? Albatta, sizlar ayollarni qo'yib, erkaklarga shahvat bilan borasizlar. Balki sizlar haddan oshuvchi qavmsiz».",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Fahsh ishdan qaytarish",
+        "verified": true
+      },
+      {
+        "surah": 11,
+        "surah_name": "Hud",
+        "ayah_from": 77,
+        "ayah_to": 78,
+        "arabic": "وَلَمَّا جَآءَتْ رُسُلُنَا لُوطًا سِىٓءَ بِهِمْ وَضَاقَ بِهِمْ ذَرْعًا وَقَالَ هَٰذَا يَوْمٌ عَصِيبٌ ۝٧٧ وَجَآءَهُۥ قَوْمُهُۥ يُهْرَعُونَ إِلَيْهِ وَمِن قَبْلُ كَانُوا۟ يَعْمَلُونَ ٱلسَّيِّـَٔاتِ قَالَ يَٰقَوْمِ هَٰٓؤُلَآءِ بَنَاتِى هُنَّ أَطْهَرُ لَكُمْ فَٱتَّقُوا۟ ٱللَّهَ وَلَا تُخْزُونِ فِى ضَيْفِىٓ أَلَيْسَ مِنكُمْ رَجُلٌ رَّشِيدٌ ۝٧٨",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "Elchilarimiz Lutga kelganda, u ular sababli g'amgin bo'ldi, ular uchun qalbi siqildi va: «Bu og'ir kun», dedi. Qavmi unga shoshilib keldi — ular ilgaridan yomon ishlarni qilar edilar. U dedi: «Ey qavmim, mana bu qizlarim, ular sizlar uchun pokroq. Allohdan qo'rqinglar va mehmonlarim haqida meni sharmanda qilmanglar. Orangizda birorta to'g'ri odam yo'qmi?»",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Mehmonlar va qavmning hujumi",
+        "verified": true
+      },
+      {
+        "surah": 11,
+        "surah_name": "Hud",
+        "ayah_from": 81,
+        "ayah_to": 83,
+        "arabic": "قَالُوا۟ يَٰلُوطُ إِنَّا رُسُلُ رَبِّكَ لَن يَصِلُوٓا۟ إِلَيْكَ فَأَسْرِ بِأَهْلِكَ بِقِطْعٍ مِّنَ ٱلَّيْلِ وَلَا يَلْتَفِتْ مِنكُمْ أَحَدٌ إِلَّا ٱمْرَأَتَكَ إِنَّهُۥ مُصِيبُهَا مَآ أَصَابَهُمْ إِنَّ مَوْعِدَهُمُ ٱلصُّبْحُ أَلَيْسَ ٱلصُّبْحُ بِقَرِيبٍ ۝٨١ فَلَمَّا جَآءَ أَمْرُنَا جَعَلْنَا عَٰلِيَهَا سَافِلَهَا وَأَمْطَرْنَا عَلَيْهَا حِجَارَةً مِّن سِجِّيلٍ مَّنضُودٍ ۝٨٢ مُّسَوَّمَةً عِندَ رَبِّكَ وَمَا هِىَ مِنَ ٱلظَّٰلِمِينَ بِبَعِيدٍ ۝٨٣",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "(Farishtalar) dedilar: «Ey Lut, biz Robbingning elchilarimiz, ular senga yeta olmaydi. Ahling bilan tunning bir qismida yo'lga chiq va hech biringiz ortga qaramasin, faqat xotining (bundan mustasno), albatta unga ham ularga yetgan narsa yetadi. Ularning va'da qilingan vaqti — tong. Tong yaqin emasmi?» Amrimiz kelganda, uning yuqorisini quyisi qildik va ustiga qatma-qat sopol toshlarni yog'dirdik — Robbing huzurida belgilangan (toshlar). U zolimlardan uzoq emas.",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Najot va halokat",
+        "verified": true
+      },
+      {
+        "surah": 29,
+        "surah_name": "Ankabut",
+        "ayah_from": 28,
+        "ayah_to": 29,
+        "arabic": "وَلُوطًا إِذْ قَالَ لِقَوْمِهِۦٓ إِنَّكُمْ لَتَأْتُونَ ٱلْفَٰحِشَةَ مَا سَبَقَكُم بِهَا مِنْ أَحَدٍ مِّنَ ٱلْعَٰلَمِينَ ۝٢٨ أَئِنَّكُمْ لَتَأْتُونَ ٱلرِّجَالَ وَتَقْطَعُونَ ٱلسَّبِيلَ وَتَأْتُونَ فِى نَادِيكُمُ ٱلْمُنكَرَ فَمَا كَانَ جَوَابَ قَوْمِهِۦٓ إِلَّآ أَن قَالُوا۟ ٱئْتِنَا بِعَذَابِ ٱللَّهِ إِن كُنتَ مِنَ ٱلصَّٰدِقِينَ ۝٢٩",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "Lutni ham (eslang): u qavmiga dedi: «Albatta, sizlar olamlarda sizlardan oldin hech kim qilmagan fahsh ishni qilyapsizlar. Erkaklarga borasizlarmi, yo'l to'sasizlarmi va majlislaringizda munkar ishlarni qilasizlarmi?» Qavmining javobi faqat: «Agar rostgo'ylardan bo'lsang, bizga Allohning azobini keltir», deyish bo'ldi.",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Qavmning gunohlari",
+        "verified": true
+      },
+      {
+        "surah": 51,
+        "surah_name": "Zoriyot",
+        "ayah_from": 35,
+        "ayah_to": 36,
+        "arabic": "فَأَخْرَجْنَا مَن كَانَ فِيهَا مِنَ ٱلْمُؤْمِنِينَ ۝٣٥ فَمَا وَجَدْنَا فِيهَا غَيْرَ بَيْتٍ مِّنَ ٱلْمُسْلِمِينَ ۝٣٦",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "Bas, u yerdagi mo'minlarni chiqardik. U yerda musulmonlardan bir xonadondan boshqasini topmadik.",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Bir xonadon",
+        "verified": true
+      },
+      {
+        "surah": 37,
+        "surah_name": "Soffot",
+        "ayah_from": 133,
+        "ayah_to": 138,
+        "arabic": "وَإِنَّ لُوطًا لَّمِنَ ٱلْمُرْسَلِينَ ۝١٣٣ إِذْ نَجَّيْنَٰهُ وَأَهْلَهُۥٓ أَجْمَعِينَ ۝١٣٤ إِلَّا عَجُوزًا فِى ٱلْغَٰبِرِينَ ۝١٣٥ ثُمَّ دَمَّرْنَا ٱلْـَٔاخَرِينَ ۝١٣٦ وَإِنَّكُمْ لَتَمُرُّونَ عَلَيْهِم مُّصْبِحِينَ ۝١٣٧ وَبِٱلَّيْلِ أَفَلَا تَعْقِلُونَ ۝١٣٨",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "Albatta, Lut ham yuborilganlardandir. Eslang, uni va ahlini — barchasini qutqardik, faqat qolib ketganlar ichidagi bir kampir (bundan mustasno). So'ng boshqalarni halok qildik. Albatta, sizlar ularning (yurtlari) yonidan tongda va kechasi o'tib turasizlar. Aql yurgizmaysizlarmi?",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Ibrat sifatida",
+        "verified": true
+      }
+    ],
+    "hadiths": [
+      {
+        "text": "Alloh Lutga rahm qilsin, u mustahkam tayanchga (Allohga) suyanar edi.",
+        "arabic": null,
+        "grade": "sahih",
+        "source": {
+          "type": "hadith",
+          "collection": "Buxoriy",
+          "book": "Kitob ahodis al-anbiyo; Kitob at-tafsir",
+          "chapter": null,
+          "number": "3372, 3375, 4694",
+          "numbering": "Muhammad Fuod Abdulboqiy",
+          "narrator": "Abu Hurayra",
+          "authenticity": {
+            "grade": "sahih",
+            "by": "Buxoriy (Sahih kitobiga kiritgan)"
+          },
+          "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+          "verified": true
+        },
+        "also_in": [
+          {
+            "type": "hadith",
+            "collection": "Muslim",
+            "book": "Kitob al-iymon",
+            "chapter": null,
+            "number": "151",
+            "numbering": "Muhammad Fuod Abdulboqiy",
+            "narrator": "Abu Hurayra",
+            "authenticity": {
+              "grade": "sahih",
+              "by": "Muslim (Sahih kitobiga kiritgan)"
+            },
+            "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+            "verified": true
+          }
+        ],
+        "note": "Lutning «mustahkam tayanchga suyansam» (Hud 80) degan so'ziga ishora."
+      }
+    ],
+    "lessons": [
+      {
+        "text": "Fahsh ishlar va ularni ochiq qilish butun jamiyatni halokatga olib boradi.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 29,
+            "ayah_from": 28,
+            "ayah_to": 29,
+            "ref": "Ankabut surasi, 28–29",
+            "verified": true
+          },
+          {
+            "type": "quran",
+            "surah": 11,
+            "ayah_from": 82,
+            "ayah_to": 83,
+            "ref": "Hud surasi, 82–83",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "Payg'ambarning xotini bo'lish ham iymonsiz najot bermaydi.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 66,
+            "ayah_from": 10,
+            "ayah_to": null,
+            "ref": "Tahrim surasi, 10",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "Ko'pchilik qarshi bo'lsa ham haqni aytishda sabr qilish.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 26,
+            "ayah_from": 167,
+            "ayah_to": 169,
+            "ref": "Shuaro surasi, 167–169",
+            "verified": true
+          }
+        ]
+      }
+    ],
+    "disputed": [
+      {
+        "text": "«Mana bu qizlarim» iborasining ma'nosi ixtilofli.",
+        "grade": "ixtilofli",
+        "sources": [
+          {
+            "type": "tafsir",
+            "work": "Tafsir al-Qur'on al-Azim",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": "Hud: 78",
+            "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Hud: 78 oyat tafsiri",
+            "verified": false
+          },
+          {
+            "type": "tafsir",
+            "work": "Jome' al-bayon",
+            "author": "Tabariy",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": "Hud: 78",
+            "ref": "Tabariy, «Jome' al-bayon», Hud: 78 oyat tafsiri",
+            "verified": false
+          }
+        ],
+        "views": [
+          {
+            "position": "Qavmining ayollari — payg'ambar o'z ummatiga ota o'rnidadir",
+            "held_by": [
+              "Mujohid va boshqa mufassirlar",
+              "[Manba tekshirilishi kerak]"
+            ],
+            "grade": "ixtilofli",
+            "sources": [
+              {
+                "type": "tafsir",
+                "work": "Tafsir al-Qur'on al-Azim",
+                "author": "Ibn Kasir",
+                "edition": null,
+                "volume": null,
+                "page": null,
+                "on_ayah": "Hud: 78",
+                "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Hud: 78 oyat tafsiri",
+                "verified": false
+              }
+            ],
+            "needs_source": true
+          },
+          {
+            "position": "O'zining qizlari — nikoh bilan",
+            "held_by": [
+              "[Manba tekshirilishi kerak]"
+            ],
+            "grade": "ixtilofli",
+            "sources": [
+              {
+                "type": "tafsir",
+                "work": "Jome' al-bayon",
+                "author": "Tabariy",
+                "edition": null,
+                "volume": null,
+                "page": null,
+                "on_ayah": "Hud: 78",
+                "ref": "Tabariy, «Jome' al-bayon», Hud: 78 oyat tafsiri",
+                "verified": false
+              }
+            ],
+            "needs_source": true
+          }
+        ]
+      },
+      {
+        "text": "Shaharlar soni va nomlari (Sadum va boshqalar) tarix kitoblaridan; Qur'onda nomlanmagan.",
+        "grade": "isroiliyyot",
+        "sources": [
+          {
+            "type": "tarix",
+            "work": "Qisas al-anbiyo",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": null,
+            "ref": "Ibn Kasir, «Qisas al-anbiyo», Lut qissasi",
+            "verified": false
+          }
+        ]
+      },
+      {
+        "text": "Jabroilning shaharlarni qanoti bilan osmonga ko'tarib ag'dargani haqidagi tafsilotlar tafsirlarda tobeinlardan keladi; marfu' sahih hadisda yo'q.",
+        "grade": "ixtilofli",
+        "sources": [
+          {
+            "type": "tafsir",
+            "work": "Tafsir al-Qur'on al-Azim",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": "Hud: 82",
+            "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Hud: 82 oyat tafsiri",
+            "verified": false
+          },
+          {
+            "type": "tafsir",
+            "work": "Jome' al-bayon",
+            "author": "Tabariy",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": "Hud: 82",
+            "ref": "Tabariy, «Jome' al-bayon», Hud: 82 oyat tafsiri",
+            "verified": false
+          }
+        ]
+      },
+      {
+        "text": "Lut xotinining ortga qarab tuz ustuniga aylangani ahli kitob manbalarida keladi.",
+        "grade": "isroiliyyot",
+        "sources": [
+          {
+            "type": "tafsir",
+            "work": "Tafsir al-Qur'on al-Azim",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": "Hud: 81",
+            "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Hud: 81 oyat tafsiri",
+            "verified": false
+          }
+        ]
+      }
+    ],
+    "bibliography": [
+      {
+        "key": "tanzil-uthmani",
+        "title": "Qur'oni Karim, Usmoniy matn (Tanzil Project, v1.1)",
+        "author": "Tanzil Project",
+        "edition": "tanzil.net, CC BY 3.0"
+      },
+      {
+        "key": "anbiyolar-draft",
+        "title": "O'zbekcha ma'no tarjimasi — loyiha ishchi tarjimasi (mutaxassis tekshiruvi talab qilinadi)"
+      },
+      {
+        "key": "bukhari",
+        "title": "Al-Jome' as-sahih",
+        "author": "Imom Buxoriy"
+      },
+      {
+        "key": "muslim",
+        "title": "Al-Musnad as-sahih",
+        "author": "Imom Muslim"
+      },
+      {
+        "key": "ibn-kathir-tafsir",
+        "title": "Tafsir al-Qur'on al-Azim",
+        "author": "Ibn Kasir"
+      },
+      {
+        "key": "tabari",
+        "title": "Jome' al-bayon an ta'vil oy al-Qur'on",
+        "author": "Ibn Jarir Tabariy"
+      },
+      {
+        "key": "ibn-kathir-qisas",
+        "title": "Qisas al-anbiyo",
+        "author": "Ibn Kasir"
+      }
+    ]
+  }
+}

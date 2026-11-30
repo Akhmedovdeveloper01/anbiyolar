@@ -1,0 +1,567 @@
+{
+  "id": "zakariyo",
+  "name": {
+    "uz": "Zakariyo",
+    "ar": "زكريا"
+  },
+  "honorific": "alayhissalom",
+  "status": "draft",
+  "updated": "2026-11-30",
+  "sections": {
+    "identity": {
+      "titles": [
+        {
+          "text": "Solihlardan; Yahyo, Iso va Ilyos bilan birga zikr qilinadi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 6,
+              "ayah_from": 85,
+              "ayah_to": null,
+              "ref": "An'om surasi, 85",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "U va oilasi yaxshiliklarga shoshilar, Allohga umid va qo'rquv bilan duo qilar va Unga xoshe' edilar.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 21,
+              "ayah_from": 90,
+              "ayah_to": null,
+              "ref": "Anbiyo surasi, 90",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "quran_mentions": {
+        "count": 7,
+        "method": "Tanzil Usmoniy matnida harakatlar olib tashlanib, «زكريا» shakl(lar)i old qo'shimchalar (و، ف، يا، ل، ب، ك) va tanwinli alif bilan avtomatik sanaldi. Skript: scripts/count-mentions.mjs",
+        "verified": true
+      }
+    },
+    "lineage": {
+      "nasab": [
+        {
+          "text": "Yahyoning otasi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 19,
+              "ayah_from": 7,
+              "ayah_to": null,
+              "ref": "Maryam surasi, 7",
+              "verified": true
+            },
+            {
+              "type": "quran",
+              "surah": 21,
+              "ayah_from": 90,
+              "ayah_to": null,
+              "ref": "Anbiyo surasi, 90",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Yahyo va Iso xolavachchalar ekani Me'roj hadisida keladi; bu Zakariyoning oilasi Maryam bilan qarindosh ekanini bildiradi.",
+          "grade": "sahih",
+          "sources": [
+            {
+              "type": "hadith",
+              "collection": "Buxoriy",
+              "book": "Kitob bad' al-xalq; Kitob manoqib al-ansor",
+              "chapter": null,
+              "number": "3207, 3887",
+              "numbering": "Muhammad Fuod Abdulboqiy",
+              "narrator": "Molik ibn Sa'sa'a",
+              "authenticity": {
+                "grade": "sahih",
+                "by": "Buxoriy (Sahih kitobiga kiritgan)"
+              },
+              "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+              "verified": true
+            },
+            {
+              "type": "hadith",
+              "collection": "Muslim",
+              "book": "Kitob al-iymon",
+              "chapter": null,
+              "number": "162",
+              "numbering": "Muhammad Fuod Abdulboqiy",
+              "narrator": "Anas ibn Molik",
+              "authenticity": {
+                "grade": "sahih",
+                "by": "Muslim (Sahih kitobiga kiritgan)"
+              },
+              "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "place": [
+        {
+          "text": "Mehrobda namoz o'qir edi; Maryamning kafili edi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 3,
+              "ayah_from": 37,
+              "ayah_to": null,
+              "ref": "Oli Imron surasi, 37",
+              "verified": true
+            },
+            {
+              "type": "quran",
+              "surah": 3,
+              "ayah_from": 39,
+              "ayah_to": null,
+              "ref": "Oli Imron surasi, 39",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Mehrob Baytul-Maqdisda bo'lgani tafsirlarda keladi.",
+          "grade": "hasan",
+          "sources": [
+            {
+              "type": "tafsir",
+              "work": "Tafsir al-Qur'on al-Azim",
+              "author": "Ibn Kasir",
+              "edition": null,
+              "volume": null,
+              "page": null,
+              "on_ayah": "Oli Imron: 37",
+              "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Oli Imron: 37 oyat tafsiri",
+              "verified": false
+            }
+          ],
+          "approximate": true
+        }
+      ],
+      "region_ids": [
+        "quds"
+      ],
+      "people": []
+    },
+    "era": {
+      "relative": [
+        {
+          "text": "Maryam va Isoning zamondoshi, Yahyoning otasi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 3,
+              "ayah_from": 37,
+              "ayah_to": 39,
+              "ref": "Oli Imron surasi, 37–39",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "after": [],
+      "before": [],
+      "contemporaries": [
+        "yahyo",
+        "iso"
+      ]
+    },
+    "dawah": {
+      "message": [
+        {
+          "text": "Mehrobdan chiqib, qavmiga ertayu kech tasbeh aytishni ishora qildi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 19,
+              "ayah_from": 11,
+              "ayah_to": null,
+              "ref": "Maryam surasi, 11",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "response": []
+    },
+    "miracles": [
+      {
+        "text": "Keksaligida, xotini tug'maydigan bo'lsa ham, unga farzand berildi.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 3,
+            "ayah_from": 40,
+            "ayah_to": null,
+            "ref": "Oli Imron surasi, 40",
+            "verified": true
+          },
+          {
+            "type": "quran",
+            "surah": 19,
+            "ayah_from": 8,
+            "ayah_to": 9,
+            "ref": "Maryam surasi, 8–9",
+            "verified": true
+          },
+          {
+            "type": "quran",
+            "surah": 21,
+            "ayah_from": 90,
+            "ayah_to": null,
+            "ref": "Anbiyo surasi, 90",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "Belgi sifatida uch kun (va uch kecha) odamlar bilan ishoradan boshqa so'zlasha olmadi.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 3,
+            "ayah_from": 41,
+            "ayah_to": null,
+            "ref": "Oli Imron surasi, 41",
+            "verified": true
+          },
+          {
+            "type": "quran",
+            "surah": 19,
+            "ayah_from": 10,
+            "ayah_to": null,
+            "ref": "Maryam surasi, 10",
+            "verified": true
+          }
+        ]
+      }
+    ],
+    "events": [
+      {
+        "title": "Maryamning kafili",
+        "claims": [
+          {
+            "text": "Alloh Maryamni Zakariyoning kafolatiga topshirdi; u mehrobga kirganda Maryamning huzurida rizq topar edi: «Bu Allohning huzuridan», derdi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 3,
+                "ayah_from": 37,
+                "ayah_to": null,
+                "ref": "Oli Imron surasi, 37",
+                "verified": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Farzand so'rab duo",
+        "claims": [
+          {
+            "text": "Maryam huzurida bu holni ko'rib, Robbisiga: «Menga O'z huzuringdan pok zurriyot ber», deb duo qildi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 3,
+                "ayah_from": 38,
+                "ayah_to": null,
+                "ref": "Oli Imron surasi, 38",
+                "verified": true
+              }
+            ]
+          },
+          {
+            "text": "Yashirin nido bilan: «Suyaklarim zaiflashdi, boshim oqardi... menga O'z huzuringdan merosxo'r ber», dedi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 19,
+                "ayah_from": 3,
+                "ayah_to": 6,
+                "ref": "Maryam surasi, 3–6",
+                "verified": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Yahyo xushxabari",
+        "claims": [
+          {
+            "text": "Mehrobda namoz o'qib turganida farishtalar unga Yahyo xushxabarini berdilar.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 3,
+                "ayah_from": 39,
+                "ayah_to": null,
+                "ref": "Oli Imron surasi, 39",
+                "verified": true
+              },
+              {
+                "type": "quran",
+                "surah": 19,
+                "ayah_from": 7,
+                "ayah_to": null,
+                "ref": "Maryam surasi, 7",
+                "verified": true
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "scripture": {
+      "books": [],
+      "claims": [
+        {
+          "text": "Qur'onda Zakariyoga alohida kitob berilgani zikr qilinmagan.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 6,
+              "ayah_from": 85,
+              "ayah_to": null,
+              "ref": "An'om surasi, 85",
+              "verified": true
+            }
+          ],
+          "note": "Salbiy xulosa."
+        }
+      ]
+    },
+    "ayat": [
+      {
+        "surah": 3,
+        "surah_name": "Oli Imron",
+        "ayah_from": 37,
+        "ayah_to": 39,
+        "arabic": "فَتَقَبَّلَهَا رَبُّهَا بِقَبُولٍ حَسَنٍ وَأَنۢبَتَهَا نَبَاتًا حَسَنًا وَكَفَّلَهَا زَكَرِيَّا كُلَّمَا دَخَلَ عَلَيْهَا زَكَرِيَّا ٱلْمِحْرَابَ وَجَدَ عِندَهَا رِزْقًا قَالَ يَٰمَرْيَمُ أَنَّىٰ لَكِ هَٰذَا قَالَتْ هُوَ مِنْ عِندِ ٱللَّهِ إِنَّ ٱللَّهَ يَرْزُقُ مَن يَشَآءُ بِغَيْرِ حِسَابٍ ۝٣٧ هُنَالِكَ دَعَا زَكَرِيَّا رَبَّهُۥ قَالَ رَبِّ هَبْ لِى مِن لَّدُنكَ ذُرِّيَّةً طَيِّبَةً إِنَّكَ سَمِيعُ ٱلدُّعَآءِ ۝٣٨ فَنَادَتْهُ ٱلْمَلَٰٓئِكَةُ وَهُوَ قَآئِمٌ يُصَلِّى فِى ٱلْمِحْرَابِ أَنَّ ٱللَّهَ يُبَشِّرُكَ بِيَحْيَىٰ مُصَدِّقًۢا بِكَلِمَةٍ مِّنَ ٱللَّهِ وَسَيِّدًا وَحَصُورًا وَنَبِيًّا مِّنَ ٱلصَّٰلِحِينَ ۝٣٩",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "Bas, Robbisi uni (Maryamni) go'zal qabul bilan qabul qildi, uni go'zal o'stirdi va Zakariyoni uning kafili qildi. Har gal Zakariyo uning huzuriga mehrobga kirganda, uning oldida rizq topar edi. «Ey Maryam, bu senga qayerdan?» desa, u: «Bu Allohning huzuridan. Albatta, Alloh xohlagan kishisini hisobsiz rizqlantiradi», derdi. Shu yerda Zakariyo Robbisiga duo qilib: «Robbim, menga O'z huzuringdan pok zurriyot ber. Albatta, Sen duoni eshituvchisan», dedi. U mehrobda namoz o'qib turganida farishtalar unga nido qildilar: «Albatta, Alloh senga Yahyo xushxabarini beradi — Allohdan bo'lgan kalimani tasdiqlovchi, sayyid, nafsini tiyuvchi va solihlardan bo'lgan payg'ambar».",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Maryamning kafili va duo",
+        "verified": true
+      },
+      {
+        "surah": 19,
+        "surah_name": "Maryam",
+        "ayah_from": 2,
+        "ayah_to": 6,
+        "arabic": "ذِكْرُ رَحْمَتِ رَبِّكَ عَبْدَهُۥ زَكَرِيَّآ ۝٢ إِذْ نَادَىٰ رَبَّهُۥ نِدَآءً خَفِيًّا ۝٣ قَالَ رَبِّ إِنِّى وَهَنَ ٱلْعَظْمُ مِنِّى وَٱشْتَعَلَ ٱلرَّأْسُ شَيْبًا وَلَمْ أَكُنۢ بِدُعَآئِكَ رَبِّ شَقِيًّا ۝٤ وَإِنِّى خِفْتُ ٱلْمَوَٰلِىَ مِن وَرَآءِى وَكَانَتِ ٱمْرَأَتِى عَاقِرًا فَهَبْ لِى مِن لَّدُنكَ وَلِيًّا ۝٥ يَرِثُنِى وَيَرِثُ مِنْ ءَالِ يَعْقُوبَ وَٱجْعَلْهُ رَبِّ رَضِيًّا ۝٦",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "(Bu) Robbingning bandasi Zakariyoga qilgan rahmatining zikri. Eslang, u Robbisiga yashirin nido qildi. U dedi: «Robbim, albatta suyaklarim zaiflashdi, boshim oqarib ketdi. Robbim, Senga qilgan duoimda hech noumid bo'lmaganman. Men o'zimdan keyin qarindoshlarimdan qo'rqaman, xotinim esa tug'maydi. Bas, menga O'z huzuringdan bir merosxo'r ber — u menga va Ya'qub oilasiga merosxo'r bo'lsin. Robbim, uni rozi bo'lingan qil».",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Yashirin nido",
+        "verified": true
+      },
+      {
+        "surah": 21,
+        "surah_name": "Anbiyo",
+        "ayah_from": 89,
+        "ayah_to": 90,
+        "arabic": "وَزَكَرِيَّآ إِذْ نَادَىٰ رَبَّهُۥ رَبِّ لَا تَذَرْنِى فَرْدًا وَأَنتَ خَيْرُ ٱلْوَٰرِثِينَ ۝٨٩ فَٱسْتَجَبْنَا لَهُۥ وَوَهَبْنَا لَهُۥ يَحْيَىٰ وَأَصْلَحْنَا لَهُۥ زَوْجَهُۥٓ إِنَّهُمْ كَانُوا۟ يُسَٰرِعُونَ فِى ٱلْخَيْرَٰتِ وَيَدْعُونَنَا رَغَبًا وَرَهَبًا وَكَانُوا۟ لَنَا خَٰشِعِينَ ۝٩٠",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "Zakariyoni ham (eslang). U Robbisiga: «Robbim, meni yolg'iz qo'yma, Sen merosxo'rlarning eng yaxshisisan», deb nido qildi. Bas, uning duosini ijobat qildik, unga Yahyoni berdik va xotinini unga yaroqli qildik. Albatta, ular yaxshiliklarga shoshilar, Bizga umid va qo'rquv bilan duo qilar edilar va Bizga xoshe' edilar.",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Ijobat",
+        "verified": true
+      }
+    ],
+    "hadiths": [
+      {
+        "text": "Zakariyo duradgor edi.",
+        "arabic": null,
+        "grade": "sahih",
+        "source": {
+          "type": "hadith",
+          "collection": "Muslim",
+          "book": "Kitob al-foza'il",
+          "chapter": null,
+          "number": "2379",
+          "numbering": "Muhammad Fuod Abdulboqiy",
+          "narrator": "Abu Hurayra",
+          "authenticity": {
+            "grade": "sahih",
+            "by": "Muslim (Sahih kitobiga kiritgan)"
+          },
+          "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+          "verified": true
+        }
+      }
+    ],
+    "lessons": [
+      {
+        "text": "Duoda umidsizlikka tushmaslik — sabablar yo'qdek ko'rinsa ham.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 19,
+            "ayah_from": 4,
+            "ayah_to": null,
+            "ref": "Maryam surasi, 4",
+            "verified": true
+          },
+          {
+            "type": "quran",
+            "surah": 3,
+            "ayah_from": 40,
+            "ayah_to": null,
+            "ref": "Oli Imron surasi, 40",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "Duoni yashirin va odob bilan qilish.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 19,
+            "ayah_from": 3,
+            "ayah_to": null,
+            "ref": "Maryam surasi, 3",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "Yaxshilikka shoshilish, umid va qo'rquv bilan ibodat.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 21,
+            "ayah_from": 90,
+            "ayah_to": null,
+            "ref": "Anbiyo surasi, 90",
+            "verified": true
+          }
+        ]
+      }
+    ],
+    "disputed": [
+      {
+        "text": "Zakariyoning daraxt ichiga yashirinib, arra bilan kesib o'ldirilgani haqidagi qissa isroiliyyotdan.",
+        "grade": "isroiliyyot",
+        "sources": [
+          {
+            "type": "tarix",
+            "work": "Qisas al-anbiyo",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": null,
+            "ref": "Ibn Kasir, «Qisas al-anbiyo», Zakariyo qissasi",
+            "verified": false
+          }
+        ]
+      },
+      {
+        "text": "Zakariyoning xotini (Ishba') Maryamning xolasimi yoki opasimi — ixtilofli; hadisda Yahyo va Iso «xolavachcha» deyilgan.",
+        "grade": "ixtilofli",
+        "sources": [
+          {
+            "type": "tafsir",
+            "work": "Tafsir al-Qur'on al-Azim",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": "Oli Imron: 37",
+            "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Oli Imron: 37 oyat tafsiri",
+            "verified": false
+          },
+          {
+            "type": "hadith",
+            "collection": "Muslim",
+            "book": "Kitob al-iymon",
+            "chapter": null,
+            "number": "162",
+            "numbering": "Muhammad Fuod Abdulboqiy",
+            "narrator": "Anas ibn Molik",
+            "authenticity": {
+              "grade": "sahih",
+              "by": "Muslim (Sahih kitobiga kiritgan)"
+            },
+            "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "Zakariyo vafot etgan joy va holati haqidagi tafsilotlar tarix kitoblaridan.",
+        "grade": "ixtilofli",
+        "sources": [
+          {
+            "type": "tarix",
+            "work": "Qisas al-anbiyo",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": null,
+            "ref": "Ibn Kasir, «Qisas al-anbiyo», Zakariyo qissasi",
+            "verified": false
+          }
+        ]
+      }
+    ],
+    "bibliography": [
+      {
+        "key": "tanzil-uthmani",
+        "title": "Qur'oni Karim, Usmoniy matn (Tanzil Project, v1.1)",
+        "author": "Tanzil Project",
+        "edition": "tanzil.net, CC BY 3.0"
+      },
+      {
+        "key": "anbiyolar-draft",
+        "title": "O'zbekcha ma'no tarjimasi — loyiha ishchi tarjimasi (mutaxassis tekshiruvi talab qilinadi)"
+      },
+      {
+        "key": "bukhari",
+        "title": "Al-Jome' as-sahih",
+        "author": "Imom Buxoriy"
+      },
+      {
+        "key": "muslim",
+        "title": "Al-Musnad as-sahih",
+        "author": "Imom Muslim"
+      },
+      {
+        "key": "ibn-kathir-tafsir",
+        "title": "Tafsir al-Qur'on al-Azim",
+        "author": "Ibn Kasir"
+      },
+      {
+        "key": "ibn-kathir-qisas",
+        "title": "Qisas al-anbiyo",
+        "author": "Ibn Kasir"
+      }
+    ]
+  }
+}

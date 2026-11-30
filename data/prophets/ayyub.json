@@ -1,0 +1,479 @@
+{
+  "id": "ayyub",
+  "name": {
+    "uz": "Ayyub",
+    "ar": "أيوب"
+  },
+  "honorific": "alayhissalom",
+  "status": "draft",
+  "updated": "2026-11-30",
+  "sections": {
+    "identity": {
+      "titles": [
+        {
+          "text": "«Biz uni sabrli topdik. U naqadar yaxshi banda! Albatta, u (Allohga) ko'p qaytuvchi edi.»",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 38,
+              "ayah_from": 44,
+              "ayah_to": null,
+              "ref": "Sod surasi, 44",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Unga ham vahiy qilingan payg'ambarlar qatorida zikr qilinadi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 4,
+              "ayah_from": 163,
+              "ayah_to": null,
+              "ref": "Niso surasi, 163",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "quran_mentions": {
+        "count": 4,
+        "method": "Tanzil Usmoniy matnida harakatlar olib tashlanib, «أيوب» shakl(lar)i old qo'shimchalar (و، ف، يا، ل، ب، ك) va tanwinli alif bilan avtomatik sanaldi. Skript: scripts/count-mentions.mjs",
+        "verified": true
+      }
+    },
+    "lineage": {
+      "nasab": [
+        {
+          "text": "Hidoyat berilganlar zurriyoti qatorida zikr qilinadi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 6,
+              "ayah_from": 84,
+              "ayah_to": null,
+              "ref": "An'om surasi, 84",
+              "verified": true
+            }
+          ],
+          "note": "«Uning zurriyotidan» olmoshi Ibrohimga yoki Nuhga qaytishi ixtilofli."
+        },
+        {
+          "text": "Nasabi Ishoq avlodiga (Iys orqali) yetkazilgani tarix kitoblarida keladi.",
+          "grade": "isroiliyyot",
+          "sources": [
+            {
+              "type": "tarix",
+              "work": "Qisas al-anbiyo",
+              "author": "Ibn Kasir",
+              "edition": null,
+              "volume": null,
+              "page": null,
+              "on_ayah": null,
+              "ref": "Ibn Kasir, «Qisas al-anbiyo», Ayyub qissasi",
+              "verified": false
+            }
+          ]
+        }
+      ],
+      "place": [
+        {
+          "text": "Shomning Havron (Basaniya) hududida yashagan degan qavl tarix kitoblarida keladi. [Manba tekshirilishi kerak]",
+          "grade": "ixtilofli",
+          "sources": [],
+          "needs_source": true,
+          "approximate": true
+        }
+      ],
+      "region_ids": [],
+      "people": []
+    },
+    "era": {
+      "relative": [
+        {
+          "text": "Ayyubning davri manbalarda turlicha: Yusufdan keyin va Musodan oldin degan qavl bor.",
+          "grade": "ixtilofli",
+          "sources": [
+            {
+              "type": "tarix",
+              "work": "Qisas al-anbiyo",
+              "author": "Ibn Kasir",
+              "edition": null,
+              "volume": null,
+              "page": null,
+              "on_ayah": null,
+              "ref": "Ibn Kasir, «Qisas al-anbiyo», Ayyub qissasi",
+              "verified": false
+            }
+          ]
+        }
+      ],
+      "after": [],
+      "before": [],
+      "contemporaries": []
+    },
+    "dawah": {
+      "message": [
+        {
+          "text": "Uning da'vati tafsilotlari Qur'on va sahih hadisda zikr qilinmagan. [Manba tekshirilishi kerak]",
+          "grade": "ixtilofli",
+          "sources": [],
+          "needs_source": true
+        }
+      ],
+      "response": []
+    },
+    "miracles": [
+      {
+        "text": "Oyog'ini yerga urishi bilan yuvinadigan sovuq va ichimlik suv (buloq) chiqdi.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 38,
+            "ayah_from": 42,
+            "ayah_to": null,
+            "ref": "Sod surasi, 42",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "Alloh uning ziyonini ketkazdi, ahlini va ular bilan birga yana shunchasini berdi.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 21,
+            "ayah_from": 84,
+            "ayah_to": null,
+            "ref": "Anbiyo surasi, 84",
+            "verified": true
+          },
+          {
+            "type": "quran",
+            "surah": 38,
+            "ayah_from": 43,
+            "ayah_to": null,
+            "ref": "Sod surasi, 43",
+            "verified": true
+          }
+        ]
+      }
+    ],
+    "events": [
+      {
+        "title": "Musibat va duo",
+        "claims": [
+          {
+            "text": "«Menga ziyon yetdi, Sen esa rahm qiluvchilarning eng rahmlisisan», deb Robbisiga nido qildi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 21,
+                "ayah_from": 83,
+                "ayah_to": null,
+                "ref": "Anbiyo surasi, 83",
+                "verified": true
+              }
+            ]
+          },
+          {
+            "text": "«Shayton menga mashaqqat va azob yetkazdi», deb nido qildi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 38,
+                "ayah_from": 41,
+                "ayah_to": null,
+                "ref": "Sod surasi, 41",
+                "verified": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Shifo",
+        "claims": [
+          {
+            "text": "«Oyog'ing bilan ur, mana bu yuvinadigan sovuq va ichimlik (suv)», deyildi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 38,
+                "ayah_from": 42,
+                "ayah_to": null,
+                "ref": "Sod surasi, 42",
+                "verified": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Qasamning ado etilishi",
+        "claims": [
+          {
+            "text": "«Qo'lingga bir dasta (cho'p) olib, u bilan ur va qasamingni buzma», deyildi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 38,
+                "ayah_from": 44,
+                "ayah_to": null,
+                "ref": "Sod surasi, 44",
+                "verified": true
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "scripture": {
+      "books": [],
+      "claims": [
+        {
+          "text": "Qur'onda Ayyubga alohida kitob berilgani zikr qilinmagan.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 4,
+              "ayah_from": 163,
+              "ayah_to": null,
+              "ref": "Niso surasi, 163",
+              "verified": true
+            }
+          ],
+          "note": "Salbiy xulosa."
+        }
+      ]
+    },
+    "ayat": [
+      {
+        "surah": 21,
+        "surah_name": "Anbiyo",
+        "ayah_from": 83,
+        "ayah_to": 84,
+        "arabic": "وَأَيُّوبَ إِذْ نَادَىٰ رَبَّهُۥٓ أَنِّى مَسَّنِىَ ٱلضُّرُّ وَأَنتَ أَرْحَمُ ٱلرَّٰحِمِينَ ۝٨٣ فَٱسْتَجَبْنَا لَهُۥ فَكَشَفْنَا مَا بِهِۦ مِن ضُرٍّ وَءَاتَيْنَٰهُ أَهْلَهُۥ وَمِثْلَهُم مَّعَهُمْ رَحْمَةً مِّنْ عِندِنَا وَذِكْرَىٰ لِلْعَٰبِدِينَ ۝٨٤",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "Ayyubni ham (eslang). U Robbisiga: «Menga ziyon yetdi, Sen esa rahm qiluvchilarning eng rahmlisisan», deb nido qildi. Bas, uning duosini ijobat qildik va undagi ziyonni ketkazdik, unga ahlini va ular bilan birga yana shunchasini O'z huzurimizdan rahmat va ibodat qiluvchilarga eslatma o'laroq berdik.",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Duo va ijobat",
+        "verified": true
+      },
+      {
+        "surah": 38,
+        "surah_name": "Sod",
+        "ayah_from": 41,
+        "ayah_to": 44,
+        "arabic": "وَٱذْكُرْ عَبْدَنَآ أَيُّوبَ إِذْ نَادَىٰ رَبَّهُۥٓ أَنِّى مَسَّنِىَ ٱلشَّيْطَٰنُ بِنُصْبٍ وَعَذَابٍ ۝٤١ ٱرْكُضْ بِرِجْلِكَ هَٰذَا مُغْتَسَلٌۢ بَارِدٌ وَشَرَابٌ ۝٤٢ وَوَهَبْنَا لَهُۥٓ أَهْلَهُۥ وَمِثْلَهُم مَّعَهُمْ رَحْمَةً مِّنَّا وَذِكْرَىٰ لِأُو۟لِى ٱلْأَلْبَٰبِ ۝٤٣ وَخُذْ بِيَدِكَ ضِغْثًا فَٱضْرِب بِّهِۦ وَلَا تَحْنَثْ إِنَّا وَجَدْنَٰهُ صَابِرًا نِّعْمَ ٱلْعَبْدُ إِنَّهُۥٓ أَوَّابٌ ۝٤٤",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "Bandamiz Ayyubni ham zikr qil. U Robbisiga: «Shayton menga mashaqqat va azob yetkazdi», deb nido qildi. «Oyog'ing bilan ur. Mana bu yuvinadigan sovuq va ichimlik (suv)». Unga ahlini va ular bilan birga yana shunchasini O'z huzurimizdan rahmat va aql egalariga eslatma o'laroq berdik. «Qo'lingga bir dasta (cho'p) olib, u bilan ur va qasamingni buzma». Albatta, Biz uni sabrli topdik. U naqadar yaxshi banda! Albatta, u ko'p qaytuvchi edi.",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Sabr va shifo",
+        "verified": true
+      }
+    ],
+    "hadiths": [
+      {
+        "text": "Ayyub yalang'och yuvinayotganda, ustiga oltin chigirtkalar tusha boshladi; u ularni kiyimiga yig'a boshladi. Robbisi unga: «Ey Ayyub, seni ko'rib turgan narsangdan behojat qilmaganmidim?» deb nido qildi. U: «Izzating haqqi, ha, lekin Sening barakangdan behojat emasman», dedi.",
+        "arabic": null,
+        "grade": "sahih",
+        "source": {
+          "type": "hadith",
+          "collection": "Buxoriy",
+          "book": "Kitob al-g'usl; Kitob ahodis al-anbiyo; Kitob at-tavhid",
+          "chapter": null,
+          "number": "279, 3391, 7493",
+          "numbering": "Muhammad Fuod Abdulboqiy",
+          "narrator": "Abu Hurayra",
+          "authenticity": {
+            "grade": "sahih",
+            "by": "Buxoriy (Sahih kitobiga kiritgan)"
+          },
+          "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+          "verified": true
+        }
+      }
+    ],
+    "lessons": [
+      {
+        "text": "Musibatda sabr qilish va faqat Allohga shikoyat qilish.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 21,
+            "ayah_from": 83,
+            "ayah_to": null,
+            "ref": "Anbiyo surasi, 83",
+            "verified": true
+          },
+          {
+            "type": "quran",
+            "surah": 38,
+            "ayah_from": 44,
+            "ayah_to": null,
+            "ref": "Sod surasi, 44",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "Duoda odob: Ayyub talab qilmadi, holini aytib, Allohning rahmatini zikr qildi.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 21,
+            "ayah_from": 83,
+            "ayah_to": null,
+            "ref": "Anbiyo surasi, 83",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "Qasamga vafo va undan chiqishning shar'iy yo'li.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 38,
+            "ayah_from": 44,
+            "ayah_to": null,
+            "ref": "Sod surasi, 44",
+            "verified": true
+          }
+        ]
+      }
+    ],
+    "disputed": [
+      {
+        "text": "Kasalligi 18 yil davom etgani Anas rivoyatida keladi; 3 yoki 7 yil degan qavllar ham bor.",
+        "grade": "ixtilofli",
+        "sources": [
+          {
+            "type": "hadith",
+            "collection": "Boshqa",
+            "book": null,
+            "chapter": null,
+            "number": null,
+            "numbering": "[Manba tekshirilishi kerak]",
+            "narrator": "Anas ibn Molik",
+            "authenticity": {
+              "grade": "noma'lum",
+              "by": "[Manba tekshirilishi kerak]"
+            },
+            "ref": "[Manba tekshirilishi kerak]",
+            "verified": false,
+            "collection_other": "Ibn Hibbon, Sahih; Hokim, Mustadrak"
+          },
+          {
+            "type": "tafsir",
+            "work": "Tafsir al-Qur'on al-Azim",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": "Anbiyo: 83",
+            "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Anbiyo: 83 oyat tafsiri",
+            "verified": false
+          }
+        ]
+      },
+      {
+        "text": "Tanasiga qurt tushgani, odamlar uni axlatxonaga tashlab ketgani haqidagi qissalar payg'ambarlarning sha'niga to'g'ri kelmaydi va isroiliyyotdan.",
+        "grade": "isroiliyyot",
+        "sources": [
+          {
+            "type": "tafsir",
+            "work": "Tafsir al-Qur'on al-Azim",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": "Anbiyo: 83",
+            "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Anbiyo: 83 oyat tafsiri",
+            "verified": false
+          },
+          {
+            "type": "tarix",
+            "work": "Qisas al-anbiyo",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": null,
+            "ref": "Ibn Kasir, «Qisas al-anbiyo», Ayyub qissasi",
+            "verified": false
+          }
+        ]
+      },
+      {
+        "text": "Xotinining ismi Rahma deyiladi; qasam ichish sababi tafsirlarda turlicha keladi.",
+        "grade": "ixtilofli",
+        "sources": [
+          {
+            "type": "tafsir",
+            "work": "Tafsir al-Qur'on al-Azim",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": "Sod: 44",
+            "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Sod: 44 oyat tafsiri",
+            "verified": false
+          }
+        ]
+      }
+    ],
+    "bibliography": [
+      {
+        "key": "tanzil-uthmani",
+        "title": "Qur'oni Karim, Usmoniy matn (Tanzil Project, v1.1)",
+        "author": "Tanzil Project",
+        "edition": "tanzil.net, CC BY 3.0"
+      },
+      {
+        "key": "anbiyolar-draft",
+        "title": "O'zbekcha ma'no tarjimasi — loyiha ishchi tarjimasi (mutaxassis tekshiruvi talab qilinadi)"
+      },
+      {
+        "key": "bukhari",
+        "title": "Al-Jome' as-sahih",
+        "author": "Imom Buxoriy"
+      },
+      {
+        "key": "ibn-hibban",
+        "title": "Sahih",
+        "author": "Ibn Hibbon"
+      },
+      {
+        "key": "hakim",
+        "title": "Al-Mustadrak",
+        "author": "Hokim"
+      },
+      {
+        "key": "ibn-kathir-tafsir",
+        "title": "Tafsir al-Qur'on al-Azim",
+        "author": "Ibn Kasir"
+      },
+      {
+        "key": "ibn-kathir-qisas",
+        "title": "Qisas al-anbiyo",
+        "author": "Ibn Kasir"
+      }
+    ]
+  }
+}

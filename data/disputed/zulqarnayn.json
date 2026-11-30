@@ -1,0 +1,275 @@
+{
+  "id": "zulqarnayn",
+  "name": {
+    "uz": "Zulqarnayn",
+    "ar": "ذو القرنين"
+  },
+  "status": "draft",
+  "summary": [
+    {
+      "text": "Alloh unga yerda imkoniyat va har narsadan bir sabab (vosita) berdi.",
+      "grade": "quran",
+      "sources": [
+        {
+          "type": "quran",
+          "surah": 18,
+          "ayah_from": 84,
+          "ayah_to": null,
+          "ref": "Kahf surasi, 84",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "text": "Mag'rib va mashriq tomon safar qildi; zolimlarni jazolab, mo'minlarga yaxshilik qildi.",
+      "grade": "quran",
+      "sources": [
+        {
+          "type": "quran",
+          "surah": 18,
+          "ayah_from": 85,
+          "ayah_to": 91,
+          "ref": "Kahf surasi, 85–91",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "text": "Ya'juj va Ma'jujga qarshi temir va mis bilan to'siq qurdi va «Bu Robbimdan rahmat», dedi.",
+      "grade": "quran",
+      "sources": [
+        {
+          "type": "quran",
+          "surah": 18,
+          "ayah_from": 93,
+          "ayah_to": 98,
+          "ref": "Kahf surasi, 93–98",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "text": "Alloh unga «Ey Zulqarnayn...» deb xitob qildi.",
+      "grade": "quran",
+      "sources": [
+        {
+          "type": "quran",
+          "surah": 18,
+          "ayah_from": 86,
+          "ayah_to": null,
+          "ref": "Kahf surasi, 86",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "question": "Zulqarnayn payg'ambarmi yoki solih podshohmi? Va u tarixdagi qaysi shaxs?",
+  "views": [
+    {
+      "position": "Solih podshoh, payg'ambar emas",
+      "held_by": [
+        "Ko'pchilik ulamolar; Alidan (r.a.) «u solih banda edi» degan rivoyat bor",
+        "[Manba tekshirilishi kerak]"
+      ],
+      "grade": "ixtilofli",
+      "sources": [
+        {
+          "type": "tafsir",
+          "work": "Tafsir al-Qur'on al-Azim",
+          "author": "Ibn Kasir",
+          "edition": null,
+          "volume": null,
+          "page": null,
+          "on_ayah": "Kahf: 83",
+          "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Kahf: 83 oyat tafsiri",
+          "verified": false
+        },
+        {
+          "type": "tafsir",
+          "work": "Jome' al-bayon",
+          "author": "Tabariy",
+          "edition": null,
+          "volume": null,
+          "page": null,
+          "on_ayah": "Kahf: 83",
+          "ref": "Tabariy, «Jome' al-bayon», Kahf: 83 oyat tafsiri",
+          "verified": false
+        }
+      ],
+      "needs_source": true
+    },
+    {
+      "position": "Payg'ambar",
+      "held_by": [
+        "Ayrim ulamolar",
+        "[Manba tekshirilishi kerak]"
+      ],
+      "grade": "ixtilofli",
+      "sources": [
+        {
+          "type": "quran",
+          "surah": 18,
+          "ayah_from": 86,
+          "ayah_to": null,
+          "ref": "Kahf surasi, 86",
+          "verified": true
+        },
+        {
+          "type": "tafsir",
+          "work": "Al-Jome' li ahkom al-Qur'on",
+          "author": "Qurtubiy",
+          "edition": null,
+          "volume": null,
+          "page": null,
+          "on_ayah": "Kahf: 86",
+          "ref": "Qurtubiy, «Al-Jome' li ahkom al-Qur'on», Kahf: 86 oyat tafsiri",
+          "verified": false
+        }
+      ],
+      "evidence": "Alloh unga to'g'ridan-to'g'ri xitob qilgan (18:86).",
+      "needs_source": true
+    },
+    {
+      "position": "Payg'ambar ekani noma'lum — «Zulqarnayn payg'ambarmi yoki yo'qmi, bilmayman» degan hadis",
+      "held_by": [
+        "Hokim va boshqalar rivoyat qilgan"
+      ],
+      "grade": "ixtilofli",
+      "sources": [
+        {
+          "type": "hadith",
+          "collection": "Boshqa",
+          "book": null,
+          "chapter": null,
+          "number": null,
+          "numbering": "[Manba tekshirilishi kerak]",
+          "narrator": "Abu Hurayra",
+          "authenticity": {
+            "grade": "noma'lum",
+            "by": "[Manba tekshirilishi kerak]"
+          },
+          "ref": "[Manba tekshirilishi kerak]",
+          "verified": false,
+          "collection_other": "Hokim, Mustadrak"
+        }
+      ]
+    }
+  ],
+  "ayat": [
+    {
+      "surah": 18,
+      "surah_name": "Kahf",
+      "ayah_from": 83,
+      "ayah_to": 84,
+      "arabic": "وَيَسْـَٔلُونَكَ عَن ذِى ٱلْقَرْنَيْنِ قُلْ سَأَتْلُوا۟ عَلَيْكُم مِّنْهُ ذِكْرًا ۝٨٣ إِنَّا مَكَّنَّا لَهُۥ فِى ٱلْأَرْضِ وَءَاتَيْنَٰهُ مِن كُلِّ شَىْءٍ سَبَبًا ۝٨٤",
+      "arabic_source": "tanzil-uthmani",
+      "translation": "Sendan Zulqarnayn haqida so'raydilar. Ayt: «Sizlarga u haqda zikr tilovat qilaman». Albatta, Biz unga yerda imkoniyat berdik va unga har narsadan bir sabab berdik.",
+      "translation_source": "anbiyolar-draft",
+      "topic": "Kimligi",
+      "verified": true
+    },
+    {
+      "surah": 18,
+      "surah_name": "Kahf",
+      "ayah_from": 94,
+      "ayah_to": 98,
+      "arabic": "قَالُوا۟ يَٰذَا ٱلْقَرْنَيْنِ إِنَّ يَأْجُوجَ وَمَأْجُوجَ مُفْسِدُونَ فِى ٱلْأَرْضِ فَهَلْ نَجْعَلُ لَكَ خَرْجًا عَلَىٰٓ أَن تَجْعَلَ بَيْنَنَا وَبَيْنَهُمْ سَدًّا ۝٩٤ قَالَ مَا مَكَّنِّى فِيهِ رَبِّى خَيْرٌ فَأَعِينُونِى بِقُوَّةٍ أَجْعَلْ بَيْنَكُمْ وَبَيْنَهُمْ رَدْمًا ۝٩٥ ءَاتُونِى زُبَرَ ٱلْحَدِيدِ حَتَّىٰٓ إِذَا سَاوَىٰ بَيْنَ ٱلصَّدَفَيْنِ قَالَ ٱنفُخُوا۟ حَتَّىٰٓ إِذَا جَعَلَهُۥ نَارًا قَالَ ءَاتُونِىٓ أُفْرِغْ عَلَيْهِ قِطْرًا ۝٩٦ فَمَا ٱسْطَٰعُوٓا۟ أَن يَظْهَرُوهُ وَمَا ٱسْتَطَٰعُوا۟ لَهُۥ نَقْبًا ۝٩٧ قَالَ هَٰذَا رَحْمَةٌ مِّن رَّبِّى فَإِذَا جَآءَ وَعْدُ رَبِّى جَعَلَهُۥ دَكَّآءَ وَكَانَ وَعْدُ رَبِّى حَقًّا ۝٩٨",
+      "arabic_source": "tanzil-uthmani",
+      "translation": "Ular dedilar: «Ey Zulqarnayn, albatta Ya'juj va Ma'juj yer yuzida buzg'unchilik qiluvchilardir. Biz senga ular bilan bizning oramizga to'siq qilib berishing uchun xiroj to'lasak bo'ladimi?» U dedi: «Robbim menga bergan imkoniyat yaxshiroq. Menga kuch bilan yordam beringlar, sizlar bilan ular orasiga mustahkam to'siq qilib beraman. Menga temir parchalarini keltiringlar». Ikki tog' orasi tenglashganda: «Puflanglar», dedi. Uni olov qilganda: «Menga keltiringlar, ustiga eritilgan mis quyay», dedi. Bas, ular unga chiqa olmadilar va uni teshib o'ta olmadilar. U dedi: «Bu Robbimdan rahmatdir. Robbimning va'dasi kelganda, uni tekis qiladi. Robbimning va'dasi haqdir».",
+      "translation_source": "anbiyolar-draft",
+      "topic": "To'siq",
+      "verified": true
+    }
+  ],
+  "hadiths": [],
+  "weak_reports": [
+    {
+      "text": "Zulqarnaynni Makedoniyalik Iskandar bilan tenglashtirish xato: Iskandar mushrik bo'lgan va Arastuning shogirdi edi — Ibn Kasir bu qavlni rad etgan.",
+      "grade": "ixtilofli",
+      "sources": [
+        {
+          "type": "tafsir",
+          "work": "Tafsir al-Qur'on al-Azim",
+          "author": "Ibn Kasir",
+          "edition": null,
+          "volume": null,
+          "page": null,
+          "on_ayah": "Kahf: 83",
+          "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Kahf: 83 oyat tafsiri",
+          "verified": false
+        },
+        {
+          "type": "tarix",
+          "work": "Al-Bidoya van-Nihoya",
+          "author": "Ibn Kasir",
+          "edition": null,
+          "volume": null,
+          "page": null,
+          "on_ayah": null,
+          "ref": "Ibn Kasir, «Al-Bidoya van-Nihoya», Zulqarnayn qissasi",
+          "verified": false
+        }
+      ]
+    },
+    {
+      "text": "Uni Fors podshohi Kir (Kurush) bilan tenglashtirish keyingi davr tadqiqotchilarining qarashi. [Manba tekshirilishi kerak]",
+      "grade": "ixtilofli",
+      "sources": [],
+      "needs_source": true
+    },
+    {
+      "text": "To'siqning aniq joyi (Kavkaz, O'rta Osiyo va h.k.) haqidagi qavllar ishonchli dalilga ega emas.",
+      "grade": "ixtilofli",
+      "sources": [
+        {
+          "type": "tafsir",
+          "work": "Tafsir al-Qur'on al-Azim",
+          "author": "Ibn Kasir",
+          "edition": null,
+          "volume": null,
+          "page": null,
+          "on_ayah": "Kahf: 93",
+          "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Kahf: 93 oyat tafsiri",
+          "verified": false
+        }
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "key": "tanzil-uthmani",
+      "title": "Qur'oni Karim, Usmoniy matn (Tanzil Project, v1.1)",
+      "author": "Tanzil Project",
+      "edition": "tanzil.net, CC BY 3.0"
+    },
+    {
+      "key": "anbiyolar-draft",
+      "title": "O'zbekcha ma'no tarjimasi — loyiha ishchi tarjimasi (mutaxassis tekshiruvi talab qilinadi)"
+    },
+    {
+      "key": "hakim",
+      "title": "Al-Mustadrak",
+      "author": "Hokim"
+    },
+    {
+      "key": "ibn-kathir-tafsir",
+      "title": "Tafsir al-Qur'on al-Azim",
+      "author": "Ibn Kasir"
+    },
+    {
+      "key": "tabari",
+      "title": "Jome' al-bayon an ta'vil oy al-Qur'on",
+      "author": "Ibn Jarir Tabariy"
+    },
+    {
+      "key": "qurtubi",
+      "title": "Al-Jome' li ahkom al-Qur'on",
+      "author": "Qurtubiy"
+    },
+    {
+      "key": "ibn-kathir-bidaya",
+      "title": "Al-Bidoya van-Nihoya",
+      "author": "Ibn Kasir"
+    }
+  ]
+}

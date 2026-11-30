@@ -1,0 +1,734 @@
+{
+  "id": "shuayb",
+  "name": {
+    "uz": "Shuayb",
+    "ar": "شعيب"
+  },
+  "honorific": "alayhissalom",
+  "status": "draft",
+  "updated": "2026-11-30",
+  "sections": {
+    "identity": {
+      "titles": [
+        {
+          "text": "Madyan ahliga yuborilgan, ularning «birodari».",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 7,
+              "ayah_from": 85,
+              "ayah_to": null,
+              "ref": "A'rof surasi, 85",
+              "verified": true
+            },
+            {
+              "type": "quran",
+              "surah": 11,
+              "ayah_from": 84,
+              "ayah_to": null,
+              "ref": "Hud surasi, 84",
+              "verified": true
+            },
+            {
+              "type": "quran",
+              "surah": 29,
+              "ayah_from": 36,
+              "ayah_to": null,
+              "ref": "Ankabut surasi, 36",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "«Ishonchli rasul».",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 26,
+              "ayah_from": 178,
+              "ayah_to": null,
+              "ref": "Shuaro surasi, 178",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "quran_mentions": {
+        "count": 11,
+        "method": "Tanzil Usmoniy matnida harakatlar olib tashlanib, «شعيب» shakl(lar)i old qo'shimchalar (و، ف، يا، ل، ب، ك) va tanwinli alif bilan avtomatik sanaldi. Skript: scripts/count-mentions.mjs",
+        "verified": true
+      }
+    },
+    "lineage": {
+      "nasab": [
+        {
+          "text": "Madyan qavmining birodari, ya'ni ular orasidan chiqqan; qavmi uning qabilasi (rahti) bor ekanini aytgan.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 7,
+              "ayah_from": 85,
+              "ayah_to": null,
+              "ref": "A'rof surasi, 85",
+              "verified": true
+            },
+            {
+              "type": "quran",
+              "surah": 11,
+              "ayah_from": 91,
+              "ayah_to": null,
+              "ref": "Hud surasi, 91",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "place": [
+        {
+          "text": "Madyan ahliga yuborilgan.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 7,
+              "ayah_from": 85,
+              "ayah_to": null,
+              "ref": "A'rof surasi, 85",
+              "verified": true
+            },
+            {
+              "type": "quran",
+              "surah": 11,
+              "ayah_from": 84,
+              "ayah_to": null,
+              "ref": "Hud surasi, 84",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Madyan Aqaba ko'rfazining sharqida, Hijoz shimolida joylashgan.",
+          "grade": "hasan",
+          "sources": [
+            {
+              "type": "tafsir",
+              "work": "Tafsir al-Qur'on al-Azim",
+              "author": "Ibn Kasir",
+              "edition": null,
+              "volume": null,
+              "page": null,
+              "on_ayah": "A'rof: 85",
+              "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», A'rof: 85 oyat tafsiri",
+              "verified": false
+            },
+            {
+              "type": "tarix",
+              "work": "Qisas al-anbiyo",
+              "author": "Ibn Kasir",
+              "edition": null,
+              "volume": null,
+              "page": null,
+              "on_ayah": null,
+              "ref": "Ibn Kasir, «Qisas al-anbiyo», Shuayb qissasi",
+              "verified": false
+            }
+          ],
+          "approximate": true
+        }
+      ],
+      "region_ids": [
+        "madyan"
+      ],
+      "people": [
+        {
+          "text": "O'lchov va tarozida kamaytirar, odamlarning narsalarini kamsitar edilar.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 7,
+              "ayah_from": 85,
+              "ayah_to": null,
+              "ref": "A'rof surasi, 85",
+              "verified": true
+            },
+            {
+              "type": "quran",
+              "surah": 11,
+              "ayah_from": 84,
+              "ayah_to": 85,
+              "ref": "Hud surasi, 84–85",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Har bir yo'lda o'tirib, odamlarni qo'rqitar va Allohning yo'lidan to'sar edilar.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 7,
+              "ayah_from": 86,
+              "ayah_to": null,
+              "ref": "A'rof surasi, 86",
+              "verified": true
+            }
+          ]
+        }
+      ]
+    },
+    "era": {
+      "relative": [
+        {
+          "text": "Lut qavmidan keyin: «Lut qavmi sizlardan uzoq emas».",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 11,
+              "ayah_from": 89,
+              "ayah_to": null,
+              "ref": "Hud surasi, 89",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Musodan oldin; Muso Madyanda uchratgan keksa kishi Shuayb ekani ixtilofli.",
+          "grade": "ixtilofli",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 28,
+              "ayah_from": 22,
+              "ayah_to": 28,
+              "ref": "Qasas surasi, 22–28",
+              "verified": true
+            },
+            {
+              "type": "tafsir",
+              "work": "Tafsir al-Qur'on al-Azim",
+              "author": "Ibn Kasir",
+              "edition": null,
+              "volume": null,
+              "page": null,
+              "on_ayah": "Qasas: 23",
+              "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Qasas: 23 oyat tafsiri",
+              "verified": false
+            }
+          ]
+        }
+      ],
+      "after": [],
+      "before": [],
+      "contemporaries": []
+    },
+    "dawah": {
+      "message": [
+        {
+          "text": "Yolg'iz Allohga ibodat qilishga chaqirdi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 7,
+              "ayah_from": 85,
+              "ayah_to": null,
+              "ref": "A'rof surasi, 85",
+              "verified": true
+            },
+            {
+              "type": "quran",
+              "surah": 11,
+              "ayah_from": 84,
+              "ayah_to": null,
+              "ref": "Hud surasi, 84",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "O'lchov va tarozini to'liq qilishga, yer yuzida buzg'unchilik qilmaslikka chaqirdi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 7,
+              "ayah_from": 85,
+              "ayah_to": null,
+              "ref": "A'rof surasi, 85",
+              "verified": true
+            },
+            {
+              "type": "quran",
+              "surah": 11,
+              "ayah_from": 85,
+              "ayah_to": null,
+              "ref": "Hud surasi, 85",
+              "verified": true
+            },
+            {
+              "type": "quran",
+              "surah": 26,
+              "ayah_from": 181,
+              "ayah_to": 183,
+              "ref": "Shuaro surasi, 181–183",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "«Allohning qoldirgani (halol foyda) sizlar uchun yaxshiroq», dedi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 11,
+              "ayah_from": 86,
+              "ayah_to": null,
+              "ref": "Hud surasi, 86",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "«Men faqat qo'limdan kelgancha isloh qilishni istayman. Muvaffaqiyatim faqat Alloh bilan», dedi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 11,
+              "ayah_from": 88,
+              "ayah_to": null,
+              "ref": "Hud surasi, 88",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "response": [
+        {
+          "text": "«Namozing seni ota-bobolarimiz ibodat qilgan narsani tark etishimizni yoki mollarimizda xohlaganimizni qilmasligimizni buyuradimi?» deb masxara qildilar.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 11,
+              "ayah_from": 87,
+              "ayah_to": null,
+              "ref": "Hud surasi, 87",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "«Qabilang bo'lmaganida seni toshbo'ron qilgan bo'lardik», dedilar.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 11,
+              "ayah_from": 91,
+              "ayah_to": null,
+              "ref": "Hud surasi, 91",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Uni va mo'minlarni shahardan chiqarish yoki millatlariga qaytarish bilan tahdid qildilar.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 7,
+              "ayah_from": 88,
+              "ayah_to": null,
+              "ref": "A'rof surasi, 88",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "«Sen sehrlanganlardansan», dedilar va osmondan parcha tushirishni talab qildilar.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 26,
+              "ayah_from": 185,
+              "ayah_to": 187,
+              "ref": "Shuaro surasi, 185–187",
+              "verified": true
+            }
+          ]
+        }
+      ]
+    },
+    "miracles": [],
+    "events": [
+      {
+        "title": "Halokat",
+        "claims": [
+          {
+            "text": "Ularni zilzila tutdi va uylarida tiz cho'kkan holda qoldilar.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 7,
+                "ayah_from": 91,
+                "ayah_to": null,
+                "ref": "A'rof surasi, 91",
+                "verified": true
+              }
+            ]
+          },
+          {
+            "text": "Zulm qilganlarni qattiq tovush tutdi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 11,
+                "ayah_from": 94,
+                "ayah_to": null,
+                "ref": "Hud surasi, 94",
+                "verified": true
+              }
+            ]
+          },
+          {
+            "text": "(Ayka ahlini) «soyabon kuni»ning azobi tutdi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 26,
+                "ayah_from": 189,
+                "ayah_to": null,
+                "ref": "Shuaro surasi, 189",
+                "verified": true
+              }
+            ]
+          },
+          {
+            "text": "Shuayb va u bilan iymon keltirganlar Allohning rahmati bilan qutqarildi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 11,
+                "ayah_from": 94,
+                "ayah_to": null,
+                "ref": "Hud surasi, 94",
+                "verified": true
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "scripture": {
+      "books": [],
+      "claims": [
+        {
+          "text": "Qur'onda Shuaybga alohida kitob berilgani zikr qilinmagan.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 7,
+              "ayah_from": 85,
+              "ayah_to": null,
+              "ref": "A'rof surasi, 85",
+              "verified": true
+            }
+          ],
+          "note": "Salbiy xulosa."
+        }
+      ]
+    },
+    "ayat": [
+      {
+        "surah": 7,
+        "surah_name": "A'rof",
+        "ayah_from": 85,
+        "ayah_to": null,
+        "arabic": "وَإِلَىٰ مَدْيَنَ أَخَاهُمْ شُعَيْبًا قَالَ يَٰقَوْمِ ٱعْبُدُوا۟ ٱللَّهَ مَا لَكُم مِّنْ إِلَٰهٍ غَيْرُهُۥ قَدْ جَآءَتْكُم بَيِّنَةٌ مِّن رَّبِّكُمْ فَأَوْفُوا۟ ٱلْكَيْلَ وَٱلْمِيزَانَ وَلَا تَبْخَسُوا۟ ٱلنَّاسَ أَشْيَآءَهُمْ وَلَا تُفْسِدُوا۟ فِى ٱلْأَرْضِ بَعْدَ إِصْلَٰحِهَا ذَٰلِكُمْ خَيْرٌ لَّكُمْ إِن كُنتُم مُّؤْمِنِينَ ۝٨٥",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "Madyanga birodarlari Shuaybni (yubordik). U dedi: «Ey qavmim, Allohga ibodat qilinglar, sizlar uchun Undan o'zga iloh yo'q. Sizlarga Robbingizdan ochiq hujjat keldi. O'lchov va tarozini to'liq qilinglar, odamlarning narsalarini kamsitmanglar va yer isloh qilingandan keyin unda buzg'unchilik qilmanglar. Agar mo'min bo'lsangiz, bu sizlar uchun yaxshiroq».",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Da'vat va adolatli savdo",
+        "verified": true
+      },
+      {
+        "surah": 11,
+        "surah_name": "Hud",
+        "ayah_from": 87,
+        "ayah_to": 88,
+        "arabic": "قَالُوا۟ يَٰشُعَيْبُ أَصَلَوٰتُكَ تَأْمُرُكَ أَن نَّتْرُكَ مَا يَعْبُدُ ءَابَآؤُنَآ أَوْ أَن نَّفْعَلَ فِىٓ أَمْوَٰلِنَا مَا نَشَٰٓؤُا۟ إِنَّكَ لَأَنتَ ٱلْحَلِيمُ ٱلرَّشِيدُ ۝٨٧ قَالَ يَٰقَوْمِ أَرَءَيْتُمْ إِن كُنتُ عَلَىٰ بَيِّنَةٍ مِّن رَّبِّى وَرَزَقَنِى مِنْهُ رِزْقًا حَسَنًا وَمَآ أُرِيدُ أَنْ أُخَالِفَكُمْ إِلَىٰ مَآ أَنْهَىٰكُمْ عَنْهُ إِنْ أُرِيدُ إِلَّا ٱلْإِصْلَٰحَ مَا ٱسْتَطَعْتُ وَمَا تَوْفِيقِىٓ إِلَّا بِٱللَّهِ عَلَيْهِ تَوَكَّلْتُ وَإِلَيْهِ أُنِيبُ ۝٨٨",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "Ular dedilar: «Ey Shuayb, namozing seni ota-bobolarimiz ibodat qilgan narsani tark etishimizni yoki mollarimizda xohlaganimizni qilmasligimizni buyuradimi? Sen haqiqatan halim va to'g'ri odamsan-da!» U dedi: «Ey qavmim, xabar beringlar-chi, agar men Robbimdan ochiq hujjat ustida bo'lsam va U meni O'z huzuridan go'zal rizq bilan rizqlantirgan bo'lsa (qanday qilib xiyonat qilay)? Men sizlarni qaytarayotgan narsaga o'zim qarshi chiqishni istamayman. Men faqat qo'limdan kelgancha isloh qilishni istayman. Muvaffaqiyatim faqat Alloh bilandir. Unga tavakkul qildim va Unga qaytaman».",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Masxara va javob",
+        "verified": true
+      },
+      {
+        "surah": 11,
+        "surah_name": "Hud",
+        "ayah_from": 89,
+        "ayah_to": null,
+        "arabic": "وَيَٰقَوْمِ لَا يَجْرِمَنَّكُمْ شِقَاقِىٓ أَن يُصِيبَكُم مِّثْلُ مَآ أَصَابَ قَوْمَ نُوحٍ أَوْ قَوْمَ هُودٍ أَوْ قَوْمَ صَٰلِحٍ وَمَا قَوْمُ لُوطٍ مِّنكُم بِبَعِيدٍ ۝٨٩",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "«Ey qavmim, menga qarshilik qilishingiz sizlarni Nuh qavmiga yoki Hud qavmiga yoki Solih qavmiga yetgan narsaning misli yetishiga sabab bo'lmasin. Lut qavmi esa sizlardan uzoq emas.»",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Oldingi qavmlardan ibrat",
+        "verified": true
+      },
+      {
+        "surah": 26,
+        "surah_name": "Shuaro",
+        "ayah_from": 181,
+        "ayah_to": 183,
+        "arabic": "أَوْفُوا۟ ٱلْكَيْلَ وَلَا تَكُونُوا۟ مِنَ ٱلْمُخْسِرِينَ ۝١٨١ وَزِنُوا۟ بِٱلْقِسْطَاسِ ٱلْمُسْتَقِيمِ ۝١٨٢ وَلَا تَبْخَسُوا۟ ٱلنَّاسَ أَشْيَآءَهُمْ وَلَا تَعْثَوْا۟ فِى ٱلْأَرْضِ مُفْسِدِينَ ۝١٨٣",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "«O'lchovni to'liq qilinglar, kamaytiruvchilardan bo'lmanglar. To'g'ri tarozi bilan tortinglar. Odamlarning narsalarini kamsitmanglar va yer yuzida buzg'unchilik qilib yurmanglar.»",
+        "translation_source": "anbiyolar-draft",
+        "topic": "O'lchovda adolat",
+        "verified": true
+      },
+      {
+        "surah": 7,
+        "surah_name": "A'rof",
+        "ayah_from": 91,
+        "ayah_to": 93,
+        "arabic": "فَأَخَذَتْهُمُ ٱلرَّجْفَةُ فَأَصْبَحُوا۟ فِى دَارِهِمْ جَٰثِمِينَ ۝٩١ ٱلَّذِينَ كَذَّبُوا۟ شُعَيْبًا كَأَن لَّمْ يَغْنَوْا۟ فِيهَا ٱلَّذِينَ كَذَّبُوا۟ شُعَيْبًا كَانُوا۟ هُمُ ٱلْخَٰسِرِينَ ۝٩٢ فَتَوَلَّىٰ عَنْهُمْ وَقَالَ يَٰقَوْمِ لَقَدْ أَبْلَغْتُكُمْ رِسَٰلَٰتِ رَبِّى وَنَصَحْتُ لَكُمْ فَكَيْفَ ءَاسَىٰ عَلَىٰ قَوْمٍ كَٰفِرِينَ ۝٩٣",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "Bas, ularni zilzila tutdi va uylarida tiz cho'kkan holda qoldilar. Shuaybni yolg'onchi qilganlar go'yo unda yashamagandek bo'ldilar. Shuaybni yolg'onchi qilganlar — ular ziyon ko'ruvchilar bo'ldilar. U ulardan yuz o'girib: «Ey qavmim, sizlarga Robbimning risolatlarini yetkazdim va nasihat qildim. Endi kofir qavm uchun qanday qayg'uray?» dedi.",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Halokat va vido",
+        "verified": true
+      }
+    ],
+    "hadiths": [],
+    "lessons": [
+      {
+        "text": "Savdo-sotiqda halollik — iymonning bir qismi; iqtisodiy zulm ham halokatga olib boradi.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 7,
+            "ayah_from": 85,
+            "ayah_to": null,
+            "ref": "A'rof surasi, 85",
+            "verified": true
+          },
+          {
+            "type": "quran",
+            "surah": 11,
+            "ayah_from": 84,
+            "ayah_to": 85,
+            "ref": "Hud surasi, 84–85",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "Islohotchi avvalo o'zi aytgan narsaga amal qiladi.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 11,
+            "ayah_from": 88,
+            "ayah_to": null,
+            "ref": "Hud surasi, 88",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "Ibodat va kundalik muomala bir-biridan ajralmaydi.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 11,
+            "ayah_from": 87,
+            "ayah_to": null,
+            "ref": "Hud surasi, 87",
+            "verified": true
+          }
+        ]
+      }
+    ],
+    "disputed": [
+      {
+        "text": "Madyan ahli va Ayka ahli bir qavmmi yoki ikki qavmmi — ixtilofli. Ayka ahli haqida «birodarlari» iborasi ishlatilmagan.",
+        "grade": "ixtilofli",
+        "sources": [
+          {
+            "type": "tafsir",
+            "work": "Tafsir al-Qur'on al-Azim",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": "Shuaro: 176-177",
+            "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Shuaro: 176-177 oyat tafsiri",
+            "verified": false
+          },
+          {
+            "type": "quran",
+            "surah": 26,
+            "ayah_from": 176,
+            "ayah_to": 177,
+            "ref": "Shuaro surasi, 176–177",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "Muso Madyanda uchratgan keksa kishi Shuayb ekani ixtilofli.",
+        "grade": "ixtilofli",
+        "sources": [
+          {
+            "type": "tafsir",
+            "work": "Tafsir al-Qur'on al-Azim",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": "Qasas: 23",
+            "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Qasas: 23 oyat tafsiri",
+            "verified": false
+          },
+          {
+            "type": "tafsir",
+            "work": "Jome' al-bayon",
+            "author": "Tabariy",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": "Qasas: 23",
+            "ref": "Tabariy, «Jome' al-bayon», Qasas: 23 oyat tafsiri",
+            "verified": false
+          }
+        ],
+        "views": [
+          {
+            "position": "Shuayb alayhissalom",
+            "held_by": [
+              "Ko'plab mufassirlar",
+              "[Manba tekshirilishi kerak]"
+            ],
+            "grade": "ixtilofli",
+            "sources": [
+              {
+                "type": "tafsir",
+                "work": "Tafsir al-Qur'on al-Azim",
+                "author": "Ibn Kasir",
+                "edition": null,
+                "volume": null,
+                "page": null,
+                "on_ayah": "Qasas: 23",
+                "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Qasas: 23 oyat tafsiri",
+                "verified": false
+              }
+            ],
+            "needs_source": true
+          },
+          {
+            "position": "Boshqa solih kishi (Shuaybning qarindoshi yoki Madyan mo'mini); davrlar orasidagi uzoqlik dalil qilinadi",
+            "held_by": [
+              "Ibn Kasir bu qavlga moyil",
+              "[Manba tekshirilishi kerak]"
+            ],
+            "grade": "ixtilofli",
+            "sources": [
+              {
+                "type": "tafsir",
+                "work": "Tafsir al-Qur'on al-Azim",
+                "author": "Ibn Kasir",
+                "edition": null,
+                "volume": null,
+                "page": null,
+                "on_ayah": "Qasas: 23",
+                "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Qasas: 23 oyat tafsiri",
+                "verified": false
+              }
+            ],
+            "needs_source": true
+          }
+        ]
+      },
+      {
+        "text": "«Payg'ambarlarning xatibi» laqabi bilan bog'liq rivoyat zaif.",
+        "grade": "zaif",
+        "sources": [
+          {
+            "type": "tarix",
+            "work": "Qisas al-anbiyo",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": null,
+            "ref": "Ibn Kasir, «Qisas al-anbiyo», Shuayb qissasi",
+            "verified": false
+          }
+        ]
+      },
+      {
+        "text": "Shuaybning ko'zi ojiz bo'lgani «Seni oramizda zaif ko'ramiz» (11:91) oyatiga asoslanib aytilgan qavl.",
+        "grade": "ixtilofli",
+        "sources": [
+          {
+            "type": "tafsir",
+            "work": "Tafsir al-Qur'on al-Azim",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": "Hud: 91",
+            "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Hud: 91 oyat tafsiri",
+            "verified": false
+          }
+        ]
+      }
+    ],
+    "bibliography": [
+      {
+        "key": "tanzil-uthmani",
+        "title": "Qur'oni Karim, Usmoniy matn (Tanzil Project, v1.1)",
+        "author": "Tanzil Project",
+        "edition": "tanzil.net, CC BY 3.0"
+      },
+      {
+        "key": "anbiyolar-draft",
+        "title": "O'zbekcha ma'no tarjimasi — loyiha ishchi tarjimasi (mutaxassis tekshiruvi talab qilinadi)"
+      },
+      {
+        "key": "ibn-kathir-tafsir",
+        "title": "Tafsir al-Qur'on al-Azim",
+        "author": "Ibn Kasir"
+      },
+      {
+        "key": "tabari",
+        "title": "Jome' al-bayon an ta'vil oy al-Qur'on",
+        "author": "Ibn Jarir Tabariy"
+      },
+      {
+        "key": "ibn-kathir-qisas",
+        "title": "Qisas al-anbiyo",
+        "author": "Ibn Kasir"
+      }
+    ]
+  }
+}

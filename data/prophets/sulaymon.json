@@ -1,0 +1,911 @@
+{
+  "id": "sulaymon",
+  "name": {
+    "uz": "Sulaymon",
+    "ar": "سليمان"
+  },
+  "honorific": "alayhissalom",
+  "status": "draft",
+  "updated": "2026-11-30",
+  "sections": {
+    "identity": {
+      "titles": [
+        {
+          "text": "«U naqadar yaxshi banda! Albatta, u ko'p qaytuvchi edi.»",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 38,
+              "ayah_from": 30,
+              "ayah_to": null,
+              "ref": "Sod surasi, 30",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Alloh unga hukmni tushuntirdi; unga va Dovudga hukm va ilm berdi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 21,
+              "ayah_from": 79,
+              "ayah_to": null,
+              "ref": "Anbiyo surasi, 79",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Dovudga merosxo'r bo'ldi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 27,
+              "ayah_from": 16,
+              "ayah_to": null,
+              "ref": "Naml surasi, 16",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Sulaymon kofir bo'lmadi — sehrni unga nisbat berganlar yolg'onchi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 2,
+              "ayah_from": 102,
+              "ayah_to": null,
+              "ref": "Baqara surasi, 102",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "quran_mentions": {
+        "count": 17,
+        "method": "Tanzil Usmoniy matnida harakatlar olib tashlanib, «سليمن» shakl(lar)i old qo'shimchalar (و، ف، يا، ل، ب، ك) va tanwinli alif bilan avtomatik sanaldi. Skript: scripts/count-mentions.mjs",
+        "verified": true
+      }
+    },
+    "lineage": {
+      "nasab": [
+        {
+          "text": "Dovudning o'g'li.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 27,
+              "ayah_from": 16,
+              "ayah_to": null,
+              "ref": "Naml surasi, 16",
+              "verified": true
+            },
+            {
+              "type": "quran",
+              "surah": 38,
+              "ayah_from": 30,
+              "ayah_to": null,
+              "ref": "Sod surasi, 30",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "place": [
+        {
+          "text": "Bani Isroilning muqaddas yerida (Quds) podshohlik qilgan. [Manba tekshirilishi kerak]",
+          "grade": "hasan",
+          "sources": [],
+          "needs_source": true,
+          "approximate": true
+        }
+      ],
+      "region_ids": [
+        "quds",
+        "saba"
+      ],
+      "people": []
+    },
+    "era": {
+      "relative": [
+        {
+          "text": "Dovuddan keyin, uning merosxo'ri.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 27,
+              "ayah_from": 16,
+              "ayah_to": null,
+              "ref": "Naml surasi, 16",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "after": [
+        "dovud"
+      ],
+      "before": [],
+      "contemporaries": [
+        "dovud"
+      ]
+    },
+    "dawah": {
+      "message": [
+        {
+          "text": "Saba' malikasini Allohga taslim bo'lishga chaqirdi: «Menga qarshi kibr qilmanglar va musulmon bo'lib kelinglar».",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 27,
+              "ayah_from": 30,
+              "ayah_to": 31,
+              "ref": "Naml surasi, 30–31",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Ne'matlarni o'ziga emas, Allohning fazliga nisbat berdi: «Bu Robbimning fazlidan, shukr qilamanmi yoki noshukrlik qilamanmi, deb meni sinash uchun».",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 27,
+              "ayah_from": 40,
+              "ayah_to": null,
+              "ref": "Naml surasi, 40",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "response": []
+    },
+    "miracles": [
+      {
+        "text": "Qushlar tili unga o'rgatildi.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 27,
+            "ayah_from": 16,
+            "ayah_to": null,
+            "ref": "Naml surasi, 16",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "Shamol uning amriga bo'ysundirildi: ertalabki yo'li bir oylik, kechki yo'li bir oylik.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 34,
+            "ayah_from": 12,
+            "ayah_to": null,
+            "ref": "Saba' surasi, 12",
+            "verified": true
+          },
+          {
+            "type": "quran",
+            "surah": 21,
+            "ayah_from": 81,
+            "ayah_to": null,
+            "ref": "Anbiyo surasi, 81",
+            "verified": true
+          },
+          {
+            "type": "quran",
+            "surah": 38,
+            "ayah_from": 36,
+            "ayah_to": null,
+            "ref": "Sod surasi, 36",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "Jinlar uning uchun mehroblar, haykallar, havzadek laganlar va qozonlar yasardi.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 34,
+            "ayah_from": 12,
+            "ayah_to": 13,
+            "ref": "Saba' surasi, 12–13",
+            "verified": true
+          },
+          {
+            "type": "quran",
+            "surah": 38,
+            "ayah_from": 37,
+            "ayah_to": 38,
+            "ref": "Sod surasi, 37–38",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "Unga mis buloq oqizildi.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 34,
+            "ayah_from": 12,
+            "ayah_to": null,
+            "ref": "Saba' surasi, 12",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "Chumolining so'zini eshitib, tushundi.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 27,
+            "ayah_from": 18,
+            "ayah_to": 19,
+            "ref": "Naml surasi, 18–19",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "Saba' malikasining taxti ko'z ochib-yumguncha keltirildi.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 27,
+            "ayah_from": 38,
+            "ayah_to": 40,
+            "ref": "Naml surasi, 38–40",
+            "verified": true
+          }
+        ]
+      }
+    ],
+    "events": [
+      {
+        "title": "Chumolilar vodiysi",
+        "claims": [
+          {
+            "text": "Chumoli: «Uylaringizga kiringlar, Sulaymon va qo'shini bilmagan holda sizlarni ezib qo'ymasin», dedi; Sulaymon kulib, Allohga shukr qildi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 27,
+                "ayah_from": 18,
+                "ayah_to": 19,
+                "ref": "Naml surasi, 18–19",
+                "verified": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Hudhud va Saba' malikasi",
+        "claims": [
+          {
+            "text": "Hudhud Saba'dan xabar keltirdi: u yerda bir ayol hukmronlik qiladi va qavmi quyoshga sajda qiladi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 27,
+                "ayah_from": 20,
+                "ayah_to": 24,
+                "ref": "Naml surasi, 20–24",
+                "verified": true
+              }
+            ]
+          },
+          {
+            "text": "Sulaymon maktub yubordi; malika sovg'a yubordi, Sulaymon uni qaytardi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 27,
+                "ayah_from": 28,
+                "ayah_to": 37,
+                "ref": "Naml surasi, 28–37",
+                "verified": true
+              }
+            ]
+          },
+          {
+            "text": "Malika keldi, o'z taxtini tanidi, shishadan qurilgan saroyga kirib, «Sulaymon bilan birga olamlar Robbi Allohga taslim bo'ldim», dedi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 27,
+                "ayah_from": 41,
+                "ayah_to": 44,
+                "ref": "Naml surasi, 41–44",
+                "verified": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Otlar",
+        "claims": [
+          {
+            "text": "Kechqurun unga tanlangan otlar ko'rsatildi...",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 38,
+                "ayah_from": 31,
+                "ayah_to": 33,
+                "ref": "Sod surasi, 31–33",
+                "verified": true
+              }
+            ],
+            "note": "Oyatlar tafsiri ixtilofli (pastga qarang)."
+          }
+        ]
+      },
+      {
+        "title": "Sinov va duo",
+        "claims": [
+          {
+            "text": "Sulaymon sinaldi va taxtiga bir jasad tashlandi, so'ng u Allohga qaytdi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 38,
+                "ayah_from": 34,
+                "ayah_to": null,
+                "ref": "Sod surasi, 34",
+                "verified": true
+              }
+            ]
+          },
+          {
+            "text": "«Robbim, meni mag'firat qil va menga mendan keyin hech kimga munosib bo'lmaydigan podshohlik ber», deb duo qildi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 38,
+                "ayah_from": 35,
+                "ayah_to": null,
+                "ref": "Sod surasi, 35",
+                "verified": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Vafoti",
+        "claims": [
+          {
+            "text": "Uning vafotini jinlarga faqat hassasini yeyotgan yer qurti bildirdi; jinlar g'aybni bilmasliklari ayon bo'ldi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 34,
+                "ayah_from": 14,
+                "ayah_to": null,
+                "ref": "Saba' surasi, 14",
+                "verified": true
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "scripture": {
+      "books": [],
+      "claims": [
+        {
+          "text": "Qur'onda Sulaymonga alohida kitob berilgani zikr qilinmagan.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 27,
+              "ayah_from": 15,
+              "ayah_to": null,
+              "ref": "Naml surasi, 15",
+              "verified": true
+            }
+          ],
+          "note": "Salbiy xulosa."
+        }
+      ]
+    },
+    "ayat": [
+      {
+        "surah": 27,
+        "surah_name": "Naml",
+        "ayah_from": 15,
+        "ayah_to": 16,
+        "arabic": "وَلَقَدْ ءَاتَيْنَا دَاوُۥدَ وَسُلَيْمَٰنَ عِلْمًا وَقَالَا ٱلْحَمْدُ لِلَّهِ ٱلَّذِى فَضَّلَنَا عَلَىٰ كَثِيرٍ مِّنْ عِبَادِهِ ٱلْمُؤْمِنِينَ ۝١٥ وَوَرِثَ سُلَيْمَٰنُ دَاوُۥدَ وَقَالَ يَٰٓأَيُّهَا ٱلنَّاسُ عُلِّمْنَا مَنطِقَ ٱلطَّيْرِ وَأُوتِينَا مِن كُلِّ شَىْءٍ إِنَّ هَٰذَا لَهُوَ ٱلْفَضْلُ ٱلْمُبِينُ ۝١٦",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "Darhaqiqat, Dovud va Sulaymonga ilm berdik. Ikkalasi: «Bizni ko'p mo'min bandalari ustidan afzal qilgan Allohga hamd bo'lsin», dedilar. Sulaymon Dovudga merosxo'r bo'ldi va dedi: «Ey odamlar, bizga qushlar tili o'rgatildi va bizga har narsadan berildi. Albatta, bu ochiq fazldir».",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Ilm va merosxo'rlik",
+        "verified": true
+      },
+      {
+        "surah": 27,
+        "surah_name": "Naml",
+        "ayah_from": 18,
+        "ayah_to": 19,
+        "arabic": "حَتَّىٰٓ إِذَآ أَتَوْا۟ عَلَىٰ وَادِ ٱلنَّمْلِ قَالَتْ نَمْلَةٌ يَٰٓأَيُّهَا ٱلنَّمْلُ ٱدْخُلُوا۟ مَسَٰكِنَكُمْ لَا يَحْطِمَنَّكُمْ سُلَيْمَٰنُ وَجُنُودُهُۥ وَهُمْ لَا يَشْعُرُونَ ۝١٨ فَتَبَسَّمَ ضَاحِكًا مِّن قَوْلِهَا وَقَالَ رَبِّ أَوْزِعْنِىٓ أَنْ أَشْكُرَ نِعْمَتَكَ ٱلَّتِىٓ أَنْعَمْتَ عَلَىَّ وَعَلَىٰ وَٰلِدَىَّ وَأَنْ أَعْمَلَ صَٰلِحًا تَرْضَىٰهُ وَأَدْخِلْنِى بِرَحْمَتِكَ فِى عِبَادِكَ ٱلصَّٰلِحِينَ ۝١٩",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "Toki chumolilar vodiysiga kelganlarida, bir chumoli: «Ey chumolilar, uylaringizga kiringlar, Sulaymon va uning qo'shini o'zlari bilmagan holda sizlarni ezib qo'ymasin», dedi. Bas, (Sulaymon) uning so'zidan jilmayib kuldi va dedi: «Robbim, menga va ota-onamga bergan ne'matingga shukr qilishimga, Sen rozi bo'ladigan solih amal qilishimga meni muvaffaq qil va meni rahmating bilan solih bandalaring qatoriga kirit».",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Chumoli",
+        "verified": true
+      },
+      {
+        "surah": 27,
+        "surah_name": "Naml",
+        "ayah_from": 40,
+        "ayah_to": null,
+        "arabic": "قَالَ ٱلَّذِى عِندَهُۥ عِلْمٌ مِّنَ ٱلْكِتَٰبِ أَنَا۠ ءَاتِيكَ بِهِۦ قَبْلَ أَن يَرْتَدَّ إِلَيْكَ طَرْفُكَ فَلَمَّا رَءَاهُ مُسْتَقِرًّا عِندَهُۥ قَالَ هَٰذَا مِن فَضْلِ رَبِّى لِيَبْلُوَنِىٓ ءَأَشْكُرُ أَمْ أَكْفُرُ وَمَن شَكَرَ فَإِنَّمَا يَشْكُرُ لِنَفْسِهِۦ وَمَن كَفَرَ فَإِنَّ رَبِّى غَنِىٌّ كَرِيمٌ ۝٤٠",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "Kitobdan ilmi bor kishi: «Men uni ko'zingni ochib-yumguningcha senga keltiraman», dedi. (Sulaymon) uni o'z huzurida turgan holda ko'rganda: «Bu Robbimning fazlidan — shukr qilamanmi yoki noshukrlik qilamanmi, deb meni sinash uchun. Kim shukr qilsa, o'zi uchun shukr qiladi, kim noshukrlik qilsa, albatta Robbim behojat va karamlidir», dedi.",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Shukr sinovi",
+        "verified": true
+      },
+      {
+        "surah": 27,
+        "surah_name": "Naml",
+        "ayah_from": 44,
+        "ayah_to": null,
+        "arabic": "قِيلَ لَهَا ٱدْخُلِى ٱلصَّرْحَ فَلَمَّا رَأَتْهُ حَسِبَتْهُ لُجَّةً وَكَشَفَتْ عَن سَاقَيْهَا قَالَ إِنَّهُۥ صَرْحٌ مُّمَرَّدٌ مِّن قَوَارِيرَ قَالَتْ رَبِّ إِنِّى ظَلَمْتُ نَفْسِى وَأَسْلَمْتُ مَعَ سُلَيْمَٰنَ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ ۝٤٤",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "Unga: «Saroyga kir», deyildi. Uni ko'rganda, chuqur suv deb o'ylab, boldirlarini ochdi. (Sulaymon): «Bu shishadan silliq qilingan saroy», dedi. U: «Robbim, men o'zimga zulm qildim va Sulaymon bilan birga olamlar Robbi Allohga taslim bo'ldim», dedi.",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Malikaning iymoni",
+        "verified": true
+      },
+      {
+        "surah": 34,
+        "surah_name": "Saba'",
+        "ayah_from": 12,
+        "ayah_to": 14,
+        "arabic": "وَلِسُلَيْمَٰنَ ٱلرِّيحَ غُدُوُّهَا شَهْرٌ وَرَوَاحُهَا شَهْرٌ وَأَسَلْنَا لَهُۥ عَيْنَ ٱلْقِطْرِ وَمِنَ ٱلْجِنِّ مَن يَعْمَلُ بَيْنَ يَدَيْهِ بِإِذْنِ رَبِّهِۦ وَمَن يَزِغْ مِنْهُمْ عَنْ أَمْرِنَا نُذِقْهُ مِنْ عَذَابِ ٱلسَّعِيرِ ۝١٢ يَعْمَلُونَ لَهُۥ مَا يَشَآءُ مِن مَّحَٰرِيبَ وَتَمَٰثِيلَ وَجِفَانٍ كَٱلْجَوَابِ وَقُدُورٍ رَّاسِيَٰتٍ ٱعْمَلُوٓا۟ ءَالَ دَاوُۥدَ شُكْرًا وَقَلِيلٌ مِّنْ عِبَادِىَ ٱلشَّكُورُ ۝١٣ فَلَمَّا قَضَيْنَا عَلَيْهِ ٱلْمَوْتَ مَا دَلَّهُمْ عَلَىٰ مَوْتِهِۦٓ إِلَّا دَآبَّةُ ٱلْأَرْضِ تَأْكُلُ مِنسَأَتَهُۥ فَلَمَّا خَرَّ تَبَيَّنَتِ ٱلْجِنُّ أَن لَّوْ كَانُوا۟ يَعْلَمُونَ ٱلْغَيْبَ مَا لَبِثُوا۟ فِى ٱلْعَذَابِ ٱلْمُهِينِ ۝١٤",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "Sulaymonga shamolni (bo'ysundirdik): uning ertalabki yo'li bir oylik, kechki yo'li ham bir oylik. Unga mis buloqni oqizdik. Jinlardan Robbisining izni bilan uning oldida ishlaydiganlari bor edi. Ulardan kim amrimizdan og'sa, unga alangali olov azobidan totdiramiz. Ular uning uchun xohlagan narsasini — mehroblar, haykallar, havzalardek laganlar va qo'zg'almas qozonlar yasar edilar. «Ey Dovud oilasi, shukr qilib amal qilinglar». Bandalarimdan shukr qiluvchi ozdir. Uning ustiga o'limni hukm qilganimizda, ularga uning o'limini faqat hassasini yeyotgan yer qurti ko'rsatdi. U yiqilganda, jinlarga ayon bo'ldiki, agar ular g'aybni bilganlarida, xorlovchi azobda qolib ketmagan bo'lar edilar.",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Shamol, jinlar va vafot",
+        "verified": true
+      },
+      {
+        "surah": 38,
+        "surah_name": "Sod",
+        "ayah_from": 35,
+        "ayah_to": null,
+        "arabic": "قَالَ رَبِّ ٱغْفِرْ لِى وَهَبْ لِى مُلْكًا لَّا يَنۢبَغِى لِأَحَدٍ مِّنۢ بَعْدِىٓ إِنَّكَ أَنتَ ٱلْوَهَّابُ ۝٣٥",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "U dedi: «Robbim, meni mag'firat qil va menga mendan keyin hech kimga munosib bo'lmaydigan podshohlik ber. Albatta, Sen ko'p hadya qiluvchisan».",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Podshohlik duosi",
+        "verified": true
+      }
+    ],
+    "hadiths": [
+      {
+        "text": "Sulaymon: «Bu kecha yuz (yoki to'qson to'qqiz) ayolni aylanib chiqaman, har biri Alloh yo'lida jihod qiladigan otliq tug'adi», dedi, lekin «inshaalloh» demadi. Ulardan faqat biri yarim (nuqsonli) bola tug'di. Agar «inshaalloh» deganida, hammasi Alloh yo'lida jihod qilar edi. (hadisning mazmuni)",
+        "arabic": null,
+        "grade": "sahih",
+        "source": {
+          "type": "hadith",
+          "collection": "Buxoriy",
+          "book": "Kitob ahodis al-anbiyo; Kitob an-nikoh; Kitob al-aymon",
+          "chapter": null,
+          "number": "3424, 5242, 6639",
+          "numbering": "Muhammad Fuod Abdulboqiy",
+          "narrator": "Abu Hurayra",
+          "authenticity": {
+            "grade": "sahih",
+            "by": "Buxoriy (Sahih kitobiga kiritgan)"
+          },
+          "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+          "verified": true
+        },
+        "also_in": [
+          {
+            "type": "hadith",
+            "collection": "Muslim",
+            "book": "Kitob al-aymon",
+            "chapter": null,
+            "number": "1654",
+            "numbering": "Muhammad Fuod Abdulboqiy",
+            "narrator": "Abu Hurayra",
+            "authenticity": {
+              "grade": "sahih",
+              "by": "Muslim (Sahih kitobiga kiritgan)"
+            },
+            "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "Ikki ayolning bolasini bo'ri olib ketdi va ular qolgan bola uchun tortishdilar. Dovud kattasining foydasiga hukm qildi. Sulaymon: «Pichoq keltiring, uni ikkiga bo'laman», dedi. Kichigi: «Qilmang, u uniki», dedi. Sulaymon bolani kichigiga hukm qildi. (hadisning mazmuni)",
+        "arabic": null,
+        "grade": "sahih",
+        "source": {
+          "type": "hadith",
+          "collection": "Buxoriy",
+          "book": "Kitob ahodis al-anbiyo; Kitob al-farooid",
+          "chapter": null,
+          "number": "3427, 6769",
+          "numbering": "Muhammad Fuod Abdulboqiy",
+          "narrator": "Abu Hurayra",
+          "authenticity": {
+            "grade": "sahih",
+            "by": "Buxoriy (Sahih kitobiga kiritgan)"
+          },
+          "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+          "verified": true
+        },
+        "also_in": [
+          {
+            "type": "hadith",
+            "collection": "Muslim",
+            "book": "Kitob al-aqziya",
+            "chapter": null,
+            "number": "1720",
+            "numbering": "Muhammad Fuod Abdulboqiy",
+            "narrator": "Abu Hurayra",
+            "authenticity": {
+              "grade": "sahih",
+              "by": "Muslim (Sahih kitobiga kiritgan)"
+            },
+            "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "Sulaymon Baytul-Maqdisni qurib bo'lgach, Allohdan uch narsani so'radi: hukmiga muvofiq hukm, o'zidan keyin hech kimga munosib bo'lmaydigan podshohlik va bu masjidga faqat namoz uchun kelgan kishining gunohlari kechirilishi. (hadisning mazmuni)",
+        "arabic": null,
+        "grade": "sahih",
+        "source": {
+          "type": "hadith",
+          "collection": "Nasoiy",
+          "book": null,
+          "chapter": null,
+          "number": "693",
+          "numbering": "sunnah.com raqamlashi (hadith-api)",
+          "narrator": "Abdulloh ibn Amr",
+          "authenticity": {
+            "grade": "sahih",
+            "by": "Albony, Abu G'udda: sahih"
+          },
+          "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi; baholar hadith-api ma'lumotidan",
+          "verified": true
+        },
+        "also_in": [
+          {
+            "type": "hadith",
+            "collection": "Ibn Moja",
+            "book": null,
+            "chapter": null,
+            "number": "1408",
+            "numbering": "sunnah.com raqamlashi (hadith-api)",
+            "narrator": "Abdulloh ibn Amr",
+            "authenticity": {
+              "grade": "sahih",
+              "by": "Albony, Muhammad Fuod Abdulboqiy, Zubayr Ali Zay: sahih"
+            },
+            "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi; baholar hadith-api ma'lumotidan",
+            "verified": true
+          }
+        ]
+      }
+    ],
+    "lessons": [
+      {
+        "text": "Ne'mat — sinov: uni Allohning fazli deb bilish va shukr qilish.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 27,
+            "ayah_from": 19,
+            "ayah_to": null,
+            "ref": "Naml surasi, 19",
+            "verified": true
+          },
+          {
+            "type": "quran",
+            "surah": 27,
+            "ayah_from": 40,
+            "ayah_to": null,
+            "ref": "Naml surasi, 40",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "Qudrat egasi kichik jonzotlarga ham rahm qiladi.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 27,
+            "ayah_from": 18,
+            "ayah_to": 19,
+            "ref": "Naml surasi, 18–19",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "Da'vatda maktub va diplomatiya; mol-dunyo bilan sotilmaslik.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 27,
+            "ayah_from": 30,
+            "ayah_to": 36,
+            "ref": "Naml surasi, 30–36",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "Kelajak haqida «inshaalloh» deyish.",
+        "grade": "sahih",
+        "sources": [
+          {
+            "type": "hadith",
+            "collection": "Buxoriy",
+            "book": "Kitob ahodis al-anbiyo",
+            "chapter": null,
+            "number": "3424",
+            "numbering": "Muhammad Fuod Abdulboqiy",
+            "narrator": "Abu Hurayra",
+            "authenticity": {
+              "grade": "sahih",
+              "by": "Buxoriy (Sahih kitobiga kiritgan)"
+            },
+            "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+            "verified": true
+          }
+        ]
+      }
+    ],
+    "disputed": [
+      {
+        "text": "Otlar haqidagi oyatlar (38:31-33) tafsiri ixtilofli.",
+        "grade": "ixtilofli",
+        "sources": [
+          {
+            "type": "tafsir",
+            "work": "Tafsir al-Qur'on al-Azim",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": "Sod: 31-33",
+            "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Sod: 31-33 oyat tafsiri",
+            "verified": false
+          },
+          {
+            "type": "tafsir",
+            "work": "Jome' al-bayon",
+            "author": "Tabariy",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": "Sod: 33",
+            "ref": "Tabariy, «Jome' al-bayon», Sod: 33 oyat tafsiri",
+            "verified": false
+          }
+        ],
+        "views": [
+          {
+            "position": "Asr namozini o'tkazib yuborgani uchun otlarni Alloh uchun so'ydi",
+            "held_by": [
+              "[Manba tekshirilishi kerak]"
+            ],
+            "grade": "ixtilofli",
+            "sources": [
+              {
+                "type": "tafsir",
+                "work": "Tafsir al-Qur'on al-Azim",
+                "author": "Ibn Kasir",
+                "edition": null,
+                "volume": null,
+                "page": null,
+                "on_ayah": "Sod: 31-33",
+                "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Sod: 31-33 oyat tafsiri",
+                "verified": false
+              }
+            ],
+            "needs_source": true
+          },
+          {
+            "position": "Otlarni muhabbat bilan silab qo'ydi (namoz o'tib ketgani haqida gap yo'q)",
+            "held_by": [
+              "Tabariy shu qavlni tanlagan",
+              "[Manba tekshirilishi kerak]"
+            ],
+            "grade": "ixtilofli",
+            "sources": [
+              {
+                "type": "tafsir",
+                "work": "Jome' al-bayon",
+                "author": "Tabariy",
+                "edition": null,
+                "volume": null,
+                "page": null,
+                "on_ayah": "Sod: 33",
+                "ref": "Tabariy, «Jome' al-bayon», Sod: 33 oyat tafsiri",
+                "verified": false
+              }
+            ],
+            "needs_source": true
+          }
+        ]
+      },
+      {
+        "text": "Taxtiga tashlangan «jasad» — uzukni shayton olib, taxtga o'tirgani haqidagi qissa isroiliyyotdan; Ibn Kasir uni qattiq rad etgan.",
+        "grade": "isroiliyyot",
+        "sources": [
+          {
+            "type": "tafsir",
+            "work": "Tafsir al-Qur'on al-Azim",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": "Sod: 34",
+            "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Sod: 34 oyat tafsiri",
+            "verified": false
+          }
+        ]
+      },
+      {
+        "text": "«Jasad» — yuqoridagi «inshaalloh» demagan hadisdagi yarim bola ekani haqidagi qavl.",
+        "grade": "ixtilofli",
+        "sources": [
+          {
+            "type": "tafsir",
+            "work": "Tafsir al-Qur'on al-Azim",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": "Sod: 34",
+            "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Sod: 34 oyat tafsiri",
+            "verified": false
+          },
+          {
+            "type": "hadith",
+            "collection": "Buxoriy",
+            "book": "Kitob ahodis al-anbiyo",
+            "chapter": null,
+            "number": "3424",
+            "numbering": "Muhammad Fuod Abdulboqiy",
+            "narrator": "Abu Hurayra",
+            "authenticity": {
+              "grade": "sahih",
+              "by": "Buxoriy (Sahih kitobiga kiritgan)"
+            },
+            "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "Saba' malikasining ismi Bilqis va uning Sulaymonga turmushga chiqqani tarix kitoblarida keladi; Qur'on va sahih hadisda yo'q.",
+        "grade": "isroiliyyot",
+        "sources": [
+          {
+            "type": "tafsir",
+            "work": "Tafsir al-Qur'on al-Azim",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": "Naml: 44",
+            "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Naml: 44 oyat tafsiri",
+            "verified": false
+          },
+          {
+            "type": "tarix",
+            "work": "Qisas al-anbiyo",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": null,
+            "ref": "Ibn Kasir, «Qisas al-anbiyo», Sulaymon qissasi",
+            "verified": false
+          }
+        ]
+      },
+      {
+        "text": "Taxtni keltirgan «kitobdan ilmi bor kishi» kimligi (Osif ibn Barxiyo va h.k.) ixtilofli.",
+        "grade": "ixtilofli",
+        "sources": [
+          {
+            "type": "tafsir",
+            "work": "Tafsir al-Qur'on al-Azim",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": "Naml: 40",
+            "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Naml: 40 oyat tafsiri",
+            "verified": false
+          }
+        ]
+      }
+    ],
+    "bibliography": [
+      {
+        "key": "tanzil-uthmani",
+        "title": "Qur'oni Karim, Usmoniy matn (Tanzil Project, v1.1)",
+        "author": "Tanzil Project",
+        "edition": "tanzil.net, CC BY 3.0"
+      },
+      {
+        "key": "anbiyolar-draft",
+        "title": "O'zbekcha ma'no tarjimasi — loyiha ishchi tarjimasi (mutaxassis tekshiruvi talab qilinadi)"
+      },
+      {
+        "key": "bukhari",
+        "title": "Al-Jome' as-sahih",
+        "author": "Imom Buxoriy"
+      },
+      {
+        "key": "muslim",
+        "title": "Al-Musnad as-sahih",
+        "author": "Imom Muslim"
+      },
+      {
+        "key": "ibn-kathir-tafsir",
+        "title": "Tafsir al-Qur'on al-Azim",
+        "author": "Ibn Kasir"
+      },
+      {
+        "key": "tabari",
+        "title": "Jome' al-bayon an ta'vil oy al-Qur'on",
+        "author": "Ibn Jarir Tabariy"
+      },
+      {
+        "key": "ibn-kathir-qisas",
+        "title": "Qisas al-anbiyo",
+        "author": "Ibn Kasir"
+      }
+    ]
+  }
+}

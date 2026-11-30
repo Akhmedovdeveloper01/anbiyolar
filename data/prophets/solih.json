@@ -1,0 +1,1003 @@
+{
+  "id": "solih",
+  "name": {
+    "uz": "Solih",
+    "ar": "صالح"
+  },
+  "honorific": "alayhissalom",
+  "status": "draft",
+  "updated": "2026-11-30",
+  "sections": {
+    "identity": {
+      "titles": [
+        {
+          "text": "Samud qavmiga yuborilgan, ularning «birodari».",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 7,
+              "ayah_from": 73,
+              "ayah_to": null,
+              "ref": "A'rof surasi, 73",
+              "verified": true
+            },
+            {
+              "type": "quran",
+              "surah": 11,
+              "ayah_from": 61,
+              "ayah_to": null,
+              "ref": "Hud surasi, 61",
+              "verified": true
+            },
+            {
+              "type": "quran",
+              "surah": 27,
+              "ayah_from": 45,
+              "ayah_to": null,
+              "ref": "Naml surasi, 45",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "O'z qavmiga «ishonchli rasul».",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 26,
+              "ayah_from": 143,
+              "ayah_to": null,
+              "ref": "Shuaro surasi, 143",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "quran_mentions": {
+        "count": 9,
+        "method": "Tanzil Usmoniy matnida harakatlar olib tashlanib, «صلح» shakl(lar)i old qo'shimchalar (و، ف، يا، ل، ب، ك) va tanwinli alif bilan avtomatik sanaldi; «solih» sifati bilan bir xil yozilgani uchun faqat ism kelgan oyatlar qo'lda tanlandi: A'rof 73, 75, 77; Hud 61, 62, 66, 89; Shuaro 142; Naml 45. Skript: scripts/count-mentions.mjs",
+        "verified": true
+      }
+    },
+    "lineage": {
+      "nasab": [
+        {
+          "text": "Qavmining birodari, ular orasidan chiqqan; qavmi undan umidvor edi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 11,
+              "ayah_from": 61,
+              "ayah_to": 62,
+              "ref": "Hud surasi, 61–62",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Tarix kitoblarida nasabi keltiriladi; tafsilotlari ahli kitob va arab nasabnomalariga tayanadi.",
+          "grade": "ixtilofli",
+          "sources": [
+            {
+              "type": "tarix",
+              "work": "Qisas al-anbiyo",
+              "author": "Ibn Kasir",
+              "edition": null,
+              "volume": null,
+              "page": null,
+              "on_ayah": null,
+              "ref": "Ibn Kasir, «Qisas al-anbiyo», Solih qissasi",
+              "verified": false
+            }
+          ]
+        }
+      ],
+      "place": [
+        {
+          "text": "Samud — «Hijr ahli»; vodiyda qoyalarni o'yib uylar qurgan.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 15,
+              "ayah_from": 80,
+              "ayah_to": 82,
+              "ref": "Hijr surasi, 80–82",
+              "verified": true
+            },
+            {
+              "type": "quran",
+              "surah": 89,
+              "ayah_from": 9,
+              "ayah_to": null,
+              "ref": "Fajr surasi, 9",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Hijr — Arabiston yarim orolining shimoli-g'arbida, Madina va Tabuk oralig'ida. Payg'ambar ﷺ Tabuk g'azotiga borayotganda u yerdan o'tgani sahih hadisda keladi.",
+          "grade": "sahih",
+          "sources": [
+            {
+              "type": "hadith",
+              "collection": "Buxoriy",
+              "book": "Kitob ahodis al-anbiyo; Kitob al-mag'oziy",
+              "chapter": null,
+              "number": "3378-3381, 4419",
+              "numbering": "Muhammad Fuod Abdulboqiy",
+              "narrator": "Ibn Umar",
+              "authenticity": {
+                "grade": "sahih",
+                "by": "Buxoriy (Sahih kitobiga kiritgan)"
+              },
+              "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+              "verified": true
+            },
+            {
+              "type": "hadith",
+              "collection": "Muslim",
+              "book": "Kitob az-zuhd",
+              "chapter": null,
+              "number": "2980-2981",
+              "numbering": "Muhammad Fuod Abdulboqiy",
+              "narrator": "Ibn Umar",
+              "authenticity": {
+                "grade": "sahih",
+                "by": "Muslim (Sahih kitobiga kiritgan)"
+              },
+              "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+              "verified": true
+            }
+          ],
+          "approximate": true
+        }
+      ],
+      "region_ids": [
+        "hijr"
+      ],
+      "people": [
+        {
+          "text": "Oddan keyin xalifa qilinganlar; tekisliklarda qasrlar qurib, tog'larni uy qilib yo'nar edilar.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 7,
+              "ayah_from": 74,
+              "ayah_to": null,
+              "ref": "A'rof surasi, 74",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Bog'lar, buloqlar, ekinlar va xurmolar ichida yashagan.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 26,
+              "ayah_from": 146,
+              "ayah_to": 149,
+              "ref": "Shuaro surasi, 146–149",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Shaharda yer yuzida buzg'unchilik qiladigan to'qqiz kishilik guruh bor edi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 27,
+              "ayah_from": 48,
+              "ayah_to": null,
+              "ref": "Naml surasi, 48",
+              "verified": true
+            }
+          ]
+        }
+      ]
+    },
+    "era": {
+      "relative": [
+        {
+          "text": "Hud va Od qavmidan keyin kelgan.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 7,
+              "ayah_from": 74,
+              "ayah_to": null,
+              "ref": "A'rof surasi, 74",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Qur'onda Samud qissasi Od va Ibrohim qavmidan oldin, ular orasida zikr qilinadi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 9,
+              "ayah_from": 70,
+              "ayah_to": null,
+              "ref": "Tavba surasi, 70",
+              "verified": true
+            }
+          ],
+          "note": "Zikr tartibi xronologiyaga ishora sifatida olinadi; qat'iy dalil emas."
+        }
+      ],
+      "after": [
+        "hud"
+      ],
+      "before": [
+        "ibrohim"
+      ],
+      "contemporaries": []
+    },
+    "dawah": {
+      "message": [
+        {
+          "text": "Yolg'iz Allohga ibodat qilishga chaqirdi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 7,
+              "ayah_from": 73,
+              "ayah_to": null,
+              "ref": "A'rof surasi, 73",
+              "verified": true
+            },
+            {
+              "type": "quran",
+              "surah": 11,
+              "ayah_from": 61,
+              "ayah_to": null,
+              "ref": "Hud surasi, 61",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Alloh ularni yerdan paydo qilib, unda obod qilganini eslatib, istig'for va tavbaga chaqirdi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 11,
+              "ayah_from": 61,
+              "ayah_to": null,
+              "ref": "Hud surasi, 61",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Isrofgarlarning amriga itoat qilmaslikka chaqirdi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 26,
+              "ayah_from": 150,
+              "ayah_to": 152,
+              "ref": "Shuaro surasi, 150–152",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "response": [
+        {
+          "text": "«Bundan oldin sen oramizda umid qilingan kishi eding; ota-bobolarimiz ibodat qilgan narsadan bizni qaytaryapsanmi?» dedilar.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 11,
+              "ayah_from": 62,
+              "ayah_to": null,
+              "ref": "Hud surasi, 62",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "«Sen sehrlanganlardansan», dedilar.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 26,
+              "ayah_from": 153,
+              "ayah_to": null,
+              "ref": "Shuaro surasi, 153",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Uni va u bilan birga bo'lganlarni shum deb hisobladilar.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 27,
+              "ayah_from": 47,
+              "ayah_to": null,
+              "ref": "Naml surasi, 47",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Kibrlilari zaif mo'minlarga: «Solihni Robbisidan yuborilgan deb bilasizlarmi?» deb masxara qildilar.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 7,
+              "ayah_from": 75,
+              "ayah_to": 76,
+              "ref": "A'rof surasi, 75–76",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "To'qqiz kishi tunda Solih va ahlini o'ldirishga qasam ichib, fitna uyushtirdi; Alloh ularning makrini o'zlariga qaytardi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 27,
+              "ayah_from": 48,
+              "ayah_to": 51,
+              "ref": "Naml surasi, 48–51",
+              "verified": true
+            }
+          ]
+        }
+      ]
+    },
+    "miracles": [
+      {
+        "text": "Allohning tuyasi — ular uchun oyat (mo'jiza) bo'lgan.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 7,
+            "ayah_from": 73,
+            "ayah_to": null,
+            "ref": "A'rof surasi, 73",
+            "verified": true
+          },
+          {
+            "type": "quran",
+            "surah": 11,
+            "ayah_from": 64,
+            "ayah_to": null,
+            "ref": "Hud surasi, 64",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "Suv navbat bilan: bir kun tuyaga, bir kun qavmga.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 26,
+            "ayah_from": 155,
+            "ayah_to": null,
+            "ref": "Shuaro surasi, 155",
+            "verified": true
+          },
+          {
+            "type": "quran",
+            "surah": 54,
+            "ayah_from": 28,
+            "ayah_to": null,
+            "ref": "Qamar surasi, 28",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "Tuya ularga «ko'z ochuvchi oyat» sifatida berildi.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 17,
+            "ayah_from": 59,
+            "ayah_to": null,
+            "ref": "Isro surasi, 59",
+            "verified": true
+          }
+        ]
+      }
+    ],
+    "events": [
+      {
+        "title": "Tuyaning so'yilishi",
+        "claims": [
+          {
+            "text": "Ularning eng badbaxti tuyani so'ydi; ular Robbilarining amridan bosh tortdilar.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 7,
+                "ayah_from": 77,
+                "ayah_to": null,
+                "ref": "A'rof surasi, 77",
+                "verified": true
+              },
+              {
+                "type": "quran",
+                "surah": 91,
+                "ayah_from": 12,
+                "ayah_to": 14,
+                "ref": "Shams surasi, 12–14",
+                "verified": true
+              },
+              {
+                "type": "quran",
+                "surah": 54,
+                "ayah_from": 29,
+                "ayah_to": null,
+                "ref": "Qamar surasi, 29",
+                "verified": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Uch kunlik muhlat",
+        "claims": [
+          {
+            "text": "Solih: «Uylaringizda uch kun huzur qilinglar, bu yolg'on bo'lmagan va'da», dedi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 11,
+                "ayah_from": 65,
+                "ayah_to": null,
+                "ref": "Hud surasi, 65",
+                "verified": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Halokat",
+        "claims": [
+          {
+            "text": "Ularni qattiq tovush (sayha) va zilzila tutdi; uylarida tiz cho'kkan holda qoldilar.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 7,
+                "ayah_from": 78,
+                "ayah_to": null,
+                "ref": "A'rof surasi, 78",
+                "verified": true
+              },
+              {
+                "type": "quran",
+                "surah": 11,
+                "ayah_from": 67,
+                "ayah_to": null,
+                "ref": "Hud surasi, 67",
+                "verified": true
+              }
+            ]
+          },
+          {
+            "text": "Solih va u bilan iymon keltirganlar qutqarildi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 11,
+                "ayah_from": 66,
+                "ayah_to": null,
+                "ref": "Hud surasi, 66",
+                "verified": true
+              },
+              {
+                "type": "quran",
+                "surah": 27,
+                "ayah_from": 53,
+                "ayah_to": null,
+                "ref": "Naml surasi, 53",
+                "verified": true
+              }
+            ]
+          },
+          {
+            "text": "Solih ulardan yuz o'girib: «Men sizlarga Robbimning risolatini yetkazdim, nasihat qildim, lekin sizlar nasihatchilarni sevmaysiz», dedi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 7,
+                "ayah_from": 79,
+                "ayah_to": null,
+                "ref": "A'rof surasi, 79",
+                "verified": true
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "scripture": {
+      "books": [],
+      "claims": [
+        {
+          "text": "Qur'onda Solihga nomi bilan kitob berilgani zikr qilinmagan.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 11,
+              "ayah_from": 61,
+              "ayah_to": null,
+              "ref": "Hud surasi, 61",
+              "verified": true
+            }
+          ],
+          "note": "Salbiy xulosa."
+        }
+      ]
+    },
+    "ayat": [
+      {
+        "surah": 7,
+        "surah_name": "A'rof",
+        "ayah_from": 73,
+        "ayah_to": null,
+        "arabic": "وَإِلَىٰ ثَمُودَ أَخَاهُمْ صَٰلِحًا قَالَ يَٰقَوْمِ ٱعْبُدُوا۟ ٱللَّهَ مَا لَكُم مِّنْ إِلَٰهٍ غَيْرُهُۥ قَدْ جَآءَتْكُم بَيِّنَةٌ مِّن رَّبِّكُمْ هَٰذِهِۦ نَاقَةُ ٱللَّهِ لَكُمْ ءَايَةً فَذَرُوهَا تَأْكُلْ فِىٓ أَرْضِ ٱللَّهِ وَلَا تَمَسُّوهَا بِسُوٓءٍ فَيَأْخُذَكُمْ عَذَابٌ أَلِيمٌ ۝٧٣",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "Samudga birodarlari Solihni (yubordik). U dedi: «Ey qavmim, Allohga ibodat qilinglar, sizlar uchun Undan o'zga iloh yo'q. Sizlarga Robbingizdan ochiq hujjat keldi: mana bu Allohning tuyasi — sizlar uchun oyat. Uni qo'yib yuboringlar, Allohning yerida yesin. Unga yomonlik bilan tegmanglar, yo'qsa sizlarni alamli azob tutadi»",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Da'vat va tuya",
+        "verified": true
+      },
+      {
+        "surah": 7,
+        "surah_name": "A'rof",
+        "ayah_from": 74,
+        "ayah_to": null,
+        "arabic": "وَٱذْكُرُوٓا۟ إِذْ جَعَلَكُمْ خُلَفَآءَ مِنۢ بَعْدِ عَادٍ وَبَوَّأَكُمْ فِى ٱلْأَرْضِ تَتَّخِذُونَ مِن سُهُولِهَا قُصُورًا وَتَنْحِتُونَ ٱلْجِبَالَ بُيُوتًا فَٱذْكُرُوٓا۟ ءَالَآءَ ٱللَّهِ وَلَا تَعْثَوْا۟ فِى ٱلْأَرْضِ مُفْسِدِينَ ۝٧٤",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "«Eslang, (Alloh) sizlarni Oddan keyin xalifalar qildi va yerda joylashtirdi: uning tekisliklarida qasrlar qurasiz, tog'larni uylar qilib yo'nasiz. Allohning ne'matlarini eslang va yer yuzida buzg'unchilik qilib yurmang»",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Oddan keyingi xalifalar",
+        "verified": true
+      },
+      {
+        "surah": 11,
+        "surah_name": "Hud",
+        "ayah_from": 61,
+        "ayah_to": 62,
+        "arabic": "وَإِلَىٰ ثَمُودَ أَخَاهُمْ صَٰلِحًا قَالَ يَٰقَوْمِ ٱعْبُدُوا۟ ٱللَّهَ مَا لَكُم مِّنْ إِلَٰهٍ غَيْرُهُۥ هُوَ أَنشَأَكُم مِّنَ ٱلْأَرْضِ وَٱسْتَعْمَرَكُمْ فِيهَا فَٱسْتَغْفِرُوهُ ثُمَّ تُوبُوٓا۟ إِلَيْهِ إِنَّ رَبِّى قَرِيبٌ مُّجِيبٌ ۝٦١ قَالُوا۟ يَٰصَٰلِحُ قَدْ كُنتَ فِينَا مَرْجُوًّا قَبْلَ هَٰذَآ أَتَنْهَىٰنَآ أَن نَّعْبُدَ مَا يَعْبُدُ ءَابَآؤُنَا وَإِنَّنَا لَفِى شَكٍّ مِّمَّا تَدْعُونَآ إِلَيْهِ مُرِيبٍ ۝٦٢",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "Samudga birodarlari Solihni (yubordik). U dedi: «Ey qavmim, Allohga ibodat qilinglar, sizlar uchun Undan o'zga iloh yo'q. U sizlarni yerdan paydo qildi va unda obod qildi. Bas, Undan mag'firat so'ranglar, so'ngra Unga tavba qilinglar. Albatta, Robbim yaqin va (duolarni) ijobat qiluvchidir». Ular dedilar: «Ey Solih, bundan oldin sen oramizda umid bog'langan kishi eding. Ota-bobolarimiz ibodat qilgan narsaga ibodat qilishimizdan bizni qaytaryapsanmi? Biz sen chaqirayotgan narsada shubhali gumondamiz».",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Istig'forga da'vat va qavmning javobi",
+        "verified": true
+      },
+      {
+        "surah": 11,
+        "surah_name": "Hud",
+        "ayah_from": 65,
+        "ayah_to": 67,
+        "arabic": "فَعَقَرُوهَا فَقَالَ تَمَتَّعُوا۟ فِى دَارِكُمْ ثَلَٰثَةَ أَيَّامٍ ذَٰلِكَ وَعْدٌ غَيْرُ مَكْذُوبٍ ۝٦٥ فَلَمَّا جَآءَ أَمْرُنَا نَجَّيْنَا صَٰلِحًا وَٱلَّذِينَ ءَامَنُوا۟ مَعَهُۥ بِرَحْمَةٍ مِّنَّا وَمِنْ خِزْىِ يَوْمِئِذٍ إِنَّ رَبَّكَ هُوَ ٱلْقَوِىُّ ٱلْعَزِيزُ ۝٦٦ وَأَخَذَ ٱلَّذِينَ ظَلَمُوا۟ ٱلصَّيْحَةُ فَأَصْبَحُوا۟ فِى دِيَٰرِهِمْ جَٰثِمِينَ ۝٦٧",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "Ular uni so'ydilar. Bas, (Solih) dedi: «Uylaringizda uch kun huzur qilinglar. Bu yolg'on bo'lmagan va'dadir». Amrimiz kelganda Solihni va u bilan birga iymon keltirganlarni O'z rahmatimiz bilan qutqardik va o'sha kunning sharmandaligidan (ham). Albatta, Robbing kuchli va qudratlidir. Zulm qilganlarni esa qattiq tovush tutdi va ular uylarida tiz cho'kkan holda qoldilar.",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Muhlat va halokat",
+        "verified": true
+      },
+      {
+        "surah": 26,
+        "surah_name": "Shuaro",
+        "ayah_from": 155,
+        "ayah_to": 156,
+        "arabic": "قَالَ هَٰذِهِۦ نَاقَةٌ لَّهَا شِرْبٌ وَلَكُمْ شِرْبُ يَوْمٍ مَّعْلُومٍ ۝١٥٥ وَلَا تَمَسُّوهَا بِسُوٓءٍ فَيَأْخُذَكُمْ عَذَابُ يَوْمٍ عَظِيمٍ ۝١٥٦",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "U dedi: «Mana bu tuya — unga suv ichish navbati, sizlarga ham ma'lum kunda suv ichish navbati bor. Unga yomonlik bilan tegmanglar, yo'qsa sizlarni ulug' kunning azobi tutadi».",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Suv navbati",
+        "verified": true
+      },
+      {
+        "surah": 27,
+        "surah_name": "Naml",
+        "ayah_from": 48,
+        "ayah_to": 49,
+        "arabic": "وَكَانَ فِى ٱلْمَدِينَةِ تِسْعَةُ رَهْطٍ يُفْسِدُونَ فِى ٱلْأَرْضِ وَلَا يُصْلِحُونَ ۝٤٨ قَالُوا۟ تَقَاسَمُوا۟ بِٱللَّهِ لَنُبَيِّتَنَّهُۥ وَأَهْلَهُۥ ثُمَّ لَنَقُولَنَّ لِوَلِيِّهِۦ مَا شَهِدْنَا مَهْلِكَ أَهْلِهِۦ وَإِنَّا لَصَٰدِقُونَ ۝٤٩",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "Shaharda to'qqiz kishilik guruh bor edi — ular yer yuzida buzg'unchilik qilar va isloh qilmas edilar. Ular: «Allohning nomi bilan o'zaro qasam ichinglar: albatta, unga va ahliga tunda hujum qilamiz, so'ngra uning valiysiga: «Ahlining halokatida hozir bo'lmadik, albatta biz rostgo'ymiz», deymiz», dedilar.",
+        "translation_source": "anbiyolar-draft",
+        "topic": "To'qqiz kishining fitnasi",
+        "verified": true
+      },
+      {
+        "surah": 91,
+        "surah_name": "Shams",
+        "ayah_from": 11,
+        "ayah_to": 14,
+        "arabic": "كَذَّبَتْ ثَمُودُ بِطَغْوَىٰهَآ ۝١١ إِذِ ٱنۢبَعَثَ أَشْقَىٰهَا ۝١٢ فَقَالَ لَهُمْ رَسُولُ ٱللَّهِ نَاقَةَ ٱللَّهِ وَسُقْيَٰهَا ۝١٣ فَكَذَّبُوهُ فَعَقَرُوهَا فَدَمْدَمَ عَلَيْهِمْ رَبُّهُم بِذَنۢبِهِمْ فَسَوَّىٰهَا ۝١٤",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "Samud o'z tug'yoni sababli yolg'onga chiqardi. Ularning eng badbaxti otilib chiqqanda, Allohning rasuli ularga: «Allohning tuyasi va uning suv ichishi(ga tegmanglar)!» dedi. Ular uni yolg'onchi qildilar va (tuyani) so'ydilar. Bas, Robbilari gunohlari sababli ularni halok qilib, (yer bilan) barobar qildi.",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Eng badbaxtning qilmishi",
+        "verified": true
+      }
+    ],
+    "hadiths": [
+      {
+        "text": "Payg'ambar ﷺ Hijrdan o'tayotganda: «Azoblangan bu qavmning maskanlariga faqat yig'lagan holda kiringlar; agar yig'lamasangiz, ularga kirmanglar, sizlarga ham ularga yetgan narsa yetmasin», dedi.",
+        "arabic": null,
+        "grade": "sahih",
+        "source": {
+          "type": "hadith",
+          "collection": "Buxoriy",
+          "book": "Kitob as-salot; Kitob ahodis al-anbiyo",
+          "chapter": null,
+          "number": "433, 3380",
+          "numbering": "Muhammad Fuod Abdulboqiy",
+          "narrator": "Ibn Umar",
+          "authenticity": {
+            "grade": "sahih",
+            "by": "Buxoriy (Sahih kitobiga kiritgan)"
+          },
+          "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+          "verified": true
+        },
+        "also_in": [
+          {
+            "type": "hadith",
+            "collection": "Muslim",
+            "book": "Kitob az-zuhd",
+            "chapter": null,
+            "number": "2980",
+            "numbering": "Muhammad Fuod Abdulboqiy",
+            "narrator": "Ibn Umar",
+            "authenticity": {
+              "grade": "sahih",
+              "by": "Muslim (Sahih kitobiga kiritgan)"
+            },
+            "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "Sahobalar Hijr quduqlaridan suv olib xamir qilganlarida, Payg'ambar ﷺ suvni to'kishni va xamirni tuyalarga berishni, tuya ichgan quduqdan suv olishni buyurdi.",
+        "arabic": null,
+        "grade": "sahih",
+        "source": {
+          "type": "hadith",
+          "collection": "Buxoriy",
+          "book": "Kitob ahodis al-anbiyo",
+          "chapter": null,
+          "number": "3378, 3379",
+          "numbering": "Muhammad Fuod Abdulboqiy",
+          "narrator": "Ibn Umar",
+          "authenticity": {
+            "grade": "sahih",
+            "by": "Buxoriy (Sahih kitobiga kiritgan)"
+          },
+          "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+          "verified": true
+        },
+        "also_in": [
+          {
+            "type": "hadith",
+            "collection": "Muslim",
+            "book": "Kitob az-zuhd",
+            "chapter": null,
+            "number": "2981",
+            "numbering": "Muhammad Fuod Abdulboqiy",
+            "narrator": "Ibn Umar",
+            "authenticity": {
+              "grade": "sahih",
+              "by": "Muslim (Sahih kitobiga kiritgan)"
+            },
+            "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "Payg'ambar ﷺ xutbada tuyani so'ygan kishi haqida: «Qavmining ichida aziz, yovuz va himoyalangan bir kishi — xuddi Abu Zam'a kabi — otilib chiqdi», dedi.",
+        "arabic": null,
+        "grade": "sahih",
+        "source": {
+          "type": "hadith",
+          "collection": "Buxoriy",
+          "book": "Kitob at-tafsir (Shams surasi)",
+          "chapter": null,
+          "number": "4942",
+          "numbering": "Muhammad Fuod Abdulboqiy",
+          "narrator": "Abdulloh ibn Zam'a",
+          "authenticity": {
+            "grade": "sahih",
+            "by": "Buxoriy (Sahih kitobiga kiritgan)"
+          },
+          "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+          "verified": true
+        },
+        "also_in": [
+          {
+            "type": "hadith",
+            "collection": "Muslim",
+            "book": "Kitob al-janna",
+            "chapter": null,
+            "number": "2855",
+            "numbering": "Muhammad Fuod Abdulboqiy",
+            "narrator": "Abdulloh ibn Zam'a",
+            "authenticity": {
+              "grade": "sahih",
+              "by": "Muslim (Sahih kitobiga kiritgan)"
+            },
+            "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+            "verified": true
+          }
+        ]
+      }
+    ],
+    "lessons": [
+      {
+        "text": "Mo'jiza talab qilib, keyin uni rad etish halokatga olib keladi.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 17,
+            "ayah_from": 59,
+            "ayah_to": null,
+            "ref": "Isro surasi, 59",
+            "verified": true
+          },
+          {
+            "type": "quran",
+            "surah": 26,
+            "ayah_from": 154,
+            "ayah_to": 158,
+            "ref": "Shuaro surasi, 154–158",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "Bir kishining jinoyatiga rozi bo'lgan butun qavm javobgar bo'ladi: tuyani bir kishi so'ydi, lekin hammasi «so'ydilar» deyiladi.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 54,
+            "ayah_from": 29,
+            "ayah_to": null,
+            "ref": "Qamar surasi, 29",
+            "verified": true
+          },
+          {
+            "type": "quran",
+            "surah": 91,
+            "ayah_from": 14,
+            "ayah_to": null,
+            "ref": "Shams surasi, 14",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "Azoblangan qavmlarning joylaridan ibrat bilan, yig'lab o'tish kerak.",
+        "grade": "sahih",
+        "sources": [
+          {
+            "type": "hadith",
+            "collection": "Buxoriy",
+            "book": "Kitob as-salot",
+            "chapter": null,
+            "number": "433",
+            "numbering": "Muhammad Fuod Abdulboqiy",
+            "narrator": "Ibn Umar",
+            "authenticity": {
+              "grade": "sahih",
+              "by": "Buxoriy (Sahih kitobiga kiritgan)"
+            },
+            "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "Moddiy qudrat (qoyalarni o'yish, qasrlar) iymonsiz najot bermaydi.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 89,
+            "ayah_from": 9,
+            "ayah_to": 13,
+            "ref": "Fajr surasi, 9–13",
+            "verified": true
+          }
+        ]
+      }
+    ],
+    "disputed": [
+      {
+        "text": "Tuyaning qavm talabi bilan qoyadan chiqarilgani haqidagi batafsil qissa tafsir va tarix kitoblarida keladi; Qur'on va sahih hadisda tafsilotlari yo'q.",
+        "grade": "ixtilofli",
+        "sources": [
+          {
+            "type": "tafsir",
+            "work": "Tafsir al-Qur'on al-Azim",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": "A'rof: 73",
+            "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», A'rof: 73 oyat tafsiri",
+            "verified": false
+          },
+          {
+            "type": "tarix",
+            "work": "Qisas al-anbiyo",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": null,
+            "ref": "Ibn Kasir, «Qisas al-anbiyo», Solih qissasi",
+            "verified": false
+          }
+        ]
+      },
+      {
+        "text": "Tuyani so'ygan kishining ismi Qudor ibn Solif deyiladi; bu tarix kitoblaridan.",
+        "grade": "ixtilofli",
+        "sources": [
+          {
+            "type": "tarix",
+            "work": "Qisas al-anbiyo",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": null,
+            "ref": "Ibn Kasir, «Qisas al-anbiyo», Solih qissasi",
+            "verified": false
+          },
+          {
+            "type": "tafsir",
+            "work": "Tafsir al-Qur'on al-Azim",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": "A'rof: 77",
+            "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», A'rof: 77 oyat tafsiri",
+            "verified": false
+          }
+        ]
+      },
+      {
+        "text": "Tuyaning bolasi bo'lgani va uning tog'ga qochgani haqidagi rivoyatlar zaif.",
+        "grade": "zaif",
+        "sources": [
+          {
+            "type": "tafsir",
+            "work": "Tafsir al-Qur'on al-Azim",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": "A'rof: 77",
+            "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», A'rof: 77 oyat tafsiri",
+            "verified": false
+          }
+        ]
+      },
+      {
+        "text": "Abu Rig'olning Samuddan ekani va uning qabri haqidagi rivoyat Abu Dovudda keladi; zaif deb baholangan.",
+        "grade": "zaif",
+        "sources": [
+          {
+            "type": "hadith",
+            "collection": "Abu Dovud",
+            "book": null,
+            "chapter": null,
+            "number": "3088",
+            "numbering": "sunnah.com raqamlashi (hadith-api)",
+            "narrator": "Abdulloh ibn Amr",
+            "authenticity": {
+              "grade": "zaif",
+              "by": "Albony, Muhammad Muhyiddin Abdulhamid, Shuayb Arnaut, Zubayr Ali Zay: zaif"
+            },
+            "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi; baholar hadith-api ma'lumotidan",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "Solihning qavmi halok bo'lgach qayerga ko'chgani (Makka yoki Falastin) haqida turli qavllar bor.",
+        "grade": "ixtilofli",
+        "sources": [
+          {
+            "type": "tarix",
+            "work": "Qisas al-anbiyo",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": null,
+            "ref": "Ibn Kasir, «Qisas al-anbiyo», Solih qissasi",
+            "verified": false
+          }
+        ]
+      }
+    ],
+    "bibliography": [
+      {
+        "key": "tanzil-uthmani",
+        "title": "Qur'oni Karim, Usmoniy matn (Tanzil Project, v1.1)",
+        "author": "Tanzil Project",
+        "edition": "tanzil.net, CC BY 3.0"
+      },
+      {
+        "key": "anbiyolar-draft",
+        "title": "O'zbekcha ma'no tarjimasi — loyiha ishchi tarjimasi (mutaxassis tekshiruvi talab qilinadi)"
+      },
+      {
+        "key": "bukhari",
+        "title": "Al-Jome' as-sahih",
+        "author": "Imom Buxoriy"
+      },
+      {
+        "key": "muslim",
+        "title": "Al-Musnad as-sahih",
+        "author": "Imom Muslim"
+      },
+      {
+        "key": "abu-dawud",
+        "title": "Sunan",
+        "author": "Abu Dovud"
+      },
+      {
+        "key": "ibn-kathir-tafsir",
+        "title": "Tafsir al-Qur'on al-Azim",
+        "author": "Ibn Kasir"
+      },
+      {
+        "key": "ibn-kathir-qisas",
+        "title": "Qisas al-anbiyo",
+        "author": "Ibn Kasir"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1280 @@
+{
+  "id": "odam",
+  "name": {
+    "uz": "Odam",
+    "ar": "آدم"
+  },
+  "honorific": "alayhissalom",
+  "status": "draft",
+  "updated": "2026-11-30",
+  "sections": {
+    "identity": {
+      "titles": [
+        {
+          "text": "Alloh uni O'z qo'li bilan yaratgan.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 38,
+              "ayah_from": 75,
+              "ayah_to": null,
+              "ref": "Sod surasi, 75",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Alloh uni yer yuzida xalifa qilishini farishtalarga xabar qilgan.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 2,
+              "ayah_from": 30,
+              "ayah_to": null,
+              "ref": "Baqara surasi, 30",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Alloh Odamni, Nuhni, Ibrohim va Imron oilalarini olamlar uzra tanlagan.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 3,
+              "ayah_from": 33,
+              "ayah_to": null,
+              "ref": "Oli Imron surasi, 33",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Insoniyatning otasi; qiyomatda odamlar shafoat so'rab avval unga keladilar va «Sen insonlarning otasisan, Alloh seni O'z qo'li bilan yaratdi, ruhidan puflab kiritdi, farishtalarga senga sajda qilishni buyurdi», deydilar.",
+          "grade": "sahih",
+          "sources": [
+            {
+              "type": "hadith",
+              "collection": "Buxoriy",
+              "book": "Kitob ahodis al-anbiyo; Kitob at-tafsir",
+              "chapter": null,
+              "number": "3340, 4712",
+              "numbering": "Muhammad Fuod Abdulboqiy",
+              "narrator": "Abu Hurayra",
+              "authenticity": {
+                "grade": "sahih",
+                "by": "Buxoriy (Sahih kitobiga kiritgan)"
+              },
+              "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+              "verified": true
+            },
+            {
+              "type": "hadith",
+              "collection": "Muslim",
+              "book": "Kitob al-iymon",
+              "chapter": null,
+              "number": "194",
+              "numbering": "Muhammad Fuod Abdulboqiy",
+              "narrator": "Abu Hurayra",
+              "authenticity": {
+                "grade": "sahih",
+                "by": "Muslim (Sahih kitobiga kiritgan)"
+              },
+              "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Odam payg'ambar bo'lgani — Alloh u bilan so'zlashgani oyatlardan ma'lum; «Odam nabiy edimi?» degan savolga «Ha, so'zlashilgan nabiy» degan javob Abu Zarr va Abu Umoma rivoyatlarida keladi.",
+          "grade": "ixtilofli",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 2,
+              "ayah_from": 35,
+              "ayah_to": null,
+              "ref": "Baqara surasi, 35",
+              "verified": true
+            },
+            {
+              "type": "quran",
+              "surah": 2,
+              "ayah_from": 37,
+              "ayah_to": null,
+              "ref": "Baqara surasi, 37",
+              "verified": true
+            },
+            {
+              "type": "hadith",
+              "collection": "Boshqa",
+              "book": null,
+              "chapter": null,
+              "number": null,
+              "numbering": "[Manba tekshirilishi kerak]",
+              "narrator": "Abu Zarr; Abu Umoma",
+              "authenticity": {
+                "grade": "noma'lum",
+                "by": "[Manba tekshirilishi kerak]"
+              },
+              "ref": "[Manba tekshirilishi kerak]",
+              "verified": false,
+              "collection_other": "Ibn Hibbon, Sahih; Ahmad, Musnad"
+            }
+          ],
+          "note": "Payg'ambarligi ulamolar ittifoqi bilan; aynan shu rivoyatlarning sanad darajasi tekshirilishi kerak."
+        }
+      ],
+      "quran_mentions": {
+        "count": 25,
+        "method": "Tanzil Usmoniy matnida harakatlar olib tashlanib, «ءادم» va «ادم» (hamzasiz: يادم، لادم) shakl(lar)i old qo'shimchalar (و، ف، يا، ل، ب، ك) va tanwinli alif bilan avtomatik sanaldi. Skript: scripts/count-mentions.mjs",
+        "verified": true
+      }
+    },
+    "lineage": {
+      "nasab": [
+        {
+          "text": "Otasiz va onasiz, tuproqdan yaratilgan.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 3,
+              "ayah_from": 59,
+              "ayah_to": null,
+              "ref": "Oli Imron surasi, 59",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Qora, o'zgargan loydan — quruq, jaranglovchi loydan yaratilgan.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 15,
+              "ayah_from": 26,
+              "ayah_to": null,
+              "ref": "Hijr surasi, 26",
+              "verified": true
+            },
+            {
+              "type": "quran",
+              "surah": 15,
+              "ayah_from": 28,
+              "ayah_to": null,
+              "ref": "Hijr surasi, 28",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Alloh barchani bir jondan yaratib, undan juftini yaratgan.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 4,
+              "ayah_from": 1,
+              "ayah_to": null,
+              "ref": "Niso surasi, 1",
+              "verified": true
+            },
+            {
+              "type": "quran",
+              "surah": 7,
+              "ayah_from": 189,
+              "ayah_to": null,
+              "ref": "A'rof surasi, 189",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Juftining ismi Havvo ekani sahih hadisda zikr qilinadi: «Havvo bo'lmaganida, hech bir ayol eriga xiyonat qilmas edi».",
+          "grade": "sahih",
+          "sources": [
+            {
+              "type": "hadith",
+              "collection": "Buxoriy",
+              "book": "Kitob ahodis al-anbiyo",
+              "chapter": null,
+              "number": "3330",
+              "numbering": "Muhammad Fuod Abdulboqiy",
+              "narrator": "Abu Hurayra",
+              "authenticity": {
+                "grade": "sahih",
+                "by": "Buxoriy (Sahih kitobiga kiritgan)"
+              },
+              "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+              "verified": true
+            },
+            {
+              "type": "hadith",
+              "collection": "Muslim",
+              "book": "Kitob ar-rado'",
+              "chapter": null,
+              "number": "1470",
+              "numbering": "Muhammad Fuod Abdulboqiy",
+              "narrator": "Abu Hurayra",
+              "authenticity": {
+                "grade": "sahih",
+                "by": "Muslim (Sahih kitobiga kiritgan)"
+              },
+              "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "place": [
+        {
+          "text": "Avval jufti bilan jannatda yashadi, so'ngra yerga tushirildi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 2,
+              "ayah_from": 35,
+              "ayah_to": 36,
+              "ref": "Baqara surasi, 35–36",
+              "verified": true
+            },
+            {
+              "type": "quran",
+              "surah": 7,
+              "ayah_from": 24,
+              "ayah_to": null,
+              "ref": "A'rof surasi, 24",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "region_ids": [],
+      "people": [
+        {
+          "text": "Uning zurriyoti — barcha insonlar; Alloh ulardan «Men Robbingiz emasmanmi?» deb ahd olgan.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 7,
+              "ayah_from": 172,
+              "ayah_to": null,
+              "ref": "A'rof surasi, 172",
+              "verified": true
+            }
+          ]
+        }
+      ]
+    },
+    "era": {
+      "relative": [
+        {
+          "text": "Birinchi inson va birinchi payg'ambar; undan keyingi barcha payg'ambarlar uning zurriyotidandir.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 3,
+              "ayah_from": 33,
+              "ayah_to": null,
+              "ref": "Oli Imron surasi, 33",
+              "verified": true
+            },
+            {
+              "type": "quran",
+              "surah": 7,
+              "ayah_from": 172,
+              "ayah_to": null,
+              "ref": "A'rof surasi, 172",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Odam bilan Nuh orasida «o'n qarn» bo'lgani haqida rivoyat bor; «qarn» asr yoki avlod deb tushunilgan.",
+          "grade": "ixtilofli",
+          "sources": [
+            {
+              "type": "hadith",
+              "collection": "Boshqa",
+              "book": null,
+              "chapter": null,
+              "number": null,
+              "numbering": "[Manba tekshirilishi kerak]",
+              "narrator": "Abu Umoma; Ibn Abbos",
+              "authenticity": {
+                "grade": "noma'lum",
+                "by": "[Manba tekshirilishi kerak]"
+              },
+              "ref": "[Manba tekshirilishi kerak]",
+              "verified": false,
+              "collection_other": "Ibn Hibbon, Sahih; Hokim, Mustadrak"
+            }
+          ]
+        }
+      ],
+      "after": [],
+      "before": [
+        "idris",
+        "nuh"
+      ],
+      "contemporaries": []
+    },
+    "dawah": {
+      "message": [
+        {
+          "text": "Odamga Robbisidan kalimalar keldi va u tavba qildi; Alloh tavbasini qabul qildi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 2,
+              "ayah_from": 37,
+              "ayah_to": null,
+              "ref": "Baqara surasi, 37",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Alloh Odam zurriyotiga: «Sizlarga Mendan hidoyat kelganda, kim unga ergashsa, ularga qo'rquv yo'q», deb xabar berdi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 2,
+              "ayah_from": 38,
+              "ayah_to": null,
+              "ref": "Baqara surasi, 38",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Alloh bani Odamni shaytonga ibodat qilmaslikka ahd qilgan.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 36,
+              "ayah_from": 60,
+              "ayah_to": 61,
+              "ref": "Yosin surasi, 60–61",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "response": []
+    },
+    "miracles": [
+      {
+        "text": "Alloh unga barcha narsalarning nomlarini o'rgatdi va farishtalar bilmagan narsani u ularga xabar qildi.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 2,
+            "ayah_from": 31,
+            "ayah_to": 33,
+            "ref": "Baqara surasi, 31–33",
+            "verified": true
+          }
+        ],
+        "note": "Mo'jiza istilohidan ko'ra, Allohning karomati va ilmda ustun qilinishi sifatida zikr qilinadi."
+      }
+    ],
+    "events": [
+      {
+        "title": "Yaratilishi va farishtalarning savoli",
+        "claims": [
+          {
+            "text": "Alloh farishtalarga yerda xalifa qilishini aytganda, ular: «Unda buzg'unchilik qiladigan va qon to'kadiganni qilasanmi?» dedilar. Alloh: «Men sizlar bilmagan narsani bilaman», dedi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 2,
+                "ayah_from": 30,
+                "ayah_to": null,
+                "ref": "Baqara surasi, 30",
+                "verified": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Nomlarning o'rgatilishi",
+        "claims": [
+          {
+            "text": "Odamga nomlar o'rgatildi, farishtalar esa «Sen o'rgatgandan boshqa ilmimiz yo'q», deb tan oldilar.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 2,
+                "ayah_from": 31,
+                "ayah_to": 33,
+                "ref": "Baqara surasi, 31–33",
+                "verified": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Sajda va Iblisning bosh tortishi",
+        "claims": [
+          {
+            "text": "Farishtalarga Odamga sajda qilish buyurildi; Iblisdan boshqa hammasi sajda qildi. U kibr qilib bosh tortdi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 2,
+                "ayah_from": 34,
+                "ayah_to": null,
+                "ref": "Baqara surasi, 34",
+                "verified": true
+              },
+              {
+                "type": "quran",
+                "surah": 38,
+                "ayah_from": 71,
+                "ayah_to": 74,
+                "ref": "Sod surasi, 71–74",
+                "verified": true
+              }
+            ]
+          },
+          {
+            "text": "Iblis: «Men undan yaxshiroqman, meni olovdan, uni loydan yaratding», dedi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 7,
+                "ayah_from": 12,
+                "ayah_to": null,
+                "ref": "A'rof surasi, 12",
+                "verified": true
+              },
+              {
+                "type": "quran",
+                "surah": 38,
+                "ayah_from": 76,
+                "ayah_to": null,
+                "ref": "Sod surasi, 76",
+                "verified": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Jannat va man qilingan daraxt",
+        "claims": [
+          {
+            "text": "Odam va juftiga jannatda yashash, faqat bir daraxtga yaqinlashmaslik buyurildi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 2,
+                "ayah_from": 35,
+                "ayah_to": null,
+                "ref": "Baqara surasi, 35",
+                "verified": true
+              },
+              {
+                "type": "quran",
+                "surah": 7,
+                "ayah_from": 19,
+                "ayah_to": null,
+                "ref": "A'rof surasi, 19",
+                "verified": true
+              }
+            ]
+          },
+          {
+            "text": "Shayton ularni vasvasa qilib, «Bu daraxt — abadiylik daraxti» dedi; ular undan yedilar va avratlari ochildi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 7,
+                "ayah_from": 20,
+                "ayah_to": 22,
+                "ref": "A'rof surasi, 20–22",
+                "verified": true
+              },
+              {
+                "type": "quran",
+                "surah": 20,
+                "ayah_from": 120,
+                "ayah_to": 121,
+                "ref": "Toho surasi, 120–121",
+                "verified": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Tavba va yerga tushirilish",
+        "claims": [
+          {
+            "text": "Ikkalasi: «Robbimiz, o'zimizga zulm qildik, agar mag'firat qilmasang, ziyon ko'ruvchilardan bo'lamiz», dedilar.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 7,
+                "ayah_from": 23,
+                "ayah_to": null,
+                "ref": "A'rof surasi, 23",
+                "verified": true
+              }
+            ]
+          },
+          {
+            "text": "Alloh tavbasini qabul qilib, uni tanladi va hidoyat qildi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 20,
+                "ayah_from": 122,
+                "ayah_to": null,
+                "ref": "Toho surasi, 122",
+                "verified": true
+              }
+            ]
+          },
+          {
+            "text": "Ular yerga tushirildi; yer ma'lum muddatgacha qarorgoh qilindi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 2,
+                "ayah_from": 36,
+                "ayah_to": null,
+                "ref": "Baqara surasi, 36",
+                "verified": true
+              },
+              {
+                "type": "quran",
+                "surah": 7,
+                "ayah_from": 24,
+                "ayah_to": 25,
+                "ref": "A'rof surasi, 24–25",
+                "verified": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Ikki o'g'li qissasi",
+        "claims": [
+          {
+            "text": "Odamning ikki o'g'li qurbonlik qildi; biriniki qabul qilinib, ikkinchisiniki qabul qilinmadi va u birodarini o'ldirdi. Alloh qarg'a yuborib, unga birodarining jasadini qanday ko'mishni ko'rsatdi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 5,
+                "ayah_from": 27,
+                "ayah_to": 31,
+                "ref": "Moida surasi, 27–31",
+                "verified": true
+              }
+            ]
+          },
+          {
+            "text": "Nohaq o'ldirilgan har bir jon qonidan Odamning birinchi o'g'liga ham ulush bor, chunki u qotillikni birinchi bo'lib boshlagan.",
+            "grade": "sahih",
+            "sources": [
+              {
+                "type": "hadith",
+                "collection": "Buxoriy",
+                "book": "Kitob ahodis al-anbiyo",
+                "chapter": null,
+                "number": "3335",
+                "numbering": "Muhammad Fuod Abdulboqiy",
+                "narrator": "Abdulloh ibn Mas'ud",
+                "authenticity": {
+                  "grade": "sahih",
+                  "by": "Buxoriy (Sahih kitobiga kiritgan)"
+                },
+                "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+                "verified": true
+              },
+              {
+                "type": "hadith",
+                "collection": "Muslim",
+                "book": "Kitob al-qasoma",
+                "chapter": null,
+                "number": "1677",
+                "numbering": "Muhammad Fuod Abdulboqiy",
+                "narrator": "Abdulloh ibn Mas'ud",
+                "authenticity": {
+                  "grade": "sahih",
+                  "by": "Muslim (Sahih kitobiga kiritgan)"
+                },
+                "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+                "verified": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Zurriyotdan olingan ahd",
+        "claims": [
+          {
+            "text": "Alloh Odam bolalarining bellaridan zurriyotlarini chiqarib, ularni o'zlariga guvoh qildi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 7,
+                "ayah_from": 172,
+                "ayah_to": null,
+                "ref": "A'rof surasi, 172",
+                "verified": true
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "scripture": {
+      "books": [],
+      "claims": [
+        {
+          "text": "Qur'onda Odamga nomi bilan kitob yoki sahifa berilgani zikr qilinmagan; unga Robbisidan «kalimalar» kelgani aytilgan.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 2,
+              "ayah_from": 37,
+              "ayah_to": null,
+              "ref": "Baqara surasi, 37",
+              "verified": true
+            }
+          ]
+        }
+      ]
+    },
+    "ayat": [
+      {
+        "surah": 2,
+        "surah_name": "Baqara",
+        "ayah_from": 30,
+        "ayah_to": null,
+        "arabic": "وَإِذْ قَالَ رَبُّكَ لِلْمَلَٰٓئِكَةِ إِنِّى جَاعِلٌ فِى ٱلْأَرْضِ خَلِيفَةً قَالُوٓا۟ أَتَجْعَلُ فِيهَا مَن يُفْسِدُ فِيهَا وَيَسْفِكُ ٱلدِّمَآءَ وَنَحْنُ نُسَبِّحُ بِحَمْدِكَ وَنُقَدِّسُ لَكَ قَالَ إِنِّىٓ أَعْلَمُ مَا لَا تَعْلَمُونَ ۝٣٠",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "Eslang, Robbingiz farishtalarga: «Men yerda xalifa qiluvchiman», dedi. Ular: «Unda buzg'unchilik qiladigan va qonlar to'kadigan kimsani qilasanmi? Holbuki, biz Senga hamd bilan tasbeh aytamiz va Seni poklaymiz», dedilar. U: «Albatta, Men sizlar bilmagan narsani bilaman», dedi.",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Yerdagi xalifa",
+        "verified": true
+      },
+      {
+        "surah": 2,
+        "surah_name": "Baqara",
+        "ayah_from": 31,
+        "ayah_to": 33,
+        "arabic": "وَعَلَّمَ ءَادَمَ ٱلْأَسْمَآءَ كُلَّهَا ثُمَّ عَرَضَهُمْ عَلَى ٱلْمَلَٰٓئِكَةِ فَقَالَ أَنۢبِـُٔونِى بِأَسْمَآءِ هَٰٓؤُلَآءِ إِن كُنتُمْ صَٰدِقِينَ ۝٣١ قَالُوا۟ سُبْحَٰنَكَ لَا عِلْمَ لَنَآ إِلَّا مَا عَلَّمْتَنَآ إِنَّكَ أَنتَ ٱلْعَلِيمُ ٱلْحَكِيمُ ۝٣٢ قَالَ يَٰٓـَٔادَمُ أَنۢبِئْهُم بِأَسْمَآئِهِمْ فَلَمَّآ أَنۢبَأَهُم بِأَسْمَآئِهِمْ قَالَ أَلَمْ أَقُل لَّكُمْ إِنِّىٓ أَعْلَمُ غَيْبَ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ وَأَعْلَمُ مَا تُبْدُونَ وَمَا كُنتُمْ تَكْتُمُونَ ۝٣٣",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "Va Odamga barcha nomlarni o'rgatdi, so'ng ularni farishtalarga ko'rsatib: «Agar rostgo'y bo'lsangiz, Menga mana bularning nomlarini aytib beringlar», dedi. Ular: «Sen poksan! Bizga O'zing o'rgatgan narsadan boshqa ilmimiz yo'q. Albatta, Sen biluvchi, hikmatli Zotsan», dedilar. U: «Ey Odam, ularga bularning nomlarini aytib ber», dedi. U ularga nomlarini aytib bergach, (Alloh): «Sizlarga, albatta Men osmonlar va yerning g'aybini bilaman hamda sizlar oshkor qilayotgan va yashirayotgan narsalaringizni bilaman, demaganmidim?» dedi.",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Nomlarning o'rgatilishi",
+        "verified": true
+      },
+      {
+        "surah": 2,
+        "surah_name": "Baqara",
+        "ayah_from": 34,
+        "ayah_to": null,
+        "arabic": "وَإِذْ قُلْنَا لِلْمَلَٰٓئِكَةِ ٱسْجُدُوا۟ لِـَٔادَمَ فَسَجَدُوٓا۟ إِلَّآ إِبْلِيسَ أَبَىٰ وَٱسْتَكْبَرَ وَكَانَ مِنَ ٱلْكَٰفِرِينَ ۝٣٤",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "Eslang, farishtalarga: «Odamga sajda qilinglar», deganimizda, sajda qildilar, magar Iblis bosh tortdi va kibr qildi hamda kofirlardan bo'ldi.",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Sajda",
+        "verified": true
+      },
+      {
+        "surah": 7,
+        "surah_name": "A'rof",
+        "ayah_from": 23,
+        "ayah_to": null,
+        "arabic": "قَالَا رَبَّنَا ظَلَمْنَآ أَنفُسَنَا وَإِن لَّمْ تَغْفِرْ لَنَا وَتَرْحَمْنَا لَنَكُونَنَّ مِنَ ٱلْخَٰسِرِينَ ۝٢٣",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "Ikkalasi: «Robbimiz, o'zimizga zulm qildik. Agar bizni mag'firat qilmasang va bizga rahm qilmasang, albatta ziyon ko'ruvchilardan bo'lamiz», dedilar.",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Odam va juftining tavbasi",
+        "verified": true
+      },
+      {
+        "surah": 2,
+        "surah_name": "Baqara",
+        "ayah_from": 37,
+        "ayah_to": null,
+        "arabic": "فَتَلَقَّىٰٓ ءَادَمُ مِن رَّبِّهِۦ كَلِمَٰتٍ فَتَابَ عَلَيْهِ إِنَّهُۥ هُوَ ٱلتَّوَّابُ ٱلرَّحِيمُ ۝٣٧",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "Bas, Odam Robbisidan (ba'zi) kalimalarni qabul qilib oldi va (Alloh) uning tavbasini qabul qildi. Albatta, U tavbalarni ko'p qabul qiluvchi, rahmli Zotdir.",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Tavbaning qabul qilinishi",
+        "verified": true
+      },
+      {
+        "surah": 3,
+        "surah_name": "Oli Imron",
+        "ayah_from": 59,
+        "ayah_to": null,
+        "arabic": "إِنَّ مَثَلَ عِيسَىٰ عِندَ ٱللَّهِ كَمَثَلِ ءَادَمَ خَلَقَهُۥ مِن تُرَابٍ ثُمَّ قَالَ لَهُۥ كُن فَيَكُونُ ۝٥٩",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "Albatta, Allohning nazdida Isoning misoli Odamning misoli kabidir: uni tuproqdan yaratdi, so'ng unga «Bo'l!» dedi, bas, u bo'ldi.",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Tuproqdan yaratilishi",
+        "verified": true
+      },
+      {
+        "surah": 20,
+        "surah_name": "Toho",
+        "ayah_from": 115,
+        "ayah_to": null,
+        "arabic": "وَلَقَدْ عَهِدْنَآ إِلَىٰٓ ءَادَمَ مِن قَبْلُ فَنَسِىَ وَلَمْ نَجِدْ لَهُۥ عَزْمًا ۝١١٥",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "Darhaqiqat, ilgari Odamga ahd qilgan edik, bas, u unutdi va unda qat'iyat topmadik.",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Unutish",
+        "verified": true
+      }
+    ],
+    "hadiths": [
+      {
+        "text": "Alloh Odamni yaratdi, uning bo'yi oltmish tirsak edi. Unga: «Bor, ana u farishtalarga salom ber va ular seni nima bilan qutlashini tingla — bu sening va zurriyotingning salomi bo'ladi», dedi. U «Assalomu alaykum» dedi, ular «Assalomu alayka va rahmatulloh» deb javob qaytardilar... (hadisning mazmuni)",
+        "arabic": null,
+        "grade": "sahih",
+        "source": {
+          "type": "hadith",
+          "collection": "Buxoriy",
+          "book": "Kitob ahodis al-anbiyo; Kitob al-isti'zon",
+          "chapter": null,
+          "number": "3326, 6227",
+          "numbering": "Muhammad Fuod Abdulboqiy",
+          "narrator": "Abu Hurayra",
+          "authenticity": {
+            "grade": "sahih",
+            "by": "Buxoriy (Sahih kitobiga kiritgan)"
+          },
+          "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+          "verified": true
+        },
+        "also_in": [
+          {
+            "type": "hadith",
+            "collection": "Muslim",
+            "book": "Kitob al-janna",
+            "chapter": null,
+            "number": "2841",
+            "numbering": "Muhammad Fuod Abdulboqiy",
+            "narrator": "Abu Hurayra",
+            "authenticity": {
+              "grade": "sahih",
+              "by": "Muslim (Sahih kitobiga kiritgan)"
+            },
+            "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "Odam va Muso bahslashdi. Muso: «Sen bizni jannatdan chiqargan otamizsan», dedi. Odam: «Alloh sen bilan so'zlashib tanlagan Muso, men yaratilishimdan oldin Alloh taqdir qilgan ish uchun meni malomat qilasanmi?» dedi. Odam Musodan (hujjatda) g'olib keldi. (hadisning mazmuni)",
+        "arabic": null,
+        "grade": "sahih",
+        "source": {
+          "type": "hadith",
+          "collection": "Buxoriy",
+          "book": "Kitob ahodis al-anbiyo; Kitob al-qadar",
+          "chapter": null,
+          "number": "3409, 6614",
+          "numbering": "Muhammad Fuod Abdulboqiy",
+          "narrator": "Abu Hurayra",
+          "authenticity": {
+            "grade": "sahih",
+            "by": "Buxoriy (Sahih kitobiga kiritgan)"
+          },
+          "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+          "verified": true
+        },
+        "also_in": [
+          {
+            "type": "hadith",
+            "collection": "Muslim",
+            "book": "Kitob al-qadar",
+            "chapter": null,
+            "number": "2652",
+            "numbering": "Muhammad Fuod Abdulboqiy",
+            "narrator": "Abu Hurayra",
+            "authenticity": {
+              "grade": "sahih",
+              "by": "Muslim (Sahih kitobiga kiritgan)"
+            },
+            "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "Quyosh chiqadigan kunlarning eng yaxshisi juma kunidir: unda Odam yaratildi, unda jannatga kiritildi va unda undan chiqarildi.",
+        "arabic": null,
+        "grade": "sahih",
+        "source": {
+          "type": "hadith",
+          "collection": "Muslim",
+          "book": "Kitob al-jumu'a",
+          "chapter": null,
+          "number": "854",
+          "numbering": "Muhammad Fuod Abdulboqiy",
+          "narrator": "Abu Hurayra",
+          "authenticity": {
+            "grade": "sahih",
+            "by": "Muslim (Sahih kitobiga kiritgan)"
+          },
+          "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+          "verified": true
+        }
+      },
+      {
+        "text": "Qiyomat kuni odamlar Odamga kelib: «Sen insonlarning otasisan, Alloh seni O'z qo'li bilan yaratdi...» deydilar (uzun shafoat hadisidan parcha).",
+        "arabic": null,
+        "grade": "sahih",
+        "source": {
+          "type": "hadith",
+          "collection": "Buxoriy",
+          "book": "Kitob ahodis al-anbiyo; Kitob at-tafsir",
+          "chapter": null,
+          "number": "3340, 4712",
+          "numbering": "Muhammad Fuod Abdulboqiy",
+          "narrator": "Abu Hurayra",
+          "authenticity": {
+            "grade": "sahih",
+            "by": "Buxoriy (Sahih kitobiga kiritgan)"
+          },
+          "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+          "verified": true
+        },
+        "also_in": [
+          {
+            "type": "hadith",
+            "collection": "Muslim",
+            "book": "Kitob al-iymon",
+            "chapter": null,
+            "number": "194",
+            "numbering": "Muhammad Fuod Abdulboqiy",
+            "narrator": "Abu Hurayra",
+            "authenticity": {
+              "grade": "sahih",
+              "by": "Muslim (Sahih kitobiga kiritgan)"
+            },
+            "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+            "verified": true
+          }
+        ]
+      }
+    ],
+    "lessons": [
+      {
+        "text": "Xatodan keyin tavba qilish va Allohga qaytish — Odamning yo'li; kibrda turib olish — Iblisning yo'li.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 7,
+            "ayah_from": 12,
+            "ayah_to": null,
+            "ref": "A'rof surasi, 12",
+            "verified": true
+          },
+          {
+            "type": "quran",
+            "surah": 7,
+            "ayah_from": 23,
+            "ayah_to": null,
+            "ref": "A'rof surasi, 23",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "Ilm insonni sharaflaydi: Odam farishtalardan ilm bilan ustun qilindi.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 2,
+            "ayah_from": 31,
+            "ayah_to": 33,
+            "ref": "Baqara surasi, 31–33",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "Shayton insonning ochiq dushmani; uning va'dalari aldovdir.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 20,
+            "ayah_from": 117,
+            "ayah_to": null,
+            "ref": "Toho surasi, 117",
+            "verified": true
+          },
+          {
+            "type": "quran",
+            "surah": 7,
+            "ayah_from": 22,
+            "ayah_to": null,
+            "ref": "A'rof surasi, 22",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "Hasad va g'azab qotillikkacha olib borishi mumkin.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 5,
+            "ayah_from": 27,
+            "ayah_to": 30,
+            "ref": "Moida surasi, 27–30",
+            "verified": true
+          }
+        ]
+      }
+    ],
+    "disputed": [
+      {
+        "text": "Odam yashagan jannat qaysi jannat ekani ixtilofli.",
+        "grade": "ixtilofli",
+        "sources": [
+          {
+            "type": "tafsir",
+            "work": "Tafsir al-Qur'on al-Azim",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": "Baqara: 35",
+            "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Baqara: 35 oyat tafsiri",
+            "verified": false
+          },
+          {
+            "type": "tafsir",
+            "work": "Al-Jome' li ahkom al-Qur'on",
+            "author": "Qurtubiy",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": "Baqara: 35",
+            "ref": "Qurtubiy, «Al-Jome' li ahkom al-Qur'on», Baqara: 35 oyat tafsiri",
+            "verified": false
+          }
+        ],
+        "views": [
+          {
+            "position": "Oxiratdagi abadiy jannat (jannat al-xuld)",
+            "held_by": [
+              "Ahli sunna ulamolarining ko'pchiligi",
+              "[Manba tekshirilishi kerak]"
+            ],
+            "grade": "ixtilofli",
+            "sources": [
+              {
+                "type": "tafsir",
+                "work": "Tafsir al-Qur'on al-Azim",
+                "author": "Ibn Kasir",
+                "edition": null,
+                "volume": null,
+                "page": null,
+                "on_ayah": "Baqara: 35",
+                "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Baqara: 35 oyat tafsiri",
+                "verified": false
+              }
+            ],
+            "needs_source": true
+          },
+          {
+            "position": "Yerdagi baland bir bog'",
+            "held_by": [
+              "[Manba tekshirilishi kerak]"
+            ],
+            "grade": "ixtilofli",
+            "sources": [
+              {
+                "type": "tafsir",
+                "work": "Al-Jome' li ahkom al-Qur'on",
+                "author": "Qurtubiy",
+                "edition": null,
+                "volume": null,
+                "page": null,
+                "on_ayah": "Baqara: 35",
+                "ref": "Qurtubiy, «Al-Jome' li ahkom al-Qur'on», Baqara: 35 oyat tafsiri",
+                "verified": false
+              }
+            ],
+            "needs_source": true
+          }
+        ]
+      },
+      {
+        "text": "Man qilingan daraxt nima ekanligi (bug'doy, uzum, anjir va h.k.) Qur'on va sahih hadisda aniqlanmagan; tafsirlarda turli rivoyatlar bor. Ibn Kasir va Tabariy uni aniq bilish shart emasligini ta'kidlaydi.",
+        "grade": "ixtilofli",
+        "sources": [
+          {
+            "type": "tafsir",
+            "work": "Jome' al-bayon",
+            "author": "Tabariy",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": "Baqara: 35",
+            "ref": "Tabariy, «Jome' al-bayon», Baqara: 35 oyat tafsiri",
+            "verified": false
+          },
+          {
+            "type": "tafsir",
+            "work": "Tafsir al-Qur'on al-Azim",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": "Baqara: 35",
+            "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Baqara: 35 oyat tafsiri",
+            "verified": false
+          }
+        ]
+      },
+      {
+        "text": "Odam Hindistonga (Sarandib), Havvo Jiddaga tushirilgan degan rivoyatlar sahih manbada kelmagan.",
+        "grade": "isroiliyyot",
+        "sources": [
+          {
+            "type": "tarix",
+            "work": "Qisas al-anbiyo",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": null,
+            "ref": "Ibn Kasir, «Qisas al-anbiyo», Odam qissasi",
+            "verified": false
+          },
+          {
+            "type": "tafsir",
+            "work": "Tafsir al-Qur'on al-Azim",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": "Baqara: 36",
+            "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Baqara: 36 oyat tafsiri",
+            "verified": false
+          }
+        ]
+      },
+      {
+        "text": "Ikki o'g'lining ismlari Qobil va Hobil deyiladi; bu Qur'on va sahih hadisda kelmagan, ahli kitob manbalaridan olingan.",
+        "grade": "isroiliyyot",
+        "sources": [
+          {
+            "type": "tafsir",
+            "work": "Tafsir al-Qur'on al-Azim",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": "Moida: 27",
+            "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Moida: 27 oyat tafsiri",
+            "verified": false
+          },
+          {
+            "type": "tarix",
+            "work": "Qisas al-anbiyo",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": null,
+            "ref": "Ibn Kasir, «Qisas al-anbiyo», Odam qissasi",
+            "verified": false
+          }
+        ]
+      },
+      {
+        "text": "Havvoning Odamning chap qovurg'asidan yaratilgani tafsirlarda keltiriladi; sahih hadisda faqat «ayol qovurg'adan yaratilgan» degan umumiy ibora bor.",
+        "grade": "ixtilofli",
+        "sources": [
+          {
+            "type": "hadith",
+            "collection": "Buxoriy",
+            "book": "Kitob ahodis al-anbiyo",
+            "chapter": null,
+            "number": "3331",
+            "numbering": "Muhammad Fuod Abdulboqiy",
+            "narrator": "Abu Hurayra",
+            "authenticity": {
+              "grade": "sahih",
+              "by": "Buxoriy (Sahih kitobiga kiritgan)"
+            },
+            "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+            "verified": true
+          },
+          {
+            "type": "hadith",
+            "collection": "Muslim",
+            "book": "Kitob ar-rado'",
+            "chapter": null,
+            "number": "1468",
+            "numbering": "Muhammad Fuod Abdulboqiy",
+            "narrator": "Abu Hurayra",
+            "authenticity": {
+              "grade": "sahih",
+              "by": "Muslim (Sahih kitobiga kiritgan)"
+            },
+            "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+            "verified": true
+          },
+          {
+            "type": "tafsir",
+            "work": "Tafsir al-Qur'on al-Azim",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": "Niso: 1",
+            "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Niso: 1 oyat tafsiri",
+            "verified": false
+          }
+        ]
+      },
+      {
+        "text": "Odamga sahifalar nozil qilingani haqidagi Abu Zarr rivoyati (uzun hadis) zaif deb baholangan.",
+        "grade": "zaif",
+        "sources": [
+          {
+            "type": "hadith",
+            "collection": "Boshqa",
+            "book": null,
+            "chapter": null,
+            "number": null,
+            "numbering": "[Manba tekshirilishi kerak]",
+            "narrator": "Abu Zarr",
+            "authenticity": {
+              "grade": "noma'lum",
+              "by": "[Manba tekshirilishi kerak]"
+            },
+            "ref": "[Manba tekshirilishi kerak]",
+            "verified": false,
+            "collection_other": "Ibn Hibbon, Sahih"
+          }
+        ]
+      },
+      {
+        "text": "Odamga zurriyoti ko'rsatilganda Dovudning umri oltmish yil ekanini bilib, unga o'z umridan qirq yil bergani Termiziy rivoyatida keladi (hasan sahih deb baholangan). Odamning umumiy umri ming yil bo'lgani haqidagi tafsilot esa boshqa, ixtilofli rivoyatlarga tayanadi.",
+        "grade": "ixtilofli",
+        "sources": [
+          {
+            "type": "hadith",
+            "collection": "Termiziy",
+            "book": null,
+            "chapter": null,
+            "number": "3076",
+            "numbering": "sunnah.com raqamlashi (hadith-api)",
+            "narrator": "Abu Hurayra",
+            "authenticity": {
+              "grade": "hasan",
+              "by": "Bashshor Avvod Ma'ruf: hasan sahih; Zubayr Ali Zay: isnodi hasan"
+            },
+            "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi; baholar hadith-api ma'lumotidan",
+            "verified": true
+          }
+        ]
+      }
+    ],
+    "bibliography": [
+      {
+        "key": "tanzil-uthmani",
+        "title": "Qur'oni Karim, Usmoniy matn (Tanzil Project, v1.1)",
+        "author": "Tanzil Project",
+        "edition": "tanzil.net, CC BY 3.0"
+      },
+      {
+        "key": "anbiyolar-draft",
+        "title": "O'zbekcha ma'no tarjimasi — loyiha ishchi tarjimasi (mutaxassis tekshiruvi talab qilinadi)"
+      },
+      {
+        "key": "bukhari",
+        "title": "Al-Jome' as-sahih",
+        "author": "Imom Buxoriy"
+      },
+      {
+        "key": "muslim",
+        "title": "Al-Musnad as-sahih",
+        "author": "Imom Muslim"
+      },
+      {
+        "key": "tirmidhi",
+        "title": "Sunan (Al-Jome')",
+        "author": "Imom Termiziy"
+      },
+      {
+        "key": "ibn-hibban",
+        "title": "Sahih",
+        "author": "Ibn Hibbon"
+      },
+      {
+        "key": "hakim",
+        "title": "Al-Mustadrak",
+        "author": "Hokim"
+      },
+      {
+        "key": "ibn-kathir-tafsir",
+        "title": "Tafsir al-Qur'on al-Azim",
+        "author": "Ibn Kasir"
+      },
+      {
+        "key": "tabari",
+        "title": "Jome' al-bayon an ta'vil oy al-Qur'on",
+        "author": "Ibn Jarir Tabariy"
+      },
+      {
+        "key": "qurtubi",
+        "title": "Al-Jome' li ahkom al-Qur'on",
+        "author": "Qurtubiy"
+      },
+      {
+        "key": "ibn-kathir-qisas",
+        "title": "Qisas al-anbiyo",
+        "author": "Ibn Kasir"
+      }
+    ]
+  }
+}

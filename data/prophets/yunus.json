@@ -1,0 +1,776 @@
+{
+  "id": "yunus",
+  "name": {
+    "uz": "Yunus",
+    "ar": "يونس"
+  },
+  "honorific": "alayhissalom",
+  "status": "draft",
+  "updated": "2026-11-30",
+  "sections": {
+    "identity": {
+      "titles": [
+        {
+          "text": "Yuborilgan rasullardan.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 37,
+              "ayah_from": 139,
+              "ayah_to": null,
+              "ref": "Soffot surasi, 139",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "«Zun-Nun» — baliq egasi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 21,
+              "ayah_from": 87,
+              "ayah_to": null,
+              "ref": "Anbiyo surasi, 87",
+              "verified": true
+            },
+            {
+              "type": "quran",
+              "surah": 68,
+              "ayah_from": 48,
+              "ayah_to": null,
+              "ref": "Qalam surasi, 48",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Olamlar uzra afzal qilinganlardan.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 6,
+              "ayah_from": 86,
+              "ayah_to": null,
+              "ref": "An'om surasi, 86",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Robbisi uni tanladi va solihlardan qildi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 68,
+              "ayah_from": 50,
+              "ayah_to": null,
+              "ref": "Qalam surasi, 50",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Yunus ibn Mattodan yaxshiroqman deyish hech bir bandaga loyiq emas.",
+          "grade": "sahih",
+          "sources": [
+            {
+              "type": "hadith",
+              "collection": "Buxoriy",
+              "book": "Kitob ahodis al-anbiyo; Kitob at-tafsir",
+              "chapter": null,
+              "number": "3395, 3413, 4630",
+              "numbering": "Muhammad Fuod Abdulboqiy",
+              "narrator": "Ibn Abbos; Abu Hurayra",
+              "authenticity": {
+                "grade": "sahih",
+                "by": "Buxoriy (Sahih kitobiga kiritgan)"
+              },
+              "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+              "verified": true
+            },
+            {
+              "type": "hadith",
+              "collection": "Muslim",
+              "book": "Kitob al-foza'il",
+              "chapter": null,
+              "number": "2376, 2377",
+              "numbering": "Muhammad Fuod Abdulboqiy",
+              "narrator": "Abu Hurayra; Ibn Abbos",
+              "authenticity": {
+                "grade": "sahih",
+                "by": "Muslim (Sahih kitobiga kiritgan)"
+              },
+              "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "quran_mentions": {
+        "count": 4,
+        "method": "Tanzil Usmoniy matnida harakatlar olib tashlanib, «يونس» shakl(lar)i old qo'shimchalar (و، ف، يا، ل، ب، ك) va tanwinli alif bilan avtomatik sanaldi; «Zun-Nun» (Anbiyo 87) va «baliq egasi» (Qalam 48) laqablari bu songa kirmagan. Skript: scripts/count-mentions.mjs",
+        "verified": true
+      }
+    },
+    "lineage": {
+      "nasab": [
+        {
+          "text": "Otasining ismi Matto ekani sahih hadisda keladi.",
+          "grade": "sahih",
+          "sources": [
+            {
+              "type": "hadith",
+              "collection": "Buxoriy",
+              "book": "Kitob ahodis al-anbiyo; Kitob at-tafsir",
+              "chapter": null,
+              "number": "3395, 3413, 4630",
+              "numbering": "Muhammad Fuod Abdulboqiy",
+              "narrator": "Ibn Abbos; Abu Hurayra",
+              "authenticity": {
+                "grade": "sahih",
+                "by": "Buxoriy (Sahih kitobiga kiritgan)"
+              },
+              "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+              "verified": true
+            },
+            {
+              "type": "hadith",
+              "collection": "Muslim",
+              "book": "Kitob al-foza'il",
+              "chapter": null,
+              "number": "2376, 2377",
+              "numbering": "Muhammad Fuod Abdulboqiy",
+              "narrator": "Abu Hurayra; Ibn Abbos",
+              "authenticity": {
+                "grade": "sahih",
+                "by": "Muslim (Sahih kitobiga kiritgan)"
+              },
+              "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "place": [
+        {
+          "text": "Ninava (hozirgi Mosul atrofi) ahliga yuborilgani tafsir va tarix kitoblarida keladi.",
+          "grade": "hasan",
+          "sources": [
+            {
+              "type": "tafsir",
+              "work": "Tafsir al-Qur'on al-Azim",
+              "author": "Ibn Kasir",
+              "edition": null,
+              "volume": null,
+              "page": null,
+              "on_ayah": "Soffot: 147",
+              "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Soffot: 147 oyat tafsiri",
+              "verified": false
+            },
+            {
+              "type": "tarix",
+              "work": "Qisas al-anbiyo",
+              "author": "Ibn Kasir",
+              "edition": null,
+              "volume": null,
+              "page": null,
+              "on_ayah": null,
+              "ref": "Ibn Kasir, «Qisas al-anbiyo», Yunus qissasi",
+              "verified": false
+            }
+          ],
+          "approximate": true
+        }
+      ],
+      "region_ids": [
+        "naynavo"
+      ],
+      "people": [
+        {
+          "text": "Yuz ming yoki undan ko'proq kishiga yuborilgan.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 37,
+              "ayah_from": 147,
+              "ayah_to": null,
+              "ref": "Soffot surasi, 147",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Azobni ko'rib iymon keltirib, foyda topgan yagona qavm — Yunus qavmi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 10,
+              "ayah_from": 98,
+              "ayah_to": null,
+              "ref": "Yunus surasi, 98",
+              "verified": true
+            }
+          ]
+        }
+      ]
+    },
+    "era": {
+      "relative": [
+        {
+          "text": "Yunusning boshqa Bani Isroil payg'ambarlariga nisbatan o'rni manbalarda turlicha.",
+          "grade": "ixtilofli",
+          "sources": [
+            {
+              "type": "tarix",
+              "work": "Qisas al-anbiyo",
+              "author": "Ibn Kasir",
+              "edition": null,
+              "volume": null,
+              "page": null,
+              "on_ayah": null,
+              "ref": "Ibn Kasir, «Qisas al-anbiyo», Yunus qissasi",
+              "verified": false
+            }
+          ]
+        }
+      ],
+      "after": [],
+      "before": [],
+      "contemporaries": []
+    },
+    "dawah": {
+      "message": [
+        {
+          "text": "Yunus qavmini tavhidga chaqirdi; da'vat tafsilotlari Qur'onda batafsil zikr qilinmagan. [Manba tekshirilishi kerak]",
+          "grade": "ixtilofli",
+          "sources": [],
+          "needs_source": true
+        }
+      ],
+      "response": [
+        {
+          "text": "Avvaliga yuz o'girdilar, keyin azob alomatlarini ko'rib iymon keltirdilar va azob ulardan ko'tarildi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 10,
+              "ayah_from": 98,
+              "ayah_to": null,
+              "ref": "Yunus surasi, 98",
+              "verified": true
+            },
+            {
+              "type": "quran",
+              "surah": 37,
+              "ayah_from": 148,
+              "ayah_to": null,
+              "ref": "Soffot surasi, 148",
+              "verified": true
+            }
+          ]
+        }
+      ]
+    },
+    "miracles": [
+      {
+        "text": "Baliq qornida tirik qolib, tasbeh sababli najot topdi.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 37,
+            "ayah_from": 142,
+            "ayah_to": 145,
+            "ref": "Soffot surasi, 142–145",
+            "verified": true
+          },
+          {
+            "type": "quran",
+            "surah": 21,
+            "ayah_from": 88,
+            "ayah_to": null,
+            "ref": "Anbiyo surasi, 88",
+            "verified": true
+          }
+        ]
+      }
+    ],
+    "events": [
+      {
+        "title": "G'azab bilan ketishi",
+        "claims": [
+          {
+            "text": "G'azablangan holda ketdi va Biz unga tanglik qilmaymiz deb o'yladi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 21,
+                "ayah_from": 87,
+                "ayah_to": null,
+                "ref": "Anbiyo surasi, 87",
+                "verified": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Kema va qur'a",
+        "claims": [
+          {
+            "text": "Yuklangan kemaga qochdi, qur'a tashlashdi va u yutqazganlardan bo'ldi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 37,
+                "ayah_from": 140,
+                "ayah_to": 141,
+                "ref": "Soffot surasi, 140–141",
+                "verified": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Baliq qornida",
+        "claims": [
+          {
+            "text": "Uni baliq yutdi, u malomatga loyiq edi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 37,
+                "ayah_from": 142,
+                "ayah_to": null,
+                "ref": "Soffot surasi, 142",
+                "verified": true
+              }
+            ]
+          },
+          {
+            "text": "Zulmatlarda: «Sendan o'zga iloh yo'q, Sen poksan, albatta men zolimlardan bo'ldim», deb nido qildi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 21,
+                "ayah_from": 87,
+                "ayah_to": null,
+                "ref": "Anbiyo surasi, 87",
+                "verified": true
+              }
+            ]
+          },
+          {
+            "text": "Agar tasbeh aytuvchilardan bo'lmaganida, qayta tiriladigan kungacha uning qornida qolardi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 37,
+                "ayah_from": 143,
+                "ayah_to": 144,
+                "ref": "Soffot surasi, 143–144",
+                "verified": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Najot",
+        "claims": [
+          {
+            "text": "Uni kasal holda ochiq yerga tashladik va ustiga qovoq o'simligini o'stirdik.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 37,
+                "ayah_from": 145,
+                "ayah_to": 146,
+                "ref": "Soffot surasi, 145–146",
+                "verified": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Qavmining iymoni",
+        "claims": [
+          {
+            "text": "Ular iymon keltirdilar va ma'lum muddatgacha bahramand qilindilar.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 37,
+                "ayah_from": 148,
+                "ayah_to": null,
+                "ref": "Soffot surasi, 148",
+                "verified": true
+              },
+              {
+                "type": "quran",
+                "surah": 10,
+                "ayah_from": 98,
+                "ayah_to": null,
+                "ref": "Yunus surasi, 98",
+                "verified": true
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "scripture": {
+      "books": [],
+      "claims": [
+        {
+          "text": "Yunus ham vahiy qilinganlar qatorida zikr qilinadi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 4,
+              "ayah_from": 163,
+              "ayah_to": null,
+              "ref": "Niso surasi, 163",
+              "verified": true
+            }
+          ]
+        }
+      ]
+    },
+    "ayat": [
+      {
+        "surah": 21,
+        "surah_name": "Anbiyo",
+        "ayah_from": 87,
+        "ayah_to": 88,
+        "arabic": "وَذَا ٱلنُّونِ إِذ ذَّهَبَ مُغَٰضِبًا فَظَنَّ أَن لَّن نَّقْدِرَ عَلَيْهِ فَنَادَىٰ فِى ٱلظُّلُمَٰتِ أَن لَّآ إِلَٰهَ إِلَّآ أَنتَ سُبْحَٰنَكَ إِنِّى كُنتُ مِنَ ٱلظَّٰلِمِينَ ۝٨٧ فَٱسْتَجَبْنَا لَهُۥ وَنَجَّيْنَٰهُ مِنَ ٱلْغَمِّ وَكَذَٰلِكَ نُـۨجِى ٱلْمُؤْمِنِينَ ۝٨٨",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "Zun-Nunni ham (eslang). U g'azablangan holda ketdi va Biz unga tanglik qilmaymiz deb o'yladi. Bas, zulmatlarda: «Sendan o'zga iloh yo'q, Sen poksan, albatta men zolimlardan bo'ldim», deb nido qildi. Bas, uning duosini ijobat qildik va uni g'amdan qutqardik. Mo'minlarni ham shunday qutqaramiz.",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Zun-Nunning duosi",
+        "verified": true
+      },
+      {
+        "surah": 37,
+        "surah_name": "Soffot",
+        "ayah_from": 139,
+        "ayah_to": 148,
+        "arabic": "وَإِنَّ يُونُسَ لَمِنَ ٱلْمُرْسَلِينَ ۝١٣٩ إِذْ أَبَقَ إِلَى ٱلْفُلْكِ ٱلْمَشْحُونِ ۝١٤٠ فَسَاهَمَ فَكَانَ مِنَ ٱلْمُدْحَضِينَ ۝١٤١ فَٱلْتَقَمَهُ ٱلْحُوتُ وَهُوَ مُلِيمٌ ۝١٤٢ فَلَوْلَآ أَنَّهُۥ كَانَ مِنَ ٱلْمُسَبِّحِينَ ۝١٤٣ لَلَبِثَ فِى بَطْنِهِۦٓ إِلَىٰ يَوْمِ يُبْعَثُونَ ۝١٤٤ فَنَبَذْنَٰهُ بِٱلْعَرَآءِ وَهُوَ سَقِيمٌ ۝١٤٥ وَأَنۢبَتْنَا عَلَيْهِ شَجَرَةً مِّن يَقْطِينٍ ۝١٤٦ وَأَرْسَلْنَٰهُ إِلَىٰ مِا۟ئَةِ أَلْفٍ أَوْ يَزِيدُونَ ۝١٤٧ فَـَٔامَنُوا۟ فَمَتَّعْنَٰهُمْ إِلَىٰ حِينٍ ۝١٤٨",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "Albatta, Yunus ham yuborilganlardandir. Eslang, u yuklangan kemaga qochdi. Bas, qur'a tashladi va yutqazganlardan bo'ldi. Uni baliq yutdi, u esa malomatga loyiq edi. Agar u tasbeh aytuvchilardan bo'lmaganida, qayta tiriladigan kungacha uning qornida qolib ketardi. Bas, uni kasal holida ochiq yerga tashladik. Va uning ustiga qovoq o'simligini o'stirdik. Va uni yuz ming yoki undan ko'proq kishiga yubordik. Bas, ular iymon keltirdilar va ularni ma'lum muddatgacha bahramand qildik.",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Kema, baliq va najot",
+        "verified": true
+      },
+      {
+        "surah": 10,
+        "surah_name": "Yunus",
+        "ayah_from": 98,
+        "ayah_to": null,
+        "arabic": "فَلَوْلَا كَانَتْ قَرْيَةٌ ءَامَنَتْ فَنَفَعَهَآ إِيمَٰنُهَآ إِلَّا قَوْمَ يُونُسَ لَمَّآ ءَامَنُوا۟ كَشَفْنَا عَنْهُمْ عَذَابَ ٱلْخِزْىِ فِى ٱلْحَيَوٰةِ ٱلدُّنْيَا وَمَتَّعْنَٰهُمْ إِلَىٰ حِينٍ ۝٩٨",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "Iymon keltirgan va iymoni foyda bergan biror shahar bo'lmadi, faqat Yunus qavmi (bundan mustasno). Ular iymon keltirganda, ulardan dunyo hayotidagi sharmandalik azobini ko'tardik va ularni ma'lum muddatgacha bahramand qildik.",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Iymoni foyda bergan qavm",
+        "verified": true
+      },
+      {
+        "surah": 68,
+        "surah_name": "Qalam",
+        "ayah_from": 48,
+        "ayah_to": 50,
+        "arabic": "فَٱصْبِرْ لِحُكْمِ رَبِّكَ وَلَا تَكُن كَصَاحِبِ ٱلْحُوتِ إِذْ نَادَىٰ وَهُوَ مَكْظُومٌ ۝٤٨ لَّوْلَآ أَن تَدَٰرَكَهُۥ نِعْمَةٌ مِّن رَّبِّهِۦ لَنُبِذَ بِٱلْعَرَآءِ وَهُوَ مَذْمُومٌ ۝٤٩ فَٱجْتَبَٰهُ رَبُّهُۥ فَجَعَلَهُۥ مِنَ ٱلصَّٰلِحِينَ ۝٥٠",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "Robbingning hukmiga sabr qil va baliq egasi kabi bo'lma — u g'amga to'lgan holda nido qilgan edi. Agar unga Robbisidan ne'mat yetmaganida, malomatlangan holda ochiq yerga tashlanar edi. Bas, Robbisi uni tanladi va solihlardan qildi.",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Sabrga da'vat",
+        "verified": true
+      }
+    ],
+    "hadiths": [
+      {
+        "text": "Hech bir bandaga «Men Yunus ibn Mattodan yaxshiroqman» deyish loyiq emas.",
+        "arabic": null,
+        "grade": "sahih",
+        "source": {
+          "type": "hadith",
+          "collection": "Buxoriy",
+          "book": "Kitob ahodis al-anbiyo; Kitob at-tafsir",
+          "chapter": null,
+          "number": "3395, 3413, 4630",
+          "numbering": "Muhammad Fuod Abdulboqiy",
+          "narrator": "Ibn Abbos; Abu Hurayra",
+          "authenticity": {
+            "grade": "sahih",
+            "by": "Buxoriy (Sahih kitobiga kiritgan)"
+          },
+          "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+          "verified": true
+        },
+        "also_in": [
+          {
+            "type": "hadith",
+            "collection": "Muslim",
+            "book": "Kitob al-foza'il",
+            "chapter": null,
+            "number": "2376, 2377",
+            "numbering": "Muhammad Fuod Abdulboqiy",
+            "narrator": "Abu Hurayra; Ibn Abbos",
+            "authenticity": {
+              "grade": "sahih",
+              "by": "Muslim (Sahih kitobiga kiritgan)"
+            },
+            "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "Zun-Nunning baliq qornidagi duosi — «La ilaha illa anta subhanaka inni kuntu minaz-zolimin» — u bilan biror musulmon biror narsa haqida duo qilsa, Alloh uni ijobat qiladi.",
+        "arabic": null,
+        "grade": "sahih",
+        "source": {
+          "type": "hadith",
+          "collection": "Termiziy",
+          "book": "Kitob ad-da'avot",
+          "chapter": null,
+          "number": "3505",
+          "numbering": "sunnah.com raqamlashi (hadith-api)",
+          "narrator": "Sa'd ibn Abu Vaqqos",
+          "authenticity": {
+            "grade": "sahih",
+            "by": "Albony, Ahmad Shokir: sahih; Zubayr Ali Zay: isnodi sahih"
+          },
+          "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi; baholar hadith-api ma'lumotidan",
+          "verified": true
+        }
+      }
+    ],
+    "lessons": [
+      {
+        "text": "Tavba va tasbeh eng og'ir holatdan ham qutqaradi.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 21,
+            "ayah_from": 87,
+            "ayah_to": 88,
+            "ref": "Anbiyo surasi, 87–88",
+            "verified": true
+          },
+          {
+            "type": "quran",
+            "surah": 37,
+            "ayah_from": 143,
+            "ayah_to": 144,
+            "ref": "Soffot surasi, 143–144",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "Da'vatchi qavmidan tez umid uzmasligi va sabr qilishi kerak.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 68,
+            "ayah_from": 48,
+            "ayah_to": null,
+            "ref": "Qalam surasi, 48",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "Tavba eshigi azob tushmasdan oldin ochiq.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 10,
+            "ayah_from": 98,
+            "ayah_to": null,
+            "ref": "Yunus surasi, 98",
+            "verified": true
+          }
+        ]
+      }
+    ],
+    "disputed": [
+      {
+        "text": "Baliq qornida qancha qolgani (bir necha soat, 3, 7 yoki 40 kun) ixtilofli.",
+        "grade": "ixtilofli",
+        "sources": [
+          {
+            "type": "tafsir",
+            "work": "Tafsir al-Qur'on al-Azim",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": "Soffot: 142",
+            "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Soffot: 142 oyat tafsiri",
+            "verified": false
+          },
+          {
+            "type": "tafsir",
+            "work": "Jome' al-bayon",
+            "author": "Tabariy",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": "Soffot: 142",
+            "ref": "Tabariy, «Jome' al-bayon», Soffot: 142 oyat tafsiri",
+            "verified": false
+          }
+        ]
+      },
+      {
+        "text": "«Biz unga tanglik qilmaymiz deb o'yladi» (21:87) oyatining ma'nosi — «qudratimiz yetmaydi» emas, «tanglik qilmaymiz» deb tafsir qilingan; boshqa ta'villar ham bor.",
+        "grade": "ixtilofli",
+        "sources": [
+          {
+            "type": "tafsir",
+            "work": "Tafsir al-Qur'on al-Azim",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": "Anbiyo: 87",
+            "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Anbiyo: 87 oyat tafsiri",
+            "verified": false
+          },
+          {
+            "type": "tafsir",
+            "work": "Al-Jome' li ahkom al-Qur'on",
+            "author": "Qurtubiy",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": "Anbiyo: 87",
+            "ref": "Qurtubiy, «Al-Jome' li ahkom al-Qur'on», Anbiyo: 87 oyat tafsiri",
+            "verified": false
+          }
+        ]
+      },
+      {
+        "text": "«Yuz ming yoki undan ko'proq» — aniq son haqidagi raqamlar (120 ming va h.k.) ixtilofli.",
+        "grade": "ixtilofli",
+        "sources": [
+          {
+            "type": "tafsir",
+            "work": "Tafsir al-Qur'on al-Azim",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": "Soffot: 147",
+            "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Soffot: 147 oyat tafsiri",
+            "verified": false
+          }
+        ]
+      },
+      {
+        "text": "Payg'ambar ﷺ Toifda nasroniy Addos bilan suhbatlashib, Yunusni «birodarim, u payg'ambar edi, men ham payg'ambarman» degani siyrat kitoblarida keladi; sanadi zaif.",
+        "grade": "zaif",
+        "sources": [
+          {
+            "type": "tarix",
+            "work": "Qisas al-anbiyo",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": null,
+            "ref": "Ibn Kasir, «Qisas al-anbiyo», Yunus qissasi",
+            "verified": false
+          }
+        ]
+      },
+      {
+        "text": "Baliqning turi va kattaligi haqidagi tafsilotlar isroiliyyotdan.",
+        "grade": "isroiliyyot",
+        "sources": [
+          {
+            "type": "tafsir",
+            "work": "Tafsir al-Qur'on al-Azim",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": "Soffot: 142",
+            "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Soffot: 142 oyat tafsiri",
+            "verified": false
+          }
+        ]
+      }
+    ],
+    "bibliography": [
+      {
+        "key": "tanzil-uthmani",
+        "title": "Qur'oni Karim, Usmoniy matn (Tanzil Project, v1.1)",
+        "author": "Tanzil Project",
+        "edition": "tanzil.net, CC BY 3.0"
+      },
+      {
+        "key": "anbiyolar-draft",
+        "title": "O'zbekcha ma'no tarjimasi — loyiha ishchi tarjimasi (mutaxassis tekshiruvi talab qilinadi)"
+      },
+      {
+        "key": "bukhari",
+        "title": "Al-Jome' as-sahih",
+        "author": "Imom Buxoriy"
+      },
+      {
+        "key": "muslim",
+        "title": "Al-Musnad as-sahih",
+        "author": "Imom Muslim"
+      },
+      {
+        "key": "tirmidhi",
+        "title": "Sunan (Al-Jome')",
+        "author": "Imom Termiziy"
+      },
+      {
+        "key": "ibn-kathir-tafsir",
+        "title": "Tafsir al-Qur'on al-Azim",
+        "author": "Ibn Kasir"
+      },
+      {
+        "key": "tabari",
+        "title": "Jome' al-bayon an ta'vil oy al-Qur'on",
+        "author": "Ibn Jarir Tabariy"
+      },
+      {
+        "key": "qurtubi",
+        "title": "Al-Jome' li ahkom al-Qur'on",
+        "author": "Qurtubiy"
+      },
+      {
+        "key": "ibn-kathir-qisas",
+        "title": "Qisas al-anbiyo",
+        "author": "Ibn Kasir"
+      }
+    ]
+  }
+}

@@ -1,0 +1,314 @@
+{
+  "id": "zulkifl",
+  "name": {
+    "uz": "Zulkifl",
+    "ar": "ذو الكفل"
+  },
+  "honorific": "alayhissalom",
+  "status": "draft",
+  "updated": "2026-11-30",
+  "sections": {
+    "identity": {
+      "titles": [
+        {
+          "text": "Sabr qiluvchilardan va solihlardan; Ismoil va Idris bilan birga zikr qilinadi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 21,
+              "ayah_from": 85,
+              "ayah_to": 86,
+              "ref": "Anbiyo surasi, 85–86",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "«Yaxshilar»dan; Ismoil va Alyasa' bilan birga zikr qilinadi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 38,
+              "ayah_from": 48,
+              "ayah_to": null,
+              "ref": "Sod surasi, 48",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "quran_mentions": {
+        "count": 2,
+        "method": "Tanzil Usmoniy matnida harakatlar olib tashlanib, «الكفل» (ذا الكفل) shakl(lar)i old qo'shimchalar (و، ف، يا، ل، ب، ك) va tanwinli alif bilan avtomatik sanaldi. Skript: scripts/count-mentions.mjs",
+        "verified": true
+      }
+    },
+    "lineage": {
+      "nasab": [
+        {
+          "text": "Nasabi Qur'on va sahih hadisda zikr qilinmagan. [Manba tekshirilishi kerak]",
+          "grade": "ixtilofli",
+          "sources": [],
+          "needs_source": true
+        }
+      ],
+      "place": [],
+      "region_ids": [],
+      "people": []
+    },
+    "era": {
+      "relative": [
+        {
+          "text": "Zulkiflning davri ham, kimligi ham manbalarda turlicha.",
+          "grade": "ixtilofli",
+          "sources": [
+            {
+              "type": "tarix",
+              "work": "Qisas al-anbiyo",
+              "author": "Ibn Kasir",
+              "edition": null,
+              "volume": null,
+              "page": null,
+              "on_ayah": null,
+              "ref": "Ibn Kasir, «Qisas al-anbiyo», Zulkifl qissasi",
+              "verified": false
+            },
+            {
+              "type": "tafsir",
+              "work": "Tafsir al-Qur'on al-Azim",
+              "author": "Ibn Kasir",
+              "edition": null,
+              "volume": null,
+              "page": null,
+              "on_ayah": "Anbiyo: 85",
+              "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Anbiyo: 85 oyat tafsiri",
+              "verified": false
+            }
+          ]
+        }
+      ],
+      "after": [],
+      "before": [],
+      "contemporaries": []
+    },
+    "dawah": {
+      "message": [
+        {
+          "text": "Uning da'vati tafsilotlari Qur'on va sahih hadisda zikr qilinmagan. [Manba tekshirilishi kerak]",
+          "grade": "ixtilofli",
+          "sources": [],
+          "needs_source": true
+        }
+      ],
+      "response": []
+    },
+    "miracles": [],
+    "events": [],
+    "scripture": {
+      "books": [],
+      "claims": []
+    },
+    "ayat": [
+      {
+        "surah": 21,
+        "surah_name": "Anbiyo",
+        "ayah_from": 85,
+        "ayah_to": 86,
+        "arabic": "وَإِسْمَٰعِيلَ وَإِدْرِيسَ وَذَا ٱلْكِفْلِ كُلٌّ مِّنَ ٱلصَّٰبِرِينَ ۝٨٥ وَأَدْخَلْنَٰهُمْ فِى رَحْمَتِنَآ إِنَّهُم مِّنَ ٱلصَّٰلِحِينَ ۝٨٦",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "Ismoil, Idris va Zulkiflni ham (eslang). Hammalari sabr qiluvchilardan edilar. Va ularni rahmatimizga kiritdik. Albatta, ular solihlardandir.",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Sabrlilar qatorida",
+        "verified": true
+      },
+      {
+        "surah": 38,
+        "surah_name": "Sod",
+        "ayah_from": 48,
+        "ayah_to": null,
+        "arabic": "وَٱذْكُرْ إِسْمَٰعِيلَ وَٱلْيَسَعَ وَذَا ٱلْكِفْلِ وَكُلٌّ مِّنَ ٱلْأَخْيَارِ ۝٤٨",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "Ismoil, Alyasa' va Zulkiflni ham zikr qil. Hammalari yaxshilardandir.",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Yaxshilar qatorida",
+        "verified": true
+      }
+    ],
+    "hadiths": [],
+    "lessons": [
+      {
+        "text": "Sabr — Alloh payg'ambarlarni maqtagan asosiy sifatlardan.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 21,
+            "ayah_from": 85,
+            "ayah_to": null,
+            "ref": "Anbiyo surasi, 85",
+            "verified": true
+          }
+        ]
+      }
+    ],
+    "disputed": [
+      {
+        "text": "Zulkifl payg'ambarmi yoki solih kishimi — ixtilofli.",
+        "grade": "ixtilofli",
+        "sources": [
+          {
+            "type": "tafsir",
+            "work": "Tafsir al-Qur'on al-Azim",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": "Anbiyo: 85",
+            "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Anbiyo: 85 oyat tafsiri",
+            "verified": false
+          },
+          {
+            "type": "tafsir",
+            "work": "Al-Jome' li ahkom al-Qur'on",
+            "author": "Qurtubiy",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": "Anbiyo: 85",
+            "ref": "Qurtubiy, «Al-Jome' li ahkom al-Qur'on», Anbiyo: 85 oyat tafsiri",
+            "verified": false
+          }
+        ],
+        "views": [
+          {
+            "position": "Payg'ambar — payg'ambarlar qatorida zikr qilingani zohiriga ko'ra",
+            "held_by": [
+              "Ko'pchilik ulamolar; Ibn Kasir shunga moyil",
+              "[Manba tekshirilishi kerak]"
+            ],
+            "grade": "ixtilofli",
+            "sources": [
+              {
+                "type": "tafsir",
+                "work": "Tafsir al-Qur'on al-Azim",
+                "author": "Ibn Kasir",
+                "edition": null,
+                "volume": null,
+                "page": null,
+                "on_ayah": "Anbiyo: 85",
+                "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Anbiyo: 85 oyat tafsiri",
+                "verified": false
+              }
+            ],
+            "needs_source": true
+          },
+          {
+            "position": "Solih kishi (payg'ambar bo'lmagan)",
+            "held_by": [
+              "Ayrim tobeinlar",
+              "[Manba tekshirilishi kerak]"
+            ],
+            "grade": "ixtilofli",
+            "sources": [
+              {
+                "type": "tafsir",
+                "work": "Al-Jome' li ahkom al-Qur'on",
+                "author": "Qurtubiy",
+                "edition": null,
+                "volume": null,
+                "page": null,
+                "on_ayah": "Anbiyo: 85",
+                "ref": "Qurtubiy, «Al-Jome' li ahkom al-Qur'on», Anbiyo: 85 oyat tafsiri",
+                "verified": false
+              }
+            ],
+            "needs_source": true
+          }
+        ]
+      },
+      {
+        "text": "Zulkiflni Hizqil (Ezekiel) yoki Alyasa'ning o'rinbosari bilan tenglashtirish tarix kitoblaridagi qavllar.",
+        "grade": "ixtilofli",
+        "sources": [
+          {
+            "type": "tarix",
+            "work": "Qisas al-anbiyo",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": null,
+            "ref": "Ibn Kasir, «Qisas al-anbiyo», Zulkifl qissasi",
+            "verified": false
+          }
+        ]
+      },
+      {
+        "text": "Termiziydagi «Kifl» ismli gunohkor kishi haqidagi hadis Zulkifl haqida emas; u boshqa shaxs. Hadis zaif deb baholangan.",
+        "grade": "zaif",
+        "sources": [
+          {
+            "type": "hadith",
+            "collection": "Termiziy",
+            "book": null,
+            "chapter": null,
+            "number": "2496",
+            "numbering": "sunnah.com raqamlashi (hadith-api)",
+            "narrator": "Ibn Umar",
+            "authenticity": {
+              "grade": "zaif",
+              "by": "Albony, Ahmad Shokir, Zubayr Ali Zay: zaif"
+            },
+            "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi; baholar hadith-api ma'lumotidan",
+            "verified": true
+          },
+          {
+            "type": "tafsir",
+            "work": "Tafsir al-Qur'on al-Azim",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": "Anbiyo: 85",
+            "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Anbiyo: 85 oyat tafsiri",
+            "verified": false
+          }
+        ]
+      }
+    ],
+    "bibliography": [
+      {
+        "key": "tanzil-uthmani",
+        "title": "Qur'oni Karim, Usmoniy matn (Tanzil Project, v1.1)",
+        "author": "Tanzil Project",
+        "edition": "tanzil.net, CC BY 3.0"
+      },
+      {
+        "key": "anbiyolar-draft",
+        "title": "O'zbekcha ma'no tarjimasi — loyiha ishchi tarjimasi (mutaxassis tekshiruvi talab qilinadi)"
+      },
+      {
+        "key": "tirmidhi",
+        "title": "Sunan (Al-Jome')",
+        "author": "Imom Termiziy"
+      },
+      {
+        "key": "ibn-kathir-tafsir",
+        "title": "Tafsir al-Qur'on al-Azim",
+        "author": "Ibn Kasir"
+      },
+      {
+        "key": "qurtubi",
+        "title": "Al-Jome' li ahkom al-Qur'on",
+        "author": "Qurtubiy"
+      },
+      {
+        "key": "ibn-kathir-qisas",
+        "title": "Qisas al-anbiyo",
+        "author": "Ibn Kasir"
+      }
+    ]
+  }
+}

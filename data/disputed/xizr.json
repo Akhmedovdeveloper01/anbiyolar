@@ -1,0 +1,416 @@
+{
+  "id": "xizr",
+  "name": {
+    "uz": "Xizr",
+    "ar": "الخضر"
+  },
+  "status": "draft",
+  "summary": [
+    {
+      "text": "Qur'onda «bandalarimizdan bir banda — unga O'z huzurimizdan rahmat berib, O'z huzurimizdan ilm o'rgatgan edik» deb sifatlanadi; ismi zikr qilinmagan.",
+      "grade": "quran",
+      "sources": [
+        {
+          "type": "quran",
+          "surah": 18,
+          "ayah_from": 65,
+          "ayah_to": null,
+          "ref": "Kahf surasi, 65",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "text": "Uning ismi Xizr ekani sahih hadisda keladi; Muso u bilan ikki dengiz qo'shilgan joyda uchrashgan.",
+      "grade": "sahih",
+      "sources": [
+        {
+          "type": "hadith",
+          "collection": "Buxoriy",
+          "book": "Kitob al-ilm; Kitob ahodis al-anbiyo; Kitob at-tafsir",
+          "chapter": null,
+          "number": "122, 3401, 4725",
+          "numbering": "Muhammad Fuod Abdulboqiy",
+          "narrator": "Ubay ibn Ka'b (Ibn Abbos orqali)",
+          "authenticity": {
+            "grade": "sahih",
+            "by": "Buxoriy (Sahih kitobiga kiritgan)"
+          },
+          "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+          "verified": true
+        },
+        {
+          "type": "hadith",
+          "collection": "Muslim",
+          "book": "Kitob al-foza'il",
+          "chapter": null,
+          "number": "2380",
+          "numbering": "Muhammad Fuod Abdulboqiy",
+          "narrator": "Ubay ibn Ka'b",
+          "authenticity": {
+            "grade": "sahih",
+            "by": "Muslim (Sahih kitobiga kiritgan)"
+          },
+          "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "text": "«Xizr» deb atalishi sababi: u oq (quruq) yerga o'tirgan edi, ortidan u yer yam-yashil bo'lib tebrandi.",
+      "grade": "sahih",
+      "sources": [
+        {
+          "type": "hadith",
+          "collection": "Buxoriy",
+          "book": "Kitob ahodis al-anbiyo",
+          "chapter": null,
+          "number": "3402",
+          "numbering": "Muhammad Fuod Abdulboqiy",
+          "narrator": "Abu Hurayra",
+          "authenticity": {
+            "grade": "sahih",
+            "by": "Buxoriy (Sahih kitobiga kiritgan)"
+          },
+          "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "text": "Muso bilan birga kemani teshdi, bir bolani o'ldirdi va qulayotgan devorni tikladi; so'ng ularning sababini tushuntirdi.",
+      "grade": "quran",
+      "sources": [
+        {
+          "type": "quran",
+          "surah": 18,
+          "ayah_from": 71,
+          "ayah_to": 82,
+          "ref": "Kahf surasi, 71–82",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "text": "«Men buni o'z xohishim bilan qilmadim», dedi.",
+      "grade": "quran",
+      "sources": [
+        {
+          "type": "quran",
+          "surah": 18,
+          "ayah_from": 82,
+          "ayah_to": null,
+          "ref": "Kahf surasi, 82",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "question": "Xizr payg'ambarmi yoki valiy (solih banda)mi? Va u hozir ham tirikmi?",
+  "views": [
+    {
+      "position": "Payg'ambar",
+      "held_by": [
+        "Ko'plab mufassirlar; Qurtubiy, Ibn Kasir bu qavlga moyil",
+        "[Manba tekshirilishi kerak]"
+      ],
+      "grade": "ixtilofli",
+      "sources": [
+        {
+          "type": "quran",
+          "surah": 18,
+          "ayah_from": 65,
+          "ayah_to": null,
+          "ref": "Kahf surasi, 65",
+          "verified": true
+        },
+        {
+          "type": "quran",
+          "surah": 18,
+          "ayah_from": 82,
+          "ayah_to": null,
+          "ref": "Kahf surasi, 82",
+          "verified": true
+        },
+        {
+          "type": "tafsir",
+          "work": "Tafsir al-Qur'on al-Azim",
+          "author": "Ibn Kasir",
+          "edition": null,
+          "volume": null,
+          "page": null,
+          "on_ayah": "Kahf: 65",
+          "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Kahf: 65 oyat tafsiri",
+          "verified": false
+        },
+        {
+          "type": "tafsir",
+          "work": "Al-Jome' li ahkom al-Qur'on",
+          "author": "Qurtubiy",
+          "edition": null,
+          "volume": null,
+          "page": null,
+          "on_ayah": "Kahf: 65",
+          "ref": "Qurtubiy, «Al-Jome' li ahkom al-Qur'on», Kahf: 65 oyat tafsiri",
+          "verified": false
+        }
+      ],
+      "evidence": "«O'z xohishim bilan qilmadim» (18:82) — vahiyga ishora; bolani o'ldirish kabi ish faqat vahiy bilan bo'ladi; Muso undan ilm o'rgangan.",
+      "needs_source": true
+    },
+    {
+      "position": "Valiy (solih banda), payg'ambar emas",
+      "held_by": [
+        "Ayrim ulamolar",
+        "[Manba tekshirilishi kerak]"
+      ],
+      "grade": "ixtilofli",
+      "sources": [
+        {
+          "type": "tafsir",
+          "work": "Tafsir al-Qur'on al-Azim",
+          "author": "Ibn Kasir",
+          "edition": null,
+          "volume": null,
+          "page": null,
+          "on_ayah": "Kahf: 65",
+          "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Kahf: 65 oyat tafsiri",
+          "verified": false
+        }
+      ],
+      "evidence": "Oyatda «banda» deyilgan, «payg'ambar» deyilmagan; ilhom ham «rahmat va ilm» bo'lishi mumkin.",
+      "needs_source": true
+    },
+    {
+      "position": "Vafot etgan — tirik emas",
+      "held_by": [
+        "Buxoriy, Ibn Taymiya va boshqa muhaqqiqlar",
+        "[Manba tekshirilishi kerak]"
+      ],
+      "grade": "ixtilofli",
+      "sources": [
+        {
+          "type": "hadith",
+          "collection": "Buxoriy",
+          "book": "Kitob al-ilm",
+          "chapter": null,
+          "number": "116",
+          "numbering": "Muhammad Fuod Abdulboqiy",
+          "narrator": "Ibn Umar",
+          "authenticity": {
+            "grade": "sahih",
+            "by": "Buxoriy (Sahih kitobiga kiritgan)"
+          },
+          "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+          "verified": true
+        },
+        {
+          "type": "hadith",
+          "collection": "Muslim",
+          "book": "Kitob fazoil as-sahoba",
+          "chapter": null,
+          "number": "2537",
+          "numbering": "Muhammad Fuod Abdulboqiy",
+          "narrator": "Ibn Umar",
+          "authenticity": {
+            "grade": "sahih",
+            "by": "Muslim (Sahih kitobiga kiritgan)"
+          },
+          "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+          "verified": true
+        },
+        {
+          "type": "quran",
+          "surah": 21,
+          "ayah_from": 34,
+          "ayah_to": null,
+          "ref": "Anbiyo surasi, 34",
+          "verified": true
+        }
+      ],
+      "evidence": "«Bugun yer yuzida bo'lganlardan yuz yil o'tib hech kim qolmaydi» hadisi; «Sendan oldin hech bir insonga abadiylik bermadik» (21:34).",
+      "needs_source": true
+    },
+    {
+      "position": "Hozirgacha tirik",
+      "held_by": [
+        "Ko'plab zohidlar va ayrim ulamolar",
+        "[Manba tekshirilishi kerak]"
+      ],
+      "grade": "zaif",
+      "sources": [
+        {
+          "type": "tafsir",
+          "work": "Tafsir al-Qur'on al-Azim",
+          "author": "Ibn Kasir",
+          "edition": null,
+          "volume": null,
+          "page": null,
+          "on_ayah": "Kahf: 65",
+          "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Kahf: 65 oyat tafsiri",
+          "verified": false
+        }
+      ],
+      "evidence": "Bunga asos qilingan rivoyatlar zaif yoki sanadsiz.",
+      "needs_source": true
+    }
+  ],
+  "ayat": [
+    {
+      "surah": 18,
+      "surah_name": "Kahf",
+      "ayah_from": 65,
+      "ayah_to": 66,
+      "arabic": "فَوَجَدَا عَبْدًا مِّنْ عِبَادِنَآ ءَاتَيْنَٰهُ رَحْمَةً مِّنْ عِندِنَا وَعَلَّمْنَٰهُ مِن لَّدُنَّا عِلْمًا ۝٦٥ قَالَ لَهُۥ مُوسَىٰ هَلْ أَتَّبِعُكَ عَلَىٰٓ أَن تُعَلِّمَنِ مِمَّا عُلِّمْتَ رُشْدًا ۝٦٦",
+      "arabic_source": "tanzil-uthmani",
+      "translation": "Bas, ular bandalarimizdan bir bandani topdilar — unga O'z huzurimizdan rahmat berib, O'z huzurimizdan ilm o'rgatgan edik. Muso unga: «Senga o'rgatilgan to'g'ri yo'l (ilmidan) menga o'rgatishing uchun senga ergashsam bo'ladimi?» dedi.",
+      "translation_source": "anbiyolar-draft",
+      "topic": "Ilm berilgan banda",
+      "verified": true
+    },
+    {
+      "surah": 18,
+      "surah_name": "Kahf",
+      "ayah_from": 82,
+      "ayah_to": null,
+      "arabic": "وَأَمَّا ٱلْجِدَارُ فَكَانَ لِغُلَٰمَيْنِ يَتِيمَيْنِ فِى ٱلْمَدِينَةِ وَكَانَ تَحْتَهُۥ كَنزٌ لَّهُمَا وَكَانَ أَبُوهُمَا صَٰلِحًا فَأَرَادَ رَبُّكَ أَن يَبْلُغَآ أَشُدَّهُمَا وَيَسْتَخْرِجَا كَنزَهُمَا رَحْمَةً مِّن رَّبِّكَ وَمَا فَعَلْتُهُۥ عَنْ أَمْرِى ذَٰلِكَ تَأْوِيلُ مَا لَمْ تَسْطِع عَّلَيْهِ صَبْرًا ۝٨٢",
+      "arabic_source": "tanzil-uthmani",
+      "translation": "Devor esa shahardagi ikki yetim bolaniki edi. Uning ostida ularga tegishli xazina bor edi, otalari esa solih kishi edi. Robbing ular voyaga yetib, xazinalarini Robbingdan rahmat o'laroq chiqarib olishlarini xohladi. Men buni o'z xohishim bilan qilmadim. Bu sen sabr qila olmagan narsalarning ta'viliidir.",
+      "translation_source": "anbiyolar-draft",
+      "topic": "O'z xohishi bilan emas",
+      "verified": true
+    }
+  ],
+  "hadiths": [
+    {
+      "text": "Muso va Xizr qissasi — Musoning «eng olim kim?» savoliga «men» deb javob bergani, ikki dengiz qo'shilgan joyga safari va Xizr bilan uchrashuvi (uzun hadisning mazmuni).",
+      "arabic": null,
+      "grade": "sahih",
+      "source": {
+        "type": "hadith",
+        "collection": "Buxoriy",
+        "book": "Kitob al-ilm; Kitob ahodis al-anbiyo; Kitob at-tafsir",
+        "chapter": null,
+        "number": "122, 3401, 4725",
+        "numbering": "Muhammad Fuod Abdulboqiy",
+        "narrator": "Ubay ibn Ka'b (Ibn Abbos orqali)",
+        "authenticity": {
+          "grade": "sahih",
+          "by": "Buxoriy (Sahih kitobiga kiritgan)"
+        },
+        "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+        "verified": true
+      },
+      "also_in": [
+        {
+          "type": "hadith",
+          "collection": "Muslim",
+          "book": "Kitob al-foza'il",
+          "chapter": null,
+          "number": "2380",
+          "numbering": "Muhammad Fuod Abdulboqiy",
+          "narrator": "Ubay ibn Ka'b",
+          "authenticity": {
+            "grade": "sahih",
+            "by": "Muslim (Sahih kitobiga kiritgan)"
+          },
+          "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "text": "U Xizr deb atalgan, chunki u oq (o'tsiz) yerga o'tirgan edi, so'ng u ortidan yam-yashil bo'lib tebrandi.",
+      "arabic": null,
+      "grade": "sahih",
+      "source": {
+        "type": "hadith",
+        "collection": "Buxoriy",
+        "book": "Kitob ahodis al-anbiyo",
+        "chapter": null,
+        "number": "3402",
+        "numbering": "Muhammad Fuod Abdulboqiy",
+        "narrator": "Abu Hurayra",
+        "authenticity": {
+          "grade": "sahih",
+          "by": "Buxoriy (Sahih kitobiga kiritgan)"
+        },
+        "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+        "verified": true
+      }
+    }
+  ],
+  "weak_reports": [
+    {
+      "text": "Xizrning har yili Ilyos bilan hajda uchrashishi, odamlarga ko'rinib turishi haqidagi rivoyatlar sanadsiz yoki zaif.",
+      "grade": "zaif",
+      "sources": [
+        {
+          "type": "tafsir",
+          "work": "Tafsir al-Qur'on al-Azim",
+          "author": "Ibn Kasir",
+          "edition": null,
+          "volume": null,
+          "page": null,
+          "on_ayah": "Kahf: 65",
+          "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Kahf: 65 oyat tafsiri",
+          "verified": false
+        }
+      ]
+    },
+    {
+      "text": "Xizrning nasabi (Odamning o'g'li, Nuhning nabirasi va h.k.) haqidagi qavllar ahli kitob va tarix manbalaridan.",
+      "grade": "isroiliyyot",
+      "sources": [
+        {
+          "type": "tarix",
+          "work": "Qisas al-anbiyo",
+          "author": "Ibn Kasir",
+          "edition": null,
+          "volume": null,
+          "page": null,
+          "on_ayah": null,
+          "ref": "Ibn Kasir, «Qisas al-anbiyo», Xizr qissasi",
+          "verified": false
+        }
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "key": "tanzil-uthmani",
+      "title": "Qur'oni Karim, Usmoniy matn (Tanzil Project, v1.1)",
+      "author": "Tanzil Project",
+      "edition": "tanzil.net, CC BY 3.0"
+    },
+    {
+      "key": "anbiyolar-draft",
+      "title": "O'zbekcha ma'no tarjimasi — loyiha ishchi tarjimasi (mutaxassis tekshiruvi talab qilinadi)"
+    },
+    {
+      "key": "bukhari",
+      "title": "Al-Jome' as-sahih",
+      "author": "Imom Buxoriy"
+    },
+    {
+      "key": "muslim",
+      "title": "Al-Musnad as-sahih",
+      "author": "Imom Muslim"
+    },
+    {
+      "key": "ibn-kathir-tafsir",
+      "title": "Tafsir al-Qur'on al-Azim",
+      "author": "Ibn Kasir"
+    },
+    {
+      "key": "qurtubi",
+      "title": "Al-Jome' li ahkom al-Qur'on",
+      "author": "Qurtubiy"
+    },
+    {
+      "key": "ibn-kathir-qisas",
+      "title": "Qisas al-anbiyo",
+      "author": "Ibn Kasir"
+    }
+  ]
+}

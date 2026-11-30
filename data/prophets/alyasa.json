@@ -1,0 +1,193 @@
+{
+  "id": "alyasa",
+  "name": {
+    "uz": "Alyasa'",
+    "ar": "اليسع"
+  },
+  "honorific": "alayhissalom",
+  "status": "draft",
+  "updated": "2026-11-30",
+  "sections": {
+    "identity": {
+      "titles": [
+        {
+          "text": "Olamlar uzra afzal qilinganlardan; Ismoil, Yunus va Lut bilan birga zikr qilinadi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 6,
+              "ayah_from": 86,
+              "ayah_to": null,
+              "ref": "An'om surasi, 86",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "«Yaxshilar»dan; Ismoil va Zulkifl bilan birga zikr qilinadi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 38,
+              "ayah_from": 48,
+              "ayah_to": null,
+              "ref": "Sod surasi, 48",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "quran_mentions": {
+        "count": 2,
+        "method": "Tanzil Usmoniy matnida harakatlar olib tashlanib, «اليسع» shakl(lar)i old qo'shimchalar (و، ف، يا، ل، ب، ك) va tanwinli alif bilan avtomatik sanaldi. Skript: scripts/count-mentions.mjs",
+        "verified": true
+      }
+    },
+    "lineage": {
+      "nasab": [
+        {
+          "text": "Tarix kitoblarida uni Ilyosning shogirdi va o'rinbosari deyiladi (Elisha).",
+          "grade": "isroiliyyot",
+          "sources": [
+            {
+              "type": "tarix",
+              "work": "Qisas al-anbiyo",
+              "author": "Ibn Kasir",
+              "edition": null,
+              "volume": null,
+              "page": null,
+              "on_ayah": null,
+              "ref": "Ibn Kasir, «Qisas al-anbiyo», Alyasa' qissasi",
+              "verified": false
+            }
+          ]
+        }
+      ],
+      "place": [],
+      "region_ids": [],
+      "people": []
+    },
+    "era": {
+      "relative": [
+        {
+          "text": "Alyasa' Ilyosdan keyin kelgani haqidagi qavl tarix kitoblariga tayanadi.",
+          "grade": "ixtilofli",
+          "sources": [
+            {
+              "type": "tarix",
+              "work": "Qisas al-anbiyo",
+              "author": "Ibn Kasir",
+              "edition": null,
+              "volume": null,
+              "page": null,
+              "on_ayah": null,
+              "ref": "Ibn Kasir, «Qisas al-anbiyo», Alyasa' qissasi",
+              "verified": false
+            }
+          ]
+        }
+      ],
+      "after": [],
+      "before": [],
+      "contemporaries": []
+    },
+    "dawah": {
+      "message": [
+        {
+          "text": "Uning da'vati tafsilotlari Qur'on va sahih hadisda zikr qilinmagan. [Manba tekshirilishi kerak]",
+          "grade": "ixtilofli",
+          "sources": [],
+          "needs_source": true
+        }
+      ],
+      "response": []
+    },
+    "miracles": [],
+    "events": [],
+    "scripture": {
+      "books": [],
+      "claims": []
+    },
+    "ayat": [
+      {
+        "surah": 6,
+        "surah_name": "An'om",
+        "ayah_from": 86,
+        "ayah_to": null,
+        "arabic": "وَإِسْمَٰعِيلَ وَٱلْيَسَعَ وَيُونُسَ وَلُوطًا وَكُلًّا فَضَّلْنَا عَلَى ٱلْعَٰلَمِينَ ۝٨٦",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "Ismoil, Alyasa', Yunus va Lutni ham (hidoyat qildik). Hammasini olamlar uzra afzal qildik.",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Afzal qilinganlar",
+        "verified": true
+      },
+      {
+        "surah": 38,
+        "surah_name": "Sod",
+        "ayah_from": 48,
+        "ayah_to": null,
+        "arabic": "وَٱذْكُرْ إِسْمَٰعِيلَ وَٱلْيَسَعَ وَذَا ٱلْكِفْلِ وَكُلٌّ مِّنَ ٱلْأَخْيَارِ ۝٤٨",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "Ismoil, Alyasa' va Zulkiflni ham zikr qil. Hammalari yaxshilardandir.",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Yaxshilar qatorida",
+        "verified": true
+      }
+    ],
+    "hadiths": [],
+    "lessons": [
+      {
+        "text": "Alloh tanlagan bandalarining hammasi ham batafsil qissasi bilan zikr qilinmaydi; ularga iymon keltirish kifoya.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 4,
+            "ayah_from": 164,
+            "ayah_to": null,
+            "ref": "Niso surasi, 164",
+            "verified": true
+          }
+        ]
+      }
+    ],
+    "disputed": [
+      {
+        "text": "Alyasa'ning Bani Isroil orasidagi faoliyati va mo'jizalari haqidagi tafsilotlar ahli kitob manbalaridan.",
+        "grade": "isroiliyyot",
+        "sources": [
+          {
+            "type": "tarix",
+            "work": "Qisas al-anbiyo",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": null,
+            "ref": "Ibn Kasir, «Qisas al-anbiyo», Alyasa' qissasi",
+            "verified": false
+          }
+        ]
+      }
+    ],
+    "bibliography": [
+      {
+        "key": "tanzil-uthmani",
+        "title": "Qur'oni Karim, Usmoniy matn (Tanzil Project, v1.1)",
+        "author": "Tanzil Project",
+        "edition": "tanzil.net, CC BY 3.0"
+      },
+      {
+        "key": "anbiyolar-draft",
+        "title": "O'zbekcha ma'no tarjimasi — loyiha ishchi tarjimasi (mutaxassis tekshiruvi talab qilinadi)"
+      },
+      {
+        "key": "ibn-kathir-qisas",
+        "title": "Qisas al-anbiyo",
+        "author": "Ibn Kasir"
+      }
+    ]
+  }
+}

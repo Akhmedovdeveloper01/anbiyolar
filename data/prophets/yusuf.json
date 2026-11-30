@@ -1,0 +1,1224 @@
+{
+  "id": "yusuf",
+  "name": {
+    "uz": "Yusuf",
+    "ar": "يوسف"
+  },
+  "honorific": "alayhissalom",
+  "status": "draft",
+  "updated": "2026-11-30",
+  "sections": {
+    "identity": {
+      "titles": [
+        {
+          "text": "Uning qissasi «qissalarning eng go'zali» deb atalgan.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 12,
+              "ayah_from": 3,
+              "ayah_to": null,
+              "ref": "Yusuf surasi, 3",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Ixlosli (tanlangan) bandalardan.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 12,
+              "ayah_from": 24,
+              "ayah_to": null,
+              "ref": "Yusuf surasi, 24",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Unga hukm va ilm berildi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 12,
+              "ayah_from": 22,
+              "ayah_to": null,
+              "ref": "Yusuf surasi, 22",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "«Ey Yusuf, ey o'ta rostgo'y» — zindondagi sherigi uni shunday atagan.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 12,
+              "ayah_from": 46,
+              "ayah_to": null,
+              "ref": "Yusuf surasi, 46",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Odamlarning eng karimi — Allohning payg'ambari, Allohning payg'ambari o'g'li, Allohning payg'ambari o'g'lining o'g'li, Allohning do'stining o'g'li Yusuf.",
+          "grade": "sahih",
+          "sources": [
+            {
+              "type": "hadith",
+              "collection": "Buxoriy",
+              "book": "Kitob ahodis al-anbiyo",
+              "chapter": null,
+              "number": "3353, 3374",
+              "numbering": "Muhammad Fuod Abdulboqiy",
+              "narrator": "Abu Hurayra",
+              "authenticity": {
+                "grade": "sahih",
+                "by": "Buxoriy (Sahih kitobiga kiritgan)"
+              },
+              "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+              "verified": true
+            },
+            {
+              "type": "hadith",
+              "collection": "Muslim",
+              "book": "Kitob al-foza'il",
+              "chapter": null,
+              "number": "2378",
+              "numbering": "Muhammad Fuod Abdulboqiy",
+              "narrator": "Abu Hurayra",
+              "authenticity": {
+                "grade": "sahih",
+                "by": "Muslim (Sahih kitobiga kiritgan)"
+              },
+              "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Unga go'zallikning yarmi berilgan.",
+          "grade": "sahih",
+          "sources": [
+            {
+              "type": "hadith",
+              "collection": "Muslim",
+              "book": "Kitob al-iymon",
+              "chapter": null,
+              "number": "162",
+              "numbering": "Muhammad Fuod Abdulboqiy",
+              "narrator": "Anas ibn Molik",
+              "authenticity": {
+                "grade": "sahih",
+                "by": "Muslim (Sahih kitobiga kiritgan)"
+              },
+              "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "quran_mentions": {
+        "count": 27,
+        "method": "Tanzil Usmoniy matnida harakatlar olib tashlanib, «يوسف» shakl(lar)i old qo'shimchalar (و، ف، يا، ل، ب، ك) va tanwinli alif bilan avtomatik sanaldi. Skript: scripts/count-mentions.mjs",
+        "verified": true
+      }
+    },
+    "lineage": {
+      "nasab": [
+        {
+          "text": "Ya'qubning o'g'li; Ishoq va Ibrohim avlodidan.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 12,
+              "ayah_from": 6,
+              "ayah_to": null,
+              "ref": "Yusuf surasi, 6",
+              "verified": true
+            },
+            {
+              "type": "quran",
+              "surah": 12,
+              "ayah_from": 38,
+              "ayah_to": null,
+              "ref": "Yusuf surasi, 38",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "O'n bir aka-ukasi bo'lgan; Yusufning ukasi boshqa aka-ukalarga «otadan bo'lgan birodar» deb ataladi (ya'ni Yusuf bilan ona bir ekaniga ishora).",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 12,
+              "ayah_from": 4,
+              "ayah_to": null,
+              "ref": "Yusuf surasi, 4",
+              "verified": true
+            },
+            {
+              "type": "quran",
+              "surah": 12,
+              "ayah_from": 8,
+              "ayah_to": null,
+              "ref": "Yusuf surasi, 8",
+              "verified": true
+            },
+            {
+              "type": "quran",
+              "surah": 12,
+              "ayah_from": 59,
+              "ayah_to": null,
+              "ref": "Yusuf surasi, 59",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "place": [
+        {
+          "text": "Misrda sotib olingan va u yerda yerlashtirilgan.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 12,
+              "ayah_from": 21,
+              "ayah_to": null,
+              "ref": "Yusuf surasi, 21",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Ota-onasi va aka-ukalari ham Misrga keldilar.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 12,
+              "ayah_from": 99,
+              "ayah_to": null,
+              "ref": "Yusuf surasi, 99",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Otasining oilasi badaviy hayotdan kelgan.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 12,
+              "ayah_from": 100,
+              "ayah_to": null,
+              "ref": "Yusuf surasi, 100",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "region_ids": [
+        "shom",
+        "misr"
+      ],
+      "people": [
+        {
+          "text": "Misr podshohi va uning ulug' vaziri (Aziz) davrida yashagan.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 12,
+              "ayah_from": 30,
+              "ayah_to": null,
+              "ref": "Yusuf surasi, 30",
+              "verified": true
+            },
+            {
+              "type": "quran",
+              "surah": 12,
+              "ayah_from": 43,
+              "ayah_to": null,
+              "ref": "Yusuf surasi, 43",
+              "verified": true
+            },
+            {
+              "type": "quran",
+              "surah": 12,
+              "ayah_from": 54,
+              "ayah_to": null,
+              "ref": "Yusuf surasi, 54",
+              "verified": true
+            }
+          ]
+        }
+      ]
+    },
+    "era": {
+      "relative": [
+        {
+          "text": "Ya'qubning o'g'li.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 12,
+              "ayah_from": 6,
+              "ayah_to": null,
+              "ref": "Yusuf surasi, 6",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Musodan oldin: Fir'avn xonadonidagi mo'min «Ilgari sizlarga Yusuf ochiq hujjatlar bilan kelgan edi», deydi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 40,
+              "ayah_from": 34,
+              "ayah_to": null,
+              "ref": "G'ofir surasi, 34",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "after": [
+        "yaqub"
+      ],
+      "before": [
+        "muso"
+      ],
+      "contemporaries": [
+        "yaqub"
+      ]
+    },
+    "dawah": {
+      "message": [
+        {
+          "text": "Zindonda sheriklarini tavhidga chaqirdi: «Tarqoq robblar yaxshimi yoki yagona, qahhor Allohmi?»",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 12,
+              "ayah_from": 39,
+              "ayah_to": 40,
+              "ref": "Yusuf surasi, 39–40",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "O'zi otalarining — Ibrohim, Ishoq va Ya'qubning millatiga ergashishini bayon qildi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 12,
+              "ayah_from": 37,
+              "ayah_to": 38,
+              "ref": "Yusuf surasi, 37–38",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "response": [
+        {
+          "text": "Aka-ukalari unga hasad qilib, quduqqa tashladilar.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 12,
+              "ayah_from": 8,
+              "ayah_to": 15,
+              "ref": "Yusuf surasi, 8–15",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Begunoh bo'la turib zindonga tashlandi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 12,
+              "ayah_from": 35,
+              "ayah_to": null,
+              "ref": "Yusuf surasi, 35",
+              "verified": true
+            }
+          ]
+        }
+      ]
+    },
+    "miracles": [
+      {
+        "text": "Alloh unga tushlar ta'birini o'rgatdi.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 12,
+            "ayah_from": 6,
+            "ayah_to": null,
+            "ref": "Yusuf surasi, 6",
+            "verified": true
+          },
+          {
+            "type": "quran",
+            "surah": 12,
+            "ayah_from": 21,
+            "ayah_to": null,
+            "ref": "Yusuf surasi, 21",
+            "verified": true
+          },
+          {
+            "type": "quran",
+            "surah": 12,
+            "ayah_from": 101,
+            "ayah_to": null,
+            "ref": "Yusuf surasi, 101",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "Uning ko'ylagi otasining yuziga tashlanganda, otasining ko'zi ochildi.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 12,
+            "ayah_from": 93,
+            "ayah_to": null,
+            "ref": "Yusuf surasi, 93",
+            "verified": true
+          },
+          {
+            "type": "quran",
+            "surah": 12,
+            "ayah_from": 96,
+            "ayah_to": null,
+            "ref": "Yusuf surasi, 96",
+            "verified": true
+          }
+        ]
+      }
+    ],
+    "events": [
+      {
+        "title": "Tushi",
+        "claims": [
+          {
+            "text": "O'n bir yulduz, quyosh va oy unga sajda qilayotganini tushida ko'rdi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 12,
+                "ayah_from": 4,
+                "ayah_to": 5,
+                "ref": "Yusuf surasi, 4–5",
+                "verified": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Quduq va sotilishi",
+        "claims": [
+          {
+            "text": "Aka-ukalari hasad qilib, uni quduq tubiga tashladilar va otasiga uni bo'ri yedi, dedilar.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 12,
+                "ayah_from": 8,
+                "ayah_to": 17,
+                "ref": "Yusuf surasi, 8–17",
+                "verified": true
+              }
+            ]
+          },
+          {
+            "text": "Karvon uni topib, arzon bahoga — sanoqli dirhamlarga sotdi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 12,
+                "ayah_from": 19,
+                "ayah_to": 20,
+                "ref": "Yusuf surasi, 19–20",
+                "verified": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Azizning uyida",
+        "claims": [
+          {
+            "text": "Uni sotib olgan misrlik kishi xotiniga uni hurmat qilishni tayinladi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 12,
+                "ayah_from": 21,
+                "ayah_to": null,
+                "ref": "Yusuf surasi, 21",
+                "verified": true
+              }
+            ]
+          },
+          {
+            "text": "Azizning xotini uni yo'ldan ozdirmoqchi bo'ldi; u «Allohdan panoh so'rayman» dedi. Ko'ylagining orqadan yirtilgani uning pokligiga dalil bo'ldi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 12,
+                "ayah_from": 23,
+                "ayah_to": 28,
+                "ref": "Yusuf surasi, 23–28",
+                "verified": true
+              }
+            ]
+          },
+          {
+            "text": "Shahar ayollari uni ko'rib, qo'llarini kesib oldilar va «Bu inson emas, balki ulug' bir farishta», dedilar.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 12,
+                "ayah_from": 30,
+                "ayah_to": 31,
+                "ref": "Yusuf surasi, 30–31",
+                "verified": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Zindon",
+        "claims": [
+          {
+            "text": "«Robbim, zindon men uchun ular meni chaqirayotgan narsadan sevimliroq», dedi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 12,
+                "ayah_from": 33,
+                "ayah_to": null,
+                "ref": "Yusuf surasi, 33",
+                "verified": true
+              }
+            ]
+          },
+          {
+            "text": "Zindondagi ikki sherigining tushini ta'bir qildi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 12,
+                "ayah_from": 36,
+                "ayah_to": 41,
+                "ref": "Yusuf surasi, 36–41",
+                "verified": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Podshohning tushi va oqlanishi",
+        "claims": [
+          {
+            "text": "Podshohning yetti semiz va yetti oriq sigir haqidagi tushini ta'bir qildi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 12,
+                "ayah_from": 43,
+                "ayah_to": 49,
+                "ref": "Yusuf surasi, 43–49",
+                "verified": true
+              }
+            ]
+          },
+          {
+            "text": "Zindondan chiqishdan oldin oqlanishini talab qildi; Azizning xotini haqni tan oldi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 12,
+                "ayah_from": 50,
+                "ayah_to": 53,
+                "ref": "Yusuf surasi, 50–53",
+                "verified": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Misr xazinasiga mas'ul",
+        "claims": [
+          {
+            "text": "«Meni yer xazinalariga qo'y, men muhofazakor va biluvchiman», dedi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 12,
+                "ayah_from": 55,
+                "ayah_to": 56,
+                "ref": "Yusuf surasi, 55–56",
+                "verified": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Aka-ukalarining kelishi",
+        "claims": [
+          {
+            "text": "Ocharchilikda aka-ukalari don so'rab keldi; u ularni tanidi, ular uni tanimadilar.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 12,
+                "ayah_from": 58,
+                "ayah_to": null,
+                "ref": "Yusuf surasi, 58",
+                "verified": true
+              }
+            ]
+          },
+          {
+            "text": "Ukasini o'z yonida olib qolish uchun qadahni uning yukiga qo'ydi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 12,
+                "ayah_from": 69,
+                "ayah_to": 76,
+                "ref": "Yusuf surasi, 69–76",
+                "verified": true
+              }
+            ]
+          },
+          {
+            "text": "Oxirida o'zini tanitdi va: «Bugun sizlarga malomat yo'q, Alloh sizlarni mag'firat qiladi», dedi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 12,
+                "ayah_from": 89,
+                "ayah_to": 92,
+                "ref": "Yusuf surasi, 89–92",
+                "verified": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Oila bilan uchrashuv",
+        "claims": [
+          {
+            "text": "Ota-onasini taxtga o'tqazdi; ular unga sajda qildilar. U: «Ey otajon, bu ilgarigi tushimning ta'biri», dedi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 12,
+                "ayah_from": 99,
+                "ayah_to": 100,
+                "ref": "Yusuf surasi, 99–100",
+                "verified": true
+              }
+            ]
+          },
+          {
+            "text": "«Meni musulmon holda vafot ettir va solihlarga qo'sh», deb duo qildi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 12,
+                "ayah_from": 101,
+                "ayah_to": null,
+                "ref": "Yusuf surasi, 101",
+                "verified": true
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "scripture": {
+      "books": [],
+      "claims": [
+        {
+          "text": "Qur'onda Yusufga alohida kitob berilgani zikr qilinmagan.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 12,
+              "ayah_from": 22,
+              "ayah_to": null,
+              "ref": "Yusuf surasi, 22",
+              "verified": true
+            }
+          ],
+          "note": "Salbiy xulosa."
+        }
+      ]
+    },
+    "ayat": [
+      {
+        "surah": 12,
+        "surah_name": "Yusuf",
+        "ayah_from": 3,
+        "ayah_to": 4,
+        "arabic": "نَحْنُ نَقُصُّ عَلَيْكَ أَحْسَنَ ٱلْقَصَصِ بِمَآ أَوْحَيْنَآ إِلَيْكَ هَٰذَا ٱلْقُرْءَانَ وَإِن كُنتَ مِن قَبْلِهِۦ لَمِنَ ٱلْغَٰفِلِينَ ۝٣ إِذْ قَالَ يُوسُفُ لِأَبِيهِ يَٰٓأَبَتِ إِنِّى رَأَيْتُ أَحَدَ عَشَرَ كَوْكَبًا وَٱلشَّمْسَ وَٱلْقَمَرَ رَأَيْتُهُمْ لِى سَٰجِدِينَ ۝٤",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "Biz senga bu Qur'onni vahiy qilish bilan qissalarning eng go'zalini so'zlab beramiz. Holbuki, sen undan oldin bexabarlardan eding. Eslang, Yusuf otasiga: «Ey otajon, men tushimda o'n bir yulduzni, quyosh va oyni ko'rdim, ularni menga sajda qilayotgan holda ko'rdim», dedi.",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Eng go'zal qissa va tush",
+        "verified": true
+      },
+      {
+        "surah": 12,
+        "surah_name": "Yusuf",
+        "ayah_from": 23,
+        "ayah_to": 24,
+        "arabic": "وَرَٰوَدَتْهُ ٱلَّتِى هُوَ فِى بَيْتِهَا عَن نَّفْسِهِۦ وَغَلَّقَتِ ٱلْأَبْوَٰبَ وَقَالَتْ هَيْتَ لَكَ قَالَ مَعَاذَ ٱللَّهِ إِنَّهُۥ رَبِّىٓ أَحْسَنَ مَثْوَاىَ إِنَّهُۥ لَا يُفْلِحُ ٱلظَّٰلِمُونَ ۝٢٣ وَلَقَدْ هَمَّتْ بِهِۦ وَهَمَّ بِهَا لَوْلَآ أَن رَّءَا بُرْهَٰنَ رَبِّهِۦ كَذَٰلِكَ لِنَصْرِفَ عَنْهُ ٱلسُّوٓءَ وَٱلْفَحْشَآءَ إِنَّهُۥ مِنْ عِبَادِنَا ٱلْمُخْلَصِينَ ۝٢٤",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "U (Yusuf) uyida turgan ayol uni o'zidan (murodiga) chaqirdi, eshiklarni berkitib: «Kel!» dedi. U: «Allohdan panoh so'rayman! Albatta, u (eringiz) mening xo'jayinim, menga yaxshi joy berdi. Albatta, zolimlar najot topmaydilar», dedi. Darhaqiqat, ayol unga qasd qildi, u ham — agar Robbisining burhonini ko'rmaganida — unga qasd qilar edi. Undan yomonlik va fahshni burish uchun shunday qildik. Albatta, u ixlosli bandalarimizdandir.",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Sinov va ixlos",
+        "verified": true
+      },
+      {
+        "surah": 12,
+        "surah_name": "Yusuf",
+        "ayah_from": 33,
+        "ayah_to": null,
+        "arabic": "قَالَ رَبِّ ٱلسِّجْنُ أَحَبُّ إِلَىَّ مِمَّا يَدْعُونَنِىٓ إِلَيْهِ وَإِلَّا تَصْرِفْ عَنِّى كَيْدَهُنَّ أَصْبُ إِلَيْهِنَّ وَأَكُن مِّنَ ٱلْجَٰهِلِينَ ۝٣٣",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "U dedi: «Robbim, zindon men uchun ular meni chaqirayotgan narsadan sevimliroq. Agar ularning makrini mendan burmasang, ularga moyil bo'lib, johillardan bo'lib qolaman».",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Zindonni afzal ko'rishi",
+        "verified": true
+      },
+      {
+        "surah": 12,
+        "surah_name": "Yusuf",
+        "ayah_from": 39,
+        "ayah_to": 40,
+        "arabic": "يَٰصَٰحِبَىِ ٱلسِّجْنِ ءَأَرْبَابٌ مُّتَفَرِّقُونَ خَيْرٌ أَمِ ٱللَّهُ ٱلْوَٰحِدُ ٱلْقَهَّارُ ۝٣٩ مَا تَعْبُدُونَ مِن دُونِهِۦٓ إِلَّآ أَسْمَآءً سَمَّيْتُمُوهَآ أَنتُمْ وَءَابَآؤُكُم مَّآ أَنزَلَ ٱللَّهُ بِهَا مِن سُلْطَٰنٍ إِنِ ٱلْحُكْمُ إِلَّا لِلَّهِ أَمَرَ أَلَّا تَعْبُدُوٓا۟ إِلَّآ إِيَّاهُ ذَٰلِكَ ٱلدِّينُ ٱلْقَيِّمُ وَلَٰكِنَّ أَكْثَرَ ٱلنَّاسِ لَا يَعْلَمُونَ ۝٤٠",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "«Ey zindondagi ikki sherigim, tarqoq robblar yaxshimi yoki yagona, qahhor Allohmi? Undan o'zga ibodat qilayotganlaringiz — o'zingiz va ota-bobolaringiz qo'ygan nomlardan boshqa narsa emas. Alloh ularga hech bir hujjat tushirmagan. Hukm faqat Allohnikidir. U faqat Unga ibodat qilishingizni buyurgan. Bu to'g'ri dindir, lekin odamlarning ko'pi bilmaydilar.»",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Zindondagi da'vat",
+        "verified": true
+      },
+      {
+        "surah": 12,
+        "surah_name": "Yusuf",
+        "ayah_from": 55,
+        "ayah_to": null,
+        "arabic": "قَالَ ٱجْعَلْنِى عَلَىٰ خَزَآئِنِ ٱلْأَرْضِ إِنِّى حَفِيظٌ عَلِيمٌ ۝٥٥",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "U dedi: «Meni yer xazinalariga qo'y. Albatta, men muhofazakor va biluvchiman».",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Xazinaga mas'ul",
+        "verified": true
+      },
+      {
+        "surah": 12,
+        "surah_name": "Yusuf",
+        "ayah_from": 90,
+        "ayah_to": 92,
+        "arabic": "قَالُوٓا۟ أَءِنَّكَ لَأَنتَ يُوسُفُ قَالَ أَنَا۠ يُوسُفُ وَهَٰذَآ أَخِى قَدْ مَنَّ ٱللَّهُ عَلَيْنَآ إِنَّهُۥ مَن يَتَّقِ وَيَصْبِرْ فَإِنَّ ٱللَّهَ لَا يُضِيعُ أَجْرَ ٱلْمُحْسِنِينَ ۝٩٠ قَالُوا۟ تَٱللَّهِ لَقَدْ ءَاثَرَكَ ٱللَّهُ عَلَيْنَا وَإِن كُنَّا لَخَٰطِـِٔينَ ۝٩١ قَالَ لَا تَثْرِيبَ عَلَيْكُمُ ٱلْيَوْمَ يَغْفِرُ ٱللَّهُ لَكُمْ وَهُوَ أَرْحَمُ ٱلرَّٰحِمِينَ ۝٩٢",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "Ular: «Sen haqiqatan Yusufmisan?» dedilar. U: «Men Yusufman, bu esa ukam. Alloh bizga in'om qildi. Albatta, kim taqvo qilsa va sabr qilsa, albatta Alloh yaxshilik qiluvchilarning ajrini zoe qilmaydi», dedi. Ular: «Allohga qasamki, Alloh seni bizdan afzal qildi, biz esa xatokor bo'lgan ekanmiz», dedilar. U: «Bugun sizlarga malomat yo'q. Alloh sizlarni mag'firat qiladi. U rahm qiluvchilarning eng rahmlisidir», dedi.",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Kechirim",
+        "verified": true
+      },
+      {
+        "surah": 12,
+        "surah_name": "Yusuf",
+        "ayah_from": 100,
+        "ayah_to": 101,
+        "arabic": "وَرَفَعَ أَبَوَيْهِ عَلَى ٱلْعَرْشِ وَخَرُّوا۟ لَهُۥ سُجَّدًا وَقَالَ يَٰٓأَبَتِ هَٰذَا تَأْوِيلُ رُءْيَٰىَ مِن قَبْلُ قَدْ جَعَلَهَا رَبِّى حَقًّا وَقَدْ أَحْسَنَ بِىٓ إِذْ أَخْرَجَنِى مِنَ ٱلسِّجْنِ وَجَآءَ بِكُم مِّنَ ٱلْبَدْوِ مِنۢ بَعْدِ أَن نَّزَغَ ٱلشَّيْطَٰنُ بَيْنِى وَبَيْنَ إِخْوَتِىٓ إِنَّ رَبِّى لَطِيفٌ لِّمَا يَشَآءُ إِنَّهُۥ هُوَ ٱلْعَلِيمُ ٱلْحَكِيمُ ۝١٠٠ رَبِّ قَدْ ءَاتَيْتَنِى مِنَ ٱلْمُلْكِ وَعَلَّمْتَنِى مِن تَأْوِيلِ ٱلْأَحَادِيثِ فَاطِرَ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ أَنتَ وَلِىِّۦ فِى ٱلدُّنْيَا وَٱلْـَٔاخِرَةِ تَوَفَّنِى مُسْلِمًا وَأَلْحِقْنِى بِٱلصَّٰلِحِينَ ۝١٠١",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "Ota-onasini taxtga ko'tardi va ular unga sajda qilib yiqildilar. U dedi: «Ey otajon, bu ilgarigi tushimning ta'biri. Robbim uni haq qildi. U meni zindondan chiqarganda va shayton men bilan aka-ukalarim orasini buzgandan keyin sizlarni sahrodan keltirganda menga yaxshilik qildi. Albatta, Robbim xohlagan narsasiga lutf qiluvchidir. Albatta, U biluvchi, hikmatli Zotdir. Robbim, menga podshohlikdan berding va tushlar ta'biridan o'rgatding. Ey osmonlar va yerni yaratuvchi, Sen dunyo va oxiratda mening valiyimsan. Meni musulmon holda vafot ettir va solihlarga qo'sh».",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Tushning ro'yobga chiqishi va duo",
+        "verified": true
+      },
+      {
+        "surah": 40,
+        "surah_name": "G'ofir",
+        "ayah_from": 34,
+        "ayah_to": null,
+        "arabic": "وَلَقَدْ جَآءَكُمْ يُوسُفُ مِن قَبْلُ بِٱلْبَيِّنَٰتِ فَمَا زِلْتُمْ فِى شَكٍّ مِّمَّا جَآءَكُم بِهِۦ حَتَّىٰٓ إِذَا هَلَكَ قُلْتُمْ لَن يَبْعَثَ ٱللَّهُ مِنۢ بَعْدِهِۦ رَسُولًا كَذَٰلِكَ يُضِلُّ ٱللَّهُ مَنْ هُوَ مُسْرِفٌ مُّرْتَابٌ ۝٣٤",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "Darhaqiqat, ilgari sizlarga Yusuf ochiq hujjatlar bilan kelgan edi. U sizlarga keltirgan narsadan shakda bo'lib turdingizlar. U vafot etganda: «Alloh undan keyin hech bir rasul yubormaydi», dedingizlar. Alloh haddan oshuvchi, shubhalanuvchi kimsani shunday adashtiradi.",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Musodan oldingi payg'ambar",
+        "verified": true
+      }
+    ],
+    "hadiths": [
+      {
+        "text": "Payg'ambar ﷺ dan «Odamlarning eng karimi kim?» deb so'ralganda: «Allohga eng taqvolisi», dedi. «Bu haqda so'ramayapmiz», deyishganda: «Unday bo'lsa, Allohning payg'ambari, Allohning payg'ambari o'g'li, Allohning payg'ambari o'g'lining o'g'li, Allohning do'stining o'g'li Yusuf», dedi. (hadisning mazmuni)",
+        "arabic": null,
+        "grade": "sahih",
+        "source": {
+          "type": "hadith",
+          "collection": "Buxoriy",
+          "book": "Kitob ahodis al-anbiyo",
+          "chapter": null,
+          "number": "3353, 3374",
+          "numbering": "Muhammad Fuod Abdulboqiy",
+          "narrator": "Abu Hurayra",
+          "authenticity": {
+            "grade": "sahih",
+            "by": "Buxoriy (Sahih kitobiga kiritgan)"
+          },
+          "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+          "verified": true
+        },
+        "also_in": [
+          {
+            "type": "hadith",
+            "collection": "Muslim",
+            "book": "Kitob al-foza'il",
+            "chapter": null,
+            "number": "2378",
+            "numbering": "Muhammad Fuod Abdulboqiy",
+            "narrator": "Abu Hurayra",
+            "authenticity": {
+              "grade": "sahih",
+              "by": "Muslim (Sahih kitobiga kiritgan)"
+            },
+            "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "Me'roj hadisida: «...uchinchi osmonda Yusufni ko'rdim, unga go'zallikning yarmi berilgan edi.»",
+        "arabic": null,
+        "grade": "sahih",
+        "source": {
+          "type": "hadith",
+          "collection": "Muslim",
+          "book": "Kitob al-iymon",
+          "chapter": null,
+          "number": "162",
+          "numbering": "Muhammad Fuod Abdulboqiy",
+          "narrator": "Anas ibn Molik",
+          "authenticity": {
+            "grade": "sahih",
+            "by": "Muslim (Sahih kitobiga kiritgan)"
+          },
+          "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+          "verified": true
+        }
+      },
+      {
+        "text": "Agar men Yusuf zindonda qolgan muddatcha qolganimda, chaqiruvchiga (darhol) javob bergan bo'lardim.",
+        "arabic": null,
+        "grade": "sahih",
+        "source": {
+          "type": "hadith",
+          "collection": "Buxoriy",
+          "book": "Kitob ahodis al-anbiyo; Kitob at-tafsir",
+          "chapter": null,
+          "number": "3372, 3375, 4694",
+          "numbering": "Muhammad Fuod Abdulboqiy",
+          "narrator": "Abu Hurayra",
+          "authenticity": {
+            "grade": "sahih",
+            "by": "Buxoriy (Sahih kitobiga kiritgan)"
+          },
+          "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+          "verified": true
+        },
+        "also_in": [
+          {
+            "type": "hadith",
+            "collection": "Muslim",
+            "book": "Kitob al-iymon",
+            "chapter": null,
+            "number": "151",
+            "numbering": "Muhammad Fuod Abdulboqiy",
+            "narrator": "Abu Hurayra",
+            "authenticity": {
+              "grade": "sahih",
+              "by": "Muslim (Sahih kitobiga kiritgan)"
+            },
+            "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+            "verified": true
+          }
+        ],
+        "note": "Yusufning sabri va oqlanishini talab qilganiga maqtov."
+      }
+    ],
+    "lessons": [
+      {
+        "text": "Hasad yaqin qarindoshlar orasini ham buzadi.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 12,
+            "ayah_from": 8,
+            "ayah_to": 9,
+            "ref": "Yusuf surasi, 8–9",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "Gunohdan saqlanish uchun Allohdan panoh so'rash va qiyinchilikni afzal ko'rish.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 12,
+            "ayah_from": 23,
+            "ayah_to": null,
+            "ref": "Yusuf surasi, 23",
+            "verified": true
+          },
+          {
+            "type": "quran",
+            "surah": 12,
+            "ayah_from": 33,
+            "ayah_to": null,
+            "ref": "Yusuf surasi, 33",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "Zindon kabi og'ir sharoitda ham da'vatni to'xtatmaslik.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 12,
+            "ayah_from": 39,
+            "ayah_to": 40,
+            "ref": "Yusuf surasi, 39–40",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "Taqvo va sabr — g'alaba kaliti.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 12,
+            "ayah_from": 90,
+            "ayah_to": null,
+            "ref": "Yusuf surasi, 90",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "Qudrat qo'lga kirganda kechirimli bo'lish.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 12,
+            "ayah_from": 92,
+            "ayah_to": null,
+            "ref": "Yusuf surasi, 92",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "Ishonchli va malakali kishi mas'uliyatni so'rashi mumkin.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 12,
+            "ayah_from": 55,
+            "ayah_to": null,
+            "ref": "Yusuf surasi, 55",
+            "verified": true
+          }
+        ]
+      }
+    ],
+    "disputed": [
+      {
+        "text": "«U ham unga qasd qilar edi» (12:24) iborasining ma'nosi ixtilofli.",
+        "grade": "ixtilofli",
+        "sources": [
+          {
+            "type": "tafsir",
+            "work": "Tafsir al-Qur'on al-Azim",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": "Yusuf: 24",
+            "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Yusuf: 24 oyat tafsiri",
+            "verified": false
+          },
+          {
+            "type": "tafsir",
+            "work": "Al-Jome' li ahkom al-Qur'on",
+            "author": "Qurtubiy",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": "Yusuf: 24",
+            "ref": "Qurtubiy, «Al-Jome' li ahkom al-Qur'on», Yusuf: 24 oyat tafsiri",
+            "verified": false
+          }
+        ],
+        "views": [
+          {
+            "position": "Burhonni ko'rgani uchun qasd umuman sodir bo'lmagan («lav lo» sharti)",
+            "held_by": [
+              "[Manba tekshirilishi kerak]"
+            ],
+            "grade": "ixtilofli",
+            "sources": [
+              {
+                "type": "tafsir",
+                "work": "Al-Jome' li ahkom al-Qur'on",
+                "author": "Qurtubiy",
+                "edition": null,
+                "volume": null,
+                "page": null,
+                "on_ayah": "Yusuf: 24",
+                "ref": "Qurtubiy, «Al-Jome' li ahkom al-Qur'on», Yusuf: 24 oyat tafsiri",
+                "verified": false
+              }
+            ],
+            "needs_source": true
+          },
+          {
+            "position": "Qalbdagi tabiiy moyillik bo'lib, amalga oshmagan",
+            "held_by": [
+              "[Manba tekshirilishi kerak]"
+            ],
+            "grade": "ixtilofli",
+            "sources": [
+              {
+                "type": "tafsir",
+                "work": "Tafsir al-Qur'on al-Azim",
+                "author": "Ibn Kasir",
+                "edition": null,
+                "volume": null,
+                "page": null,
+                "on_ayah": "Yusuf: 24",
+                "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Yusuf: 24 oyat tafsiri",
+                "verified": false
+              }
+            ],
+            "needs_source": true
+          }
+        ]
+      },
+      {
+        "text": "«Burhon» nima ekani (Ya'qubning surati ko'rinishi va h.k.) haqidagi rivoyatlar isroiliyyotdan; Qur'onda tafsili yo'q.",
+        "grade": "isroiliyyot",
+        "sources": [
+          {
+            "type": "tafsir",
+            "work": "Tafsir al-Qur'on al-Azim",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": "Yusuf: 24",
+            "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Yusuf: 24 oyat tafsiri",
+            "verified": false
+          }
+        ]
+      },
+      {
+        "text": "Azizning xotinining ismi Zulayxo, Azizning ismi Qitfir deyiladi; bu Qur'on va sahih hadisda kelmagan.",
+        "grade": "isroiliyyot",
+        "sources": [
+          {
+            "type": "tafsir",
+            "work": "Tafsir al-Qur'on al-Azim",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": "Yusuf: 21",
+            "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Yusuf: 21 oyat tafsiri",
+            "verified": false
+          },
+          {
+            "type": "tarix",
+            "work": "Qisas al-anbiyo",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": null,
+            "ref": "Ibn Kasir, «Qisas al-anbiyo», Yusuf qissasi",
+            "verified": false
+          }
+        ]
+      },
+      {
+        "text": "Yusufning keyinchalik Zulayxoga uylangani haqidagi rivoyatlar sahih manbada yo'q.",
+        "grade": "isroiliyyot",
+        "sources": [
+          {
+            "type": "tarix",
+            "work": "Qisas al-anbiyo",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": null,
+            "ref": "Ibn Kasir, «Qisas al-anbiyo», Yusuf qissasi",
+            "verified": false
+          }
+        ]
+      },
+      {
+        "text": "«Ayolning ahlidan bo'lgan guvoh» (12:26) beshikdagi go'dak bo'lgani haqidagi rivoyat zaif; sahih hadisda beshikda gapirganlar sifatida boshqalar zikr qilinadi.",
+        "grade": "zaif",
+        "sources": [
+          {
+            "type": "tafsir",
+            "work": "Tafsir al-Qur'on al-Azim",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": "Yusuf: 26",
+            "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Yusuf: 26 oyat tafsiri",
+            "verified": false
+          },
+          {
+            "type": "hadith",
+            "collection": "Buxoriy",
+            "book": "Kitob ahodis al-anbiyo",
+            "chapter": null,
+            "number": "3436",
+            "numbering": "Muhammad Fuod Abdulboqiy",
+            "narrator": "Abu Hurayra",
+            "authenticity": {
+              "grade": "sahih",
+              "by": "Buxoriy (Sahih kitobiga kiritgan)"
+            },
+            "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "Zindonda qolgan yillari («bir necha yil», 12:42) — 7, 9 yoki 12 yil degan turli qavllar bor.",
+        "grade": "ixtilofli",
+        "sources": [
+          {
+            "type": "tafsir",
+            "work": "Tafsir al-Qur'on al-Azim",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": "Yusuf: 42",
+            "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Yusuf: 42 oyat tafsiri",
+            "verified": false
+          }
+        ]
+      }
+    ],
+    "bibliography": [
+      {
+        "key": "tanzil-uthmani",
+        "title": "Qur'oni Karim, Usmoniy matn (Tanzil Project, v1.1)",
+        "author": "Tanzil Project",
+        "edition": "tanzil.net, CC BY 3.0"
+      },
+      {
+        "key": "anbiyolar-draft",
+        "title": "O'zbekcha ma'no tarjimasi — loyiha ishchi tarjimasi (mutaxassis tekshiruvi talab qilinadi)"
+      },
+      {
+        "key": "bukhari",
+        "title": "Al-Jome' as-sahih",
+        "author": "Imom Buxoriy"
+      },
+      {
+        "key": "muslim",
+        "title": "Al-Musnad as-sahih",
+        "author": "Imom Muslim"
+      },
+      {
+        "key": "ibn-kathir-tafsir",
+        "title": "Tafsir al-Qur'on al-Azim",
+        "author": "Ibn Kasir"
+      },
+      {
+        "key": "qurtubi",
+        "title": "Al-Jome' li ahkom al-Qur'on",
+        "author": "Qurtubiy"
+      },
+      {
+        "key": "ibn-kathir-qisas",
+        "title": "Qisas al-anbiyo",
+        "author": "Ibn Kasir"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1781 @@
+{
+  "id": "muso",
+  "name": {
+    "uz": "Muso",
+    "ar": "موسى"
+  },
+  "honorific": "alayhissalom",
+  "status": "draft",
+  "updated": "2026-11-30",
+  "sections": {
+    "identity": {
+      "titles": [
+        {
+          "text": "Alloh u bilan haqiqatan so'zlashgan (Kalimulloh).",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 4,
+              "ayah_from": 164,
+              "ayah_to": null,
+              "ref": "Niso surasi, 164",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Alloh uni risolatlari va kalomi bilan odamlar uzra tanladi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 7,
+              "ayah_from": 144,
+              "ayah_to": null,
+              "ref": "A'rof surasi, 144",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Ixlosli (tanlangan), rasul va payg'ambar edi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 19,
+              "ayah_from": 51,
+              "ayah_to": null,
+              "ref": "Maryam surasi, 51",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Alloh huzurida obro'li edi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 33,
+              "ayah_from": 69,
+              "ayah_to": null,
+              "ref": "Ahzob surasi, 69",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "«Kuchli va ishonchli».",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 28,
+              "ayah_from": 26,
+              "ayah_to": null,
+              "ref": "Qasas surasi, 26",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Ulul-azm payg'ambarlar qatorida alohida zikr qilinadi.",
+          "grade": "ixtilofli",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 33,
+              "ayah_from": 7,
+              "ayah_to": null,
+              "ref": "Ahzob surasi, 7",
+              "verified": true
+            },
+            {
+              "type": "quran",
+              "surah": 42,
+              "ayah_from": 13,
+              "ayah_to": null,
+              "ref": "Shuro surasi, 13",
+              "verified": true
+            }
+          ],
+          "note": "Ulul-azm kimlar ekani ixtilofli."
+        },
+        {
+          "text": "Qiyomatda odamlar unga: «Sen Musosan, Alloh seni risolatlari va kalomi bilan odamlar uzra afzal qildi», deydilar.",
+          "grade": "sahih",
+          "sources": [
+            {
+              "type": "hadith",
+              "collection": "Buxoriy",
+              "book": "Kitob ahodis al-anbiyo; Kitob at-tafsir",
+              "chapter": null,
+              "number": "3340, 4712",
+              "numbering": "Muhammad Fuod Abdulboqiy",
+              "narrator": "Abu Hurayra",
+              "authenticity": {
+                "grade": "sahih",
+                "by": "Buxoriy (Sahih kitobiga kiritgan)"
+              },
+              "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+              "verified": true
+            },
+            {
+              "type": "hadith",
+              "collection": "Muslim",
+              "book": "Kitob al-iymon",
+              "chapter": null,
+              "number": "194",
+              "numbering": "Muhammad Fuod Abdulboqiy",
+              "narrator": "Abu Hurayra",
+              "authenticity": {
+                "grade": "sahih",
+                "by": "Muslim (Sahih kitobiga kiritgan)"
+              },
+              "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "quran_mentions": {
+        "count": 136,
+        "method": "Tanzil Usmoniy matnida harakatlar olib tashlanib, «موسى» shakl(lar)i old qo'shimchalar (و، ف، يا، ل، ب، ك) va tanwinli alif bilan avtomatik sanaldi. Skript: scripts/count-mentions.mjs",
+        "verified": true
+      }
+    },
+    "lineage": {
+      "nasab": [
+        {
+          "text": "Bani Isroildan; onasiga uni daryoga tashlash ilhom qilingan.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 28,
+              "ayah_from": 7,
+              "ayah_to": null,
+              "ref": "Qasas surasi, 7",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Opasi uning izidan borgan.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 28,
+              "ayah_from": 11,
+              "ayah_to": null,
+              "ref": "Qasas surasi, 11",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Akasi Horun unga vazir qilib berilgan; ikkalasi bir onadan.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 20,
+              "ayah_from": 29,
+              "ayah_to": 30,
+              "ref": "Toho surasi, 29–30",
+              "verified": true
+            },
+            {
+              "type": "quran",
+              "surah": 20,
+              "ayah_from": 94,
+              "ayah_to": null,
+              "ref": "Toho surasi, 94",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Madyandagi keksa kishining qiziga uylangan.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 28,
+              "ayah_from": 27,
+              "ayah_to": null,
+              "ref": "Qasas surasi, 27",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Otasining ismi Imron (Amrom) ekani tarix kitoblarida keladi.",
+          "grade": "ixtilofli",
+          "sources": [
+            {
+              "type": "tarix",
+              "work": "Qisas al-anbiyo",
+              "author": "Ibn Kasir",
+              "edition": null,
+              "volume": null,
+              "page": null,
+              "on_ayah": null,
+              "ref": "Ibn Kasir, «Qisas al-anbiyo», Muso qissasi",
+              "verified": false
+            }
+          ]
+        }
+      ],
+      "place": [
+        {
+          "text": "Misrda tug'ilib, Fir'avn saroyida o'sdi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 28,
+              "ayah_from": 7,
+              "ayah_to": 13,
+              "ref": "Qasas surasi, 7–13",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Madyanga qochdi va u yerda yillar yashadi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 28,
+              "ayah_from": 22,
+              "ayah_to": 28,
+              "ref": "Qasas surasi, 22–28",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Tur tomonida, Tuvo vodiysida vahiy qilindi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 28,
+              "ayah_from": 29,
+              "ayah_to": 30,
+              "ref": "Qasas surasi, 29–30",
+              "verified": true
+            },
+            {
+              "type": "quran",
+              "surah": 20,
+              "ayah_from": 12,
+              "ayah_to": null,
+              "ref": "Toho surasi, 12",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Bani Isroil muqaddas yerga kirishdan bosh tortgach, qirq yil sahroda adashib yurdi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 5,
+              "ayah_from": 21,
+              "ayah_to": 26,
+              "ref": "Moida surasi, 21–26",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "region_ids": [
+        "misr",
+        "madyan",
+        "sinay"
+      ],
+      "people": [
+        {
+          "text": "Fir'avn yer yuzida kibr qilgan, xalqini firqalarga bo'lib, Bani Isroilni ezgan edi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 28,
+              "ayah_from": 4,
+              "ayah_to": null,
+              "ref": "Qasas surasi, 4",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Fir'avn «Men sizlarning eng oliy Robbingizman» degan.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 79,
+              "ayah_from": 24,
+              "ayah_to": null,
+              "ref": "Nozi'ot surasi, 24",
+              "verified": true
+            }
+          ]
+        }
+      ]
+    },
+    "era": {
+      "relative": [
+        {
+          "text": "Yusufdan keyin: «Ilgari sizlarga Yusuf ochiq hujjatlar bilan kelgan edi».",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 40,
+              "ayah_from": 34,
+              "ayah_to": null,
+              "ref": "G'ofir surasi, 34",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Dovuddan oldin: Bani Isroil podshoh so'ragan voqea «Musodan keyin» bo'lgan.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 2,
+              "ayah_from": 246,
+              "ayah_to": null,
+              "ref": "Baqara surasi, 246",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "after": [
+        "yusuf"
+      ],
+      "before": [
+        "dovud"
+      ],
+      "contemporaries": [
+        "horun"
+      ]
+    },
+    "dawah": {
+      "message": [
+        {
+          "text": "Fir'avnga: «Bani Isroilni biz bilan qo'yib yubor», dedi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 20,
+              "ayah_from": 47,
+              "ayah_to": null,
+              "ref": "Toho surasi, 47",
+              "verified": true
+            },
+            {
+              "type": "quran",
+              "surah": 26,
+              "ayah_from": 17,
+              "ayah_to": null,
+              "ref": "Shuaro surasi, 17",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Fir'avnga yumshoq so'z bilan borishga buyurildi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 20,
+              "ayah_from": 43,
+              "ayah_to": 44,
+              "ref": "Toho surasi, 43–44",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Fir'avnni poklanishga va Robbisiga hidoyatga chaqirdi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 79,
+              "ayah_from": 17,
+              "ayah_to": 19,
+              "ref": "Nozi'ot surasi, 17–19",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Qavmiga: «Allohdan yordam so'ranglar va sabr qilinglar. Yer Allohnikidir», dedi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 7,
+              "ayah_from": 128,
+              "ayah_to": null,
+              "ref": "A'rof surasi, 128",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "response": [
+        {
+          "text": "Fir'avn uni sehrgar dedi va sehrgarlarni to'pladi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 7,
+              "ayah_from": 109,
+              "ayah_to": 112,
+              "ref": "A'rof surasi, 109–112",
+              "verified": true
+            },
+            {
+              "type": "quran",
+              "surah": 26,
+              "ayah_from": 34,
+              "ayah_to": 37,
+              "ref": "Shuaro surasi, 34–37",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Sehrgarlar haqni ko'rib, sajdaga yiqildilar va iymon keltirdilar; Fir'avn ularni qo'l-oyog'ini kesish bilan tahdid qildi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 7,
+              "ayah_from": 120,
+              "ayah_to": 124,
+              "ref": "A'rof surasi, 120–124",
+              "verified": true
+            },
+            {
+              "type": "quran",
+              "surah": 20,
+              "ayah_from": 70,
+              "ayah_to": 71,
+              "ref": "Toho surasi, 70–71",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Bani Isroil uning yo'qligida buzoqqa ibodat qildi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 20,
+              "ayah_from": 85,
+              "ayah_to": 88,
+              "ref": "Toho surasi, 85–88",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "«Allohni ochiq ko'rmagunimizcha senga iymon keltirmaymiz», dedilar.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 2,
+              "ayah_from": 55,
+              "ayah_to": null,
+              "ref": "Baqara surasi, 55",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Muqaddas yerga kirishdan bosh tortib: «Sen va Robbing borib urushinglar», dedilar.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 5,
+              "ayah_from": 22,
+              "ayah_to": 24,
+              "ref": "Moida surasi, 22–24",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Bani Isroildan ayrimlari Musoga ozor berdilar.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 33,
+              "ayah_from": 69,
+              "ayah_to": null,
+              "ref": "Ahzob surasi, 69",
+              "verified": true
+            },
+            {
+              "type": "quran",
+              "surah": 61,
+              "ayah_from": 5,
+              "ayah_to": null,
+              "ref": "Sof surasi, 5",
+              "verified": true
+            }
+          ]
+        }
+      ]
+    },
+    "miracles": [
+      {
+        "text": "Hassasi ilonga aylandi.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 20,
+            "ayah_from": 20,
+            "ayah_to": null,
+            "ref": "Toho surasi, 20",
+            "verified": true
+          },
+          {
+            "type": "quran",
+            "surah": 7,
+            "ayah_from": 107,
+            "ayah_to": null,
+            "ref": "A'rof surasi, 107",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "Qo'li qo'ltig'idan oppoq bo'lib chiqdi.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 20,
+            "ayah_from": 22,
+            "ayah_to": null,
+            "ref": "Toho surasi, 22",
+            "verified": true
+          },
+          {
+            "type": "quran",
+            "surah": 7,
+            "ayah_from": 108,
+            "ayah_to": null,
+            "ref": "A'rof surasi, 108",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "Unga to'qqizta ochiq oyat berildi.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 17,
+            "ayah_from": 101,
+            "ayah_to": null,
+            "ref": "Isro surasi, 101",
+            "verified": true
+          },
+          {
+            "type": "quran",
+            "surah": 27,
+            "ayah_from": 12,
+            "ayah_to": null,
+            "ref": "Naml surasi, 12",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "To'fon, chigirtka, bit, qurbaqa va qon ochiq oyatlar sifatida yuborildi.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 7,
+            "ayah_from": 133,
+            "ayah_to": null,
+            "ref": "A'rof surasi, 133",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "Hassa bilan urilganda dengiz yorildi.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 26,
+            "ayah_from": 63,
+            "ayah_to": null,
+            "ref": "Shuaro surasi, 63",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "Toshdan o'n ikki buloq otilib chiqdi.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 2,
+            "ayah_from": 60,
+            "ayah_to": null,
+            "ref": "Baqara surasi, 60",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "Bani Isroilga mann va salvo tushirildi, bulut soya qilindi.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 2,
+            "ayah_from": 57,
+            "ayah_to": null,
+            "ref": "Baqara surasi, 57",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "Tur tog'i ular ustiga ko'tarildi.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 2,
+            "ayah_from": 63,
+            "ayah_to": null,
+            "ref": "Baqara surasi, 63",
+            "verified": true
+          },
+          {
+            "type": "quran",
+            "surah": 7,
+            "ayah_from": 171,
+            "ayah_to": null,
+            "ref": "A'rof surasi, 171",
+            "verified": true
+          }
+        ]
+      }
+    ],
+    "events": [
+      {
+        "title": "Tug'ilishi va daryoga tashlanishi",
+        "claims": [
+          {
+            "text": "Onasiga uni emizib, xavf tug'ilganda daryoga tashlash ilhom qilindi; Fir'avn ahli uni oldi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 28,
+                "ayah_from": 7,
+                "ayah_to": 8,
+                "ref": "Qasas surasi, 7–8",
+                "verified": true
+              }
+            ]
+          },
+          {
+            "text": "Fir'avnning xotini: «Ko'zimning quvonchi, uni o'ldirmanglar», dedi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 28,
+                "ayah_from": 9,
+                "ayah_to": null,
+                "ref": "Qasas surasi, 9",
+                "verified": true
+              }
+            ]
+          },
+          {
+            "text": "Boshqa enagalarni qabul qilmadi va onasiga qaytarildi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 28,
+                "ayah_from": 12,
+                "ayah_to": 13,
+                "ref": "Qasas surasi, 12–13",
+                "verified": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Misrlikning o'ldirilishi va Madyanga qochish",
+        "claims": [
+          {
+            "text": "Ikki kishi urishayotganda, misrlikni mushtladi va u o'ldi. Muso: «Bu shaytonning ishidan», dedi va istig'for aytdi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 28,
+                "ayah_from": 15,
+                "ayah_to": 16,
+                "ref": "Qasas surasi, 15–16",
+                "verified": true
+              }
+            ]
+          },
+          {
+            "text": "Uni o'ldirishga maslahat qilinayotganini eshitib, Madyanga qochdi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 28,
+                "ayah_from": 20,
+                "ayah_to": 22,
+                "ref": "Qasas surasi, 20–22",
+                "verified": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Madyanda",
+        "claims": [
+          {
+            "text": "Ikki qizning qo'ylarini sug'orib berdi va «Robbim, menga tushiradigan har qanday yaxshilikka muhtojman», dedi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 28,
+                "ayah_from": 23,
+                "ayah_to": 24,
+                "ref": "Qasas surasi, 23–24",
+                "verified": true
+              }
+            ]
+          },
+          {
+            "text": "Keksa kishi unga sakkiz yoki o'n yil ishlash evaziga qizini nikohlab berdi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 28,
+                "ayah_from": 26,
+                "ayah_to": 28,
+                "ref": "Qasas surasi, 26–28",
+                "verified": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Tur tog'ida vahiy",
+        "claims": [
+          {
+            "text": "Oilasi bilan qaytayotganda olov ko'rdi; Tuvo vodiysida unga nido qilindi: «Men Allohman».",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 28,
+                "ayah_from": 29,
+                "ayah_to": 30,
+                "ref": "Qasas surasi, 29–30",
+                "verified": true
+              },
+              {
+                "type": "quran",
+                "surah": 20,
+                "ayah_from": 9,
+                "ayah_to": 14,
+                "ref": "Toho surasi, 9–14",
+                "verified": true
+              }
+            ]
+          },
+          {
+            "text": "Akasi Horunni vazir qilib berishni so'radi va duosi qabul qilindi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 20,
+                "ayah_from": 25,
+                "ayah_to": 36,
+                "ref": "Toho surasi, 25–36",
+                "verified": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Fir'avn va sehrgarlar",
+        "claims": [
+          {
+            "text": "Sehrgarlar arqon va hassalarini tashladilar; Musoning hassasi ularning yasaganlarini yutib yubordi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 7,
+                "ayah_from": 115,
+                "ayah_to": 118,
+                "ref": "A'rof surasi, 115–118",
+                "verified": true
+              },
+              {
+                "type": "quran",
+                "surah": 20,
+                "ayah_from": 65,
+                "ayah_to": 69,
+                "ref": "Toho surasi, 65–69",
+                "verified": true
+              }
+            ]
+          },
+          {
+            "text": "Sehrgarlar sajdaga yiqilib: «Olamlar Robbiga iymon keltirdik», dedilar.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 7,
+                "ayah_from": 120,
+                "ayah_to": 122,
+                "ref": "A'rof surasi, 120–122",
+                "verified": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Fir'avnning g'arq bo'lishi",
+        "claims": [
+          {
+            "text": "Bani Isroil tunda chiqdi; dengiz yorilib, har bir bo'lagi ulug' tog'dek bo'ldi. Muso va u bilan birga bo'lganlar qutqarildi, boshqalar g'arq qilindi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 26,
+                "ayah_from": 52,
+                "ayah_to": 66,
+                "ref": "Shuaro surasi, 52–66",
+                "verified": true
+              }
+            ]
+          },
+          {
+            "text": "Fir'avn g'arq bo'layotganda iymon keltirdim dedi; unga «Endimi?!» deyildi va tanasi keyingilarga oyat qilib qutqarildi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 10,
+                "ayah_from": 90,
+                "ayah_to": 92,
+                "ref": "Yunus surasi, 90–92",
+                "verified": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Qirq kecha va Tavrot",
+        "claims": [
+          {
+            "text": "Muso qirq kechaga va'dalashildi; ketishidan oldin Horunni o'rinbosar qildi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 7,
+                "ayah_from": 142,
+                "ayah_to": null,
+                "ref": "A'rof surasi, 142",
+                "verified": true
+              }
+            ]
+          },
+          {
+            "text": "Allohni ko'rishni so'radi; tog'ga tajalli bo'lganda tog' parchalandi va Muso hushidan ketdi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 7,
+                "ayah_from": 143,
+                "ayah_to": null,
+                "ref": "A'rof surasi, 143",
+                "verified": true
+              }
+            ]
+          },
+          {
+            "text": "Unga lavhalarda har bir narsadan nasihat va tafsil yozib berildi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 7,
+                "ayah_from": 145,
+                "ayah_to": null,
+                "ref": "A'rof surasi, 145",
+                "verified": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Buzoq fitnasi",
+        "claims": [
+          {
+            "text": "Somiriy zeb-ziynatdan buzoq yasadi va qavm unga ibodat qildi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 20,
+                "ayah_from": 85,
+                "ayah_to": 88,
+                "ref": "Toho surasi, 85–88",
+                "verified": true
+              }
+            ]
+          },
+          {
+            "text": "Muso g'azab bilan qaytib, Horunning boshidan tutdi; so'ng Somiriyni haydadi va buzoqni kuydirib, dengizga sochdi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 20,
+                "ayah_from": 92,
+                "ayah_to": 97,
+                "ref": "Toho surasi, 92–97",
+                "verified": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Sigir qissasi",
+        "claims": [
+          {
+            "text": "Qotilni aniqlash uchun sigir so'yish buyurildi; ular ko'p savol bilan ishni qiyinlashtirdilar.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 2,
+                "ayah_from": 67,
+                "ayah_to": 73,
+                "ref": "Baqara surasi, 67–73",
+                "verified": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Tih — qirq yil",
+        "claims": [
+          {
+            "text": "Muqaddas yerga kirishdan bosh tortganlari uchun qirq yil yerda adashib yurishga mahkum qilindilar.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 5,
+                "ayah_from": 26,
+                "ayah_to": null,
+                "ref": "Moida surasi, 26",
+                "verified": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Xizr bilan uchrashuv",
+        "claims": [
+          {
+            "text": "Ikki dengiz qo'shilgan joyda Allohning ilm berilgan bandasi bilan uchrashdi va undan ilm o'rgandi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 18,
+                "ayah_from": 60,
+                "ayah_to": 82,
+                "ref": "Kahf surasi, 60–82",
+                "verified": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Qorun",
+        "claims": [
+          {
+            "text": "Musoning qavmidan bo'lgan Qorun boyligi bilan mag'rurlandi va Alloh uni uyi bilan yerga yuttirdi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 28,
+                "ayah_from": 76,
+                "ayah_to": 81,
+                "ref": "Qasas surasi, 76–81",
+                "verified": true
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "scripture": {
+      "books": [
+        "tavrot",
+        "suhuf"
+      ],
+      "claims": [
+        {
+          "text": "Musoga kitob (Tavrot) berildi va u Bani Isroilga hidoyat qilindi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 17,
+              "ayah_from": 2,
+              "ayah_to": null,
+              "ref": "Isro surasi, 2",
+              "verified": true
+            },
+            {
+              "type": "quran",
+              "surah": 2,
+              "ayah_from": 53,
+              "ayah_to": null,
+              "ref": "Baqara surasi, 53",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Tavrotda hidoyat va nur bor.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 5,
+              "ayah_from": 44,
+              "ayah_to": null,
+              "ref": "Moida surasi, 44",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Ibrohim va Musoning sahifalari.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 87,
+              "ayah_from": 18,
+              "ayah_to": 19,
+              "ref": "A'lo surasi, 18–19",
+              "verified": true
+            },
+            {
+              "type": "quran",
+              "surah": 53,
+              "ayah_from": 36,
+              "ayah_to": null,
+              "ref": "Najm surasi, 36",
+              "verified": true
+            }
+          ]
+        }
+      ]
+    },
+    "ayat": [
+      {
+        "surah": 28,
+        "surah_name": "Qasas",
+        "ayah_from": 7,
+        "ayah_to": null,
+        "arabic": "وَأَوْحَيْنَآ إِلَىٰٓ أُمِّ مُوسَىٰٓ أَنْ أَرْضِعِيهِ فَإِذَا خِفْتِ عَلَيْهِ فَأَلْقِيهِ فِى ٱلْيَمِّ وَلَا تَخَافِى وَلَا تَحْزَنِىٓ إِنَّا رَآدُّوهُ إِلَيْكِ وَجَاعِلُوهُ مِنَ ٱلْمُرْسَلِينَ ۝٧",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "Musoning onasiga: «Uni emizgin. Agar unga xavf sezsang, uni daryoga tashla, qo'rqma va g'amgin bo'lma. Albatta, Biz uni senga qaytaruvchimiz va uni rasullardan qiluvchimiz», deb vahiy (ilhom) qildik.",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Onasiga ilhom",
+        "verified": true
+      },
+      {
+        "surah": 20,
+        "surah_name": "Toho",
+        "ayah_from": 11,
+        "ayah_to": 14,
+        "arabic": "فَلَمَّآ أَتَىٰهَا نُودِىَ يَٰمُوسَىٰٓ ۝١١ إِنِّىٓ أَنَا۠ رَبُّكَ فَٱخْلَعْ نَعْلَيْكَ إِنَّكَ بِٱلْوَادِ ٱلْمُقَدَّسِ طُوًى ۝١٢ وَأَنَا ٱخْتَرْتُكَ فَٱسْتَمِعْ لِمَا يُوحَىٰٓ ۝١٣ إِنَّنِىٓ أَنَا ٱللَّهُ لَآ إِلَٰهَ إِلَّآ أَنَا۠ فَٱعْبُدْنِى وَأَقِمِ ٱلصَّلَوٰةَ لِذِكْرِىٓ ۝١٤",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "Unga kelganda: «Ey Muso! Albatta, Men sening Robbingman. Bas, kavushlaringni yech. Albatta, sen muqaddas Tuvo vodiysidasan. Men seni tanladim, bas, vahiy qilinayotgan narsaga quloq tut. Albatta, Men Allohman, Mendan o'zga iloh yo'q. Bas, Menga ibodat qil va Meni zikr qilish uchun namozni qoim qil».",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Tuvo vodiysida nido",
+        "verified": true
+      },
+      {
+        "surah": 20,
+        "surah_name": "Toho",
+        "ayah_from": 25,
+        "ayah_to": 32,
+        "arabic": "قَالَ رَبِّ ٱشْرَحْ لِى صَدْرِى ۝٢٥ وَيَسِّرْ لِىٓ أَمْرِى ۝٢٦ وَٱحْلُلْ عُقْدَةً مِّن لِّسَانِى ۝٢٧ يَفْقَهُوا۟ قَوْلِى ۝٢٨ وَٱجْعَل لِّى وَزِيرًا مِّنْ أَهْلِى ۝٢٩ هَٰرُونَ أَخِى ۝٣٠ ٱشْدُدْ بِهِۦٓ أَزْرِى ۝٣١ وَأَشْرِكْهُ فِىٓ أَمْرِى ۝٣٢",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "U dedi: «Robbim, ko'ksimni keng qil, ishimni oson qil, tilimdagi tugunni yech, so'zimni tushunsinlar. Menga ahlimdan bir vazir qil — akam Horunni. U bilan belimni mustahkamla va uni ishimga sherik qil».",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Musoning duosi",
+        "verified": true
+      },
+      {
+        "surah": 20,
+        "surah_name": "Toho",
+        "ayah_from": 43,
+        "ayah_to": 44,
+        "arabic": "ٱذْهَبَآ إِلَىٰ فِرْعَوْنَ إِنَّهُۥ طَغَىٰ ۝٤٣ فَقُولَا لَهُۥ قَوْلًا لَّيِّنًا لَّعَلَّهُۥ يَتَذَكَّرُ أَوْ يَخْشَىٰ ۝٤٤",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "Ikkalangiz Fir'avnga boringlar, albatta u haddan oshdi. Unga yumshoq so'z aytinglar, shoyad eslatma olsa yoki qo'rqsa.",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Yumshoq so'z",
+        "verified": true
+      },
+      {
+        "surah": 7,
+        "surah_name": "A'rof",
+        "ayah_from": 117,
+        "ayah_to": 122,
+        "arabic": "وَأَوْحَيْنَآ إِلَىٰ مُوسَىٰٓ أَنْ أَلْقِ عَصَاكَ فَإِذَا هِىَ تَلْقَفُ مَا يَأْفِكُونَ ۝١١٧ فَوَقَعَ ٱلْحَقُّ وَبَطَلَ مَا كَانُوا۟ يَعْمَلُونَ ۝١١٨ فَغُلِبُوا۟ هُنَالِكَ وَٱنقَلَبُوا۟ صَٰغِرِينَ ۝١١٩ وَأُلْقِىَ ٱلسَّحَرَةُ سَٰجِدِينَ ۝١٢٠ قَالُوٓا۟ ءَامَنَّا بِرَبِّ ٱلْعَٰلَمِينَ ۝١٢١ رَبِّ مُوسَىٰ وَهَٰرُونَ ۝١٢٢",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "Musoga: «Hassangni tashla», deb vahiy qildik. Bas, u ularning yolg'on yasaganlarini yutib yubora boshladi. Haq ro'yobga chiqdi va ular qilgan narsalar botil bo'ldi. Ular o'sha yerda mag'lub bo'ldilar va xor bo'lib qaytdilar. Sehrgarlar sajdaga yiqildilar. Ular: «Olamlar Robbiga iymon keltirdik — Muso va Horunning Robbiga», dedilar.",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Sehrgarlarning iymoni",
+        "verified": true
+      },
+      {
+        "surah": 26,
+        "surah_name": "Shuaro",
+        "ayah_from": 61,
+        "ayah_to": 63,
+        "arabic": "فَلَمَّا تَرَٰٓءَا ٱلْجَمْعَانِ قَالَ أَصْحَٰبُ مُوسَىٰٓ إِنَّا لَمُدْرَكُونَ ۝٦١ قَالَ كَلَّآ إِنَّ مَعِىَ رَبِّى سَيَهْدِينِ ۝٦٢ فَأَوْحَيْنَآ إِلَىٰ مُوسَىٰٓ أَنِ ٱضْرِب بِّعَصَاكَ ٱلْبَحْرَ فَٱنفَلَقَ فَكَانَ كُلُّ فِرْقٍ كَٱلطَّوْدِ ٱلْعَظِيمِ ۝٦٣",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "Ikki jamoa bir-birini ko'rganda, Musoning sheriklari: «Albatta, biz quvib yetiluvchimiz», dedilar. U: «Yo'q! Albatta, Robbim men bilan, U meni yo'lga soladi», dedi. Bas, Musoga: «Hassang bilan dengizni ur», deb vahiy qildik. U yorildi va har bir bo'lagi ulug' tog'dek bo'ldi.",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Dengizning yorilishi",
+        "verified": true
+      },
+      {
+        "surah": 10,
+        "surah_name": "Yunus",
+        "ayah_from": 90,
+        "ayah_to": 92,
+        "arabic": "وَجَٰوَزْنَا بِبَنِىٓ إِسْرَٰٓءِيلَ ٱلْبَحْرَ فَأَتْبَعَهُمْ فِرْعَوْنُ وَجُنُودُهُۥ بَغْيًا وَعَدْوًا حَتَّىٰٓ إِذَآ أَدْرَكَهُ ٱلْغَرَقُ قَالَ ءَامَنتُ أَنَّهُۥ لَآ إِلَٰهَ إِلَّا ٱلَّذِىٓ ءَامَنَتْ بِهِۦ بَنُوٓا۟ إِسْرَٰٓءِيلَ وَأَنَا۠ مِنَ ٱلْمُسْلِمِينَ ۝٩٠ ءَآلْـَٰٔنَ وَقَدْ عَصَيْتَ قَبْلُ وَكُنتَ مِنَ ٱلْمُفْسِدِينَ ۝٩١ فَٱلْيَوْمَ نُنَجِّيكَ بِبَدَنِكَ لِتَكُونَ لِمَنْ خَلْفَكَ ءَايَةً وَإِنَّ كَثِيرًا مِّنَ ٱلنَّاسِ عَنْ ءَايَٰتِنَا لَغَٰفِلُونَ ۝٩٢",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "Bani Isroilni dengizdan o'tkazdik. Fir'avn va uning askarlari zulm va adovat bilan ularning ortidan tushdi. Toki g'arq bo'lish uni tutganda: «Bani Isroil iymon keltirgan Zotdan o'zga iloh yo'q ekaniga iymon keltirdim va men musulmonlardanman», dedi. «Endimi?! Holbuki, ilgari osiy bo'lding va buzg'unchilardan eding. Bugun seni — tanangni qutqaramiz, toki sendan keyingilarga oyat bo'lgin. Albatta, odamlarning ko'pi oyatlarimizdan g'ofildirlar».",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Fir'avnning so'nggi damlari",
+        "verified": true
+      },
+      {
+        "surah": 7,
+        "surah_name": "A'rof",
+        "ayah_from": 143,
+        "ayah_to": null,
+        "arabic": "وَلَمَّا جَآءَ مُوسَىٰ لِمِيقَٰتِنَا وَكَلَّمَهُۥ رَبُّهُۥ قَالَ رَبِّ أَرِنِىٓ أَنظُرْ إِلَيْكَ قَالَ لَن تَرَىٰنِى وَلَٰكِنِ ٱنظُرْ إِلَى ٱلْجَبَلِ فَإِنِ ٱسْتَقَرَّ مَكَانَهُۥ فَسَوْفَ تَرَىٰنِى فَلَمَّا تَجَلَّىٰ رَبُّهُۥ لِلْجَبَلِ جَعَلَهُۥ دَكًّا وَخَرَّ مُوسَىٰ صَعِقًا فَلَمَّآ أَفَاقَ قَالَ سُبْحَٰنَكَ تُبْتُ إِلَيْكَ وَأَنَا۠ أَوَّلُ ٱلْمُؤْمِنِينَ ۝١٤٣",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "Muso belgilangan vaqtimizga kelganda va Robbisi u bilan so'zlashganda: «Robbim, menga (O'zingni) ko'rsat, Senga qarayin», dedi. (Alloh): «Meni hech ko'rmaysan. Lekin tog'ga qara, agar u o'z joyida tursa, Meni ko'rasan», dedi. Robbisi tog'ga tajalli qilganda, uni parcha-parcha qildi va Muso hushidan ketib yiqildi. O'ziga kelgach: «Sen poksan! Senga tavba qildim va men mo'minlarning birinchisiman», dedi.",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Allohni ko'rishni so'rashi",
+        "verified": true
+      },
+      {
+        "surah": 4,
+        "surah_name": "Niso",
+        "ayah_from": 164,
+        "ayah_to": null,
+        "arabic": "وَرُسُلًا قَدْ قَصَصْنَٰهُمْ عَلَيْكَ مِن قَبْلُ وَرُسُلًا لَّمْ نَقْصُصْهُمْ عَلَيْكَ وَكَلَّمَ ٱللَّهُ مُوسَىٰ تَكْلِيمًا ۝١٦٤",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "Ilgari senga qissalarini aytib berganimiz rasullarni va senga qissalarini aytib bermaganimiz rasullarni (yubordik). Va Alloh Muso bilan haqiqatan so'zlashdi.",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Kalimulloh",
+        "verified": true
+      },
+      {
+        "surah": 18,
+        "surah_name": "Kahf",
+        "ayah_from": 65,
+        "ayah_to": 66,
+        "arabic": "فَوَجَدَا عَبْدًا مِّنْ عِبَادِنَآ ءَاتَيْنَٰهُ رَحْمَةً مِّنْ عِندِنَا وَعَلَّمْنَٰهُ مِن لَّدُنَّا عِلْمًا ۝٦٥ قَالَ لَهُۥ مُوسَىٰ هَلْ أَتَّبِعُكَ عَلَىٰٓ أَن تُعَلِّمَنِ مِمَّا عُلِّمْتَ رُشْدًا ۝٦٦",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "Bas, ular bandalarimizdan bir bandani topdilar — unga O'z huzurimizdan rahmat berib, O'z huzurimizdan ilm o'rgatgan edik. Muso unga: «Senga o'rgatilgan to'g'ri yo'l (ilmidan) menga o'rgatishing uchun senga ergashsam bo'ladimi?» dedi.",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Xizr bilan uchrashuv",
+        "verified": true
+      }
+    ],
+    "hadiths": [
+      {
+        "text": "Muso Bani Isroilga xutba qilayotganda, «Eng olim kim?» deb so'raldi, u «Men», dedi. Alloh uni ilmni Allohga qaytarmagani uchun itob qildi va ikki dengiz qo'shilgan joydagi bandasi borligini vahiy qildi... (Muso va Xizr haqidagi uzun hadisning mazmuni)",
+        "arabic": null,
+        "grade": "sahih",
+        "source": {
+          "type": "hadith",
+          "collection": "Buxoriy",
+          "book": "Kitob al-ilm; Kitob ahodis al-anbiyo; Kitob at-tafsir",
+          "chapter": null,
+          "number": "122, 3401, 4725",
+          "numbering": "Muhammad Fuod Abdulboqiy",
+          "narrator": "Ubay ibn Ka'b (Ibn Abbos orqali)",
+          "authenticity": {
+            "grade": "sahih",
+            "by": "Buxoriy (Sahih kitobiga kiritgan)"
+          },
+          "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+          "verified": true
+        },
+        "also_in": [
+          {
+            "type": "hadith",
+            "collection": "Muslim",
+            "book": "Kitob al-foza'il",
+            "chapter": null,
+            "number": "2380",
+            "numbering": "Muhammad Fuod Abdulboqiy",
+            "narrator": "Ubay ibn Ka'b",
+            "authenticity": {
+              "grade": "sahih",
+              "by": "Muslim (Sahih kitobiga kiritgan)"
+            },
+            "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "Bani Isroil yalang'och yuvinar edi, Muso esa yolg'iz yuvinardi. Ular «Musoni bizga qo'shilib yuvinishdan faqat churrasi to'smoqda», dedilar. Bir kuni u kiyimini toshga qo'ydi, tosh kiyimini olib qochdi... ular uni ko'rib, «Allohga qasamki, Musoda hech qanday nuqson yo'q», dedilar. (hadisning mazmuni; Ahzob 69 ga ishora)",
+        "arabic": null,
+        "grade": "sahih",
+        "source": {
+          "type": "hadith",
+          "collection": "Buxoriy",
+          "book": "Kitob al-g'usl; Kitob ahodis al-anbiyo",
+          "chapter": null,
+          "number": "278, 3404",
+          "numbering": "Muhammad Fuod Abdulboqiy",
+          "narrator": "Abu Hurayra",
+          "authenticity": {
+            "grade": "sahih",
+            "by": "Buxoriy (Sahih kitobiga kiritgan)"
+          },
+          "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+          "verified": true
+        },
+        "also_in": [
+          {
+            "type": "hadith",
+            "collection": "Muslim",
+            "book": "Kitob al-hayz",
+            "chapter": null,
+            "number": "339",
+            "numbering": "Muhammad Fuod Abdulboqiy",
+            "narrator": "Abu Hurayra",
+            "authenticity": {
+              "grade": "sahih",
+              "by": "Muslim (Sahih kitobiga kiritgan)"
+            },
+            "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "Payg'ambar ﷺ Madinaga kelib, yahudiylarning Oshuro kuni ro'za tutayotganini ko'rdi. Ular: «Bu yaxshi kun, Alloh shu kuni Bani Isroilni dushmanidan qutqardi va Muso ro'za tutdi», dedilar. U: «Men Musoga sizlardan haqliroqman», deb ro'za tutdi va tutishni buyurdi.",
+        "arabic": null,
+        "grade": "sahih",
+        "source": {
+          "type": "hadith",
+          "collection": "Buxoriy",
+          "book": "Kitob as-savm",
+          "chapter": null,
+          "number": "2004",
+          "numbering": "Muhammad Fuod Abdulboqiy",
+          "narrator": "Ibn Abbos",
+          "authenticity": {
+            "grade": "sahih",
+            "by": "Buxoriy (Sahih kitobiga kiritgan)"
+          },
+          "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+          "verified": true
+        },
+        "also_in": [
+          {
+            "type": "hadith",
+            "collection": "Muslim",
+            "book": "Kitob as-siyom",
+            "chapter": null,
+            "number": "1130",
+            "numbering": "Muhammad Fuod Abdulboqiy",
+            "narrator": "Ibn Abbos",
+            "authenticity": {
+              "grade": "sahih",
+              "by": "Muslim (Sahih kitobiga kiritgan)"
+            },
+            "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "Me'roj kechasi qaytishda Muso Payg'ambarimizga ﷺ ummatingga ellik namoz og'irlik qiladi, Robbingga qaytib yengillatishni so'ra, deb maslahat berdi; oxiri besh namozga tushirildi. (hadisning mazmuni)",
+        "arabic": null,
+        "grade": "sahih",
+        "source": {
+          "type": "hadith",
+          "collection": "Buxoriy",
+          "book": "Kitob bad' al-xalq; Kitob manoqib al-ansor",
+          "chapter": null,
+          "number": "3207, 3887",
+          "numbering": "Muhammad Fuod Abdulboqiy",
+          "narrator": "Molik ibn Sa'sa'a",
+          "authenticity": {
+            "grade": "sahih",
+            "by": "Buxoriy (Sahih kitobiga kiritgan)"
+          },
+          "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+          "verified": true
+        },
+        "also_in": [
+          {
+            "type": "hadith",
+            "collection": "Muslim",
+            "book": "Kitob al-iymon",
+            "chapter": null,
+            "number": "162",
+            "numbering": "Muhammad Fuod Abdulboqiy",
+            "narrator": "Anas ibn Molik",
+            "authenticity": {
+              "grade": "sahih",
+              "by": "Muslim (Sahih kitobiga kiritgan)"
+            },
+            "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+            "verified": true
+          },
+          {
+            "type": "hadith",
+            "collection": "Buxoriy",
+            "book": "Kitob as-salot",
+            "chapter": null,
+            "number": "349",
+            "numbering": "Muhammad Fuod Abdulboqiy",
+            "narrator": "Abu Zarr",
+            "authenticity": {
+              "grade": "sahih",
+              "by": "Buxoriy (Sahih kitobiga kiritgan)"
+            },
+            "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "Meni Musodan afzal qilmanglar. Qiyomat kuni odamlar hushlaridan ketadilar, men birinchi bo'lib o'zimga kelaman va Musoni Arshning bir chetini ushlab turgan holda ko'raman... (hadisning mazmuni)",
+        "arabic": null,
+        "grade": "sahih",
+        "source": {
+          "type": "hadith",
+          "collection": "Buxoriy",
+          "book": "Kitob al-xusumot; Kitob ahodis al-anbiyo",
+          "chapter": null,
+          "number": "2411, 3408",
+          "numbering": "Muhammad Fuod Abdulboqiy",
+          "narrator": "Abu Hurayra",
+          "authenticity": {
+            "grade": "sahih",
+            "by": "Buxoriy (Sahih kitobiga kiritgan)"
+          },
+          "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+          "verified": true
+        },
+        "also_in": [
+          {
+            "type": "hadith",
+            "collection": "Muslim",
+            "book": "Kitob al-foza'il",
+            "chapter": null,
+            "number": "2373",
+            "numbering": "Muhammad Fuod Abdulboqiy",
+            "narrator": "Abu Hurayra",
+            "authenticity": {
+              "grade": "sahih",
+              "by": "Muslim (Sahih kitobiga kiritgan)"
+            },
+            "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "Me'roj kechasi Qizil qum tepaligi yonida Musoning oldidan o'tdim, u qabrida turib namoz o'qiyotgan edi.",
+        "arabic": null,
+        "grade": "sahih",
+        "source": {
+          "type": "hadith",
+          "collection": "Muslim",
+          "book": "Kitob al-foza'il",
+          "chapter": null,
+          "number": "2375",
+          "numbering": "Muhammad Fuod Abdulboqiy",
+          "narrator": "Anas ibn Molik",
+          "authenticity": {
+            "grade": "sahih",
+            "by": "Muslim (Sahih kitobiga kiritgan)"
+          },
+          "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+          "verified": true
+        }
+      }
+    ],
+    "lessons": [
+      {
+        "text": "Zolim hukmdorga ham haqni yumshoq so'z bilan aytish.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 20,
+            "ayah_from": 43,
+            "ayah_to": 44,
+            "ref": "Toho surasi, 43–44",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "Alloh O'z dinini kutilmagan yo'llar bilan qo'llaydi: Muso dushmani saroyida o'sdi.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 28,
+            "ayah_from": 8,
+            "ayah_to": 9,
+            "ref": "Qasas surasi, 8–9",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "Ilmda tavoze: payg'ambar ham o'zidan ko'ra bilimli kishidan o'rganishga safar qildi.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 18,
+            "ayah_from": 60,
+            "ayah_to": 66,
+            "ref": "Kahf surasi, 60–66",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "Haqni ko'rgan kishi tahdidga qaramay iymonda sobit turishi (sehrgarlar namunasi).",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 20,
+            "ayah_from": 70,
+            "ayah_to": 73,
+            "ref": "Toho surasi, 70–73",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "Ne'matlarga noshukrlik va ko'p savol berish qiyinchilik keltiradi.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 2,
+            "ayah_from": 67,
+            "ayah_to": 71,
+            "ref": "Baqara surasi, 67–71",
+            "verified": true
+          },
+          {
+            "type": "quran",
+            "surah": 5,
+            "ayah_from": 26,
+            "ayah_to": null,
+            "ref": "Moida surasi, 26",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "O'lim kelganda qilingan tavba qabul bo'lmaydi.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 10,
+            "ayah_from": 90,
+            "ayah_to": 91,
+            "ref": "Yunus surasi, 90–91",
+            "verified": true
+          }
+        ]
+      }
+    ],
+    "disputed": [
+      {
+        "text": "Musoning zamonidagi Fir'avnning ismi (Ramses II, Merneptah va h.k.) Qur'on va sahih hadisda kelmagan; tarixchilar qarashlari turlicha.",
+        "grade": "ixtilofli",
+        "sources": [
+          {
+            "type": "tarix",
+            "work": "Qisas al-anbiyo",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": null,
+            "ref": "Ibn Kasir, «Qisas al-anbiyo», Muso qissasi",
+            "verified": false
+          }
+        ]
+      },
+      {
+        "text": "Tilidagi tugun bolaligida og'ziga cho'g' solgani sababli bo'lgani haqidagi qissa tafsirlarda keladi; sanadi sahih emas.",
+        "grade": "ixtilofli",
+        "sources": [
+          {
+            "type": "tafsir",
+            "work": "Tafsir al-Qur'on al-Azim",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": "Toho: 27",
+            "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Toho: 27 oyat tafsiri",
+            "verified": false
+          }
+        ]
+      },
+      {
+        "text": "Madyandagi keksa kishi kimligi — ixtilofli (Shuayb sahifasiga qarang).",
+        "grade": "ixtilofli",
+        "sources": [
+          {
+            "type": "tafsir",
+            "work": "Tafsir al-Qur'on al-Azim",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": "Qasas: 23",
+            "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Qasas: 23 oyat tafsiri",
+            "verified": false
+          }
+        ]
+      },
+      {
+        "text": "Misrdan chiqqan Bani Isroil soni (600 ming va h.k.) ahli kitob manbalaridan.",
+        "grade": "isroiliyyot",
+        "sources": [
+          {
+            "type": "tafsir",
+            "work": "Tafsir al-Qur'on al-Azim",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": "Shuaro: 54",
+            "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Shuaro: 54 oyat tafsiri",
+            "verified": false
+          }
+        ]
+      },
+      {
+        "text": "Dengizdan o'tgan joy (Qizil dengiz, Suvays ko'rfazi va h.k.) aniq belgilanmagan.",
+        "grade": "ixtilofli",
+        "sources": [
+          {
+            "type": "tarix",
+            "work": "Qisas al-anbiyo",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": null,
+            "ref": "Ibn Kasir, «Qisas al-anbiyo», Muso qissasi",
+            "verified": false
+          }
+        ],
+        "approximate": true
+      },
+      {
+        "text": "«Ikki dengiz qo'shilgan joy» qayerda ekani — tafsirlarda turli qavllar bor.",
+        "grade": "ixtilofli",
+        "sources": [
+          {
+            "type": "tafsir",
+            "work": "Tafsir al-Qur'on al-Azim",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": "Kahf: 60",
+            "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Kahf: 60 oyat tafsiri",
+            "verified": false
+          }
+        ]
+      },
+      {
+        "text": "Hassaning Odamdan meros qolgani va jannat daraxtidan ekani haqidagi rivoyatlar isroiliyyotdan.",
+        "grade": "isroiliyyot",
+        "sources": [
+          {
+            "type": "tarix",
+            "work": "Qisas al-anbiyo",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": null,
+            "ref": "Ibn Kasir, «Qisas al-anbiyo», Muso qissasi",
+            "verified": false
+          }
+        ]
+      },
+      {
+        "text": "O'lim farishtasi kelganda Muso uni urib, ko'zini chiqargani haqidagi hadis sahih; ammo uni zohiriy ma'nosida tushunish yoki ta'vil qilish ulamolar orasida munozarali.",
+        "grade": "ixtilofli",
+        "sources": [
+          {
+            "type": "hadith",
+            "collection": "Buxoriy",
+            "book": "Kitob al-jano'iz; Kitob ahodis al-anbiyo",
+            "chapter": null,
+            "number": "1339, 3407",
+            "numbering": "Muhammad Fuod Abdulboqiy",
+            "narrator": "Abu Hurayra",
+            "authenticity": {
+              "grade": "sahih",
+              "by": "Buxoriy (Sahih kitobiga kiritgan)"
+            },
+            "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+            "verified": true
+          },
+          {
+            "type": "hadith",
+            "collection": "Muslim",
+            "book": "Kitob al-foza'il",
+            "chapter": null,
+            "number": "2372",
+            "numbering": "Muhammad Fuod Abdulboqiy",
+            "narrator": "Abu Hurayra",
+            "authenticity": {
+              "grade": "sahih",
+              "by": "Muslim (Sahih kitobiga kiritgan)"
+            },
+            "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+            "verified": true
+          }
+        ]
+      }
+    ],
+    "bibliography": [
+      {
+        "key": "tanzil-uthmani",
+        "title": "Qur'oni Karim, Usmoniy matn (Tanzil Project, v1.1)",
+        "author": "Tanzil Project",
+        "edition": "tanzil.net, CC BY 3.0"
+      },
+      {
+        "key": "anbiyolar-draft",
+        "title": "O'zbekcha ma'no tarjimasi — loyiha ishchi tarjimasi (mutaxassis tekshiruvi talab qilinadi)"
+      },
+      {
+        "key": "bukhari",
+        "title": "Al-Jome' as-sahih",
+        "author": "Imom Buxoriy"
+      },
+      {
+        "key": "muslim",
+        "title": "Al-Musnad as-sahih",
+        "author": "Imom Muslim"
+      },
+      {
+        "key": "ibn-kathir-tafsir",
+        "title": "Tafsir al-Qur'on al-Azim",
+        "author": "Ibn Kasir"
+      },
+      {
+        "key": "ibn-kathir-qisas",
+        "title": "Qisas al-anbiyo",
+        "author": "Ibn Kasir"
+      }
+    ]
+  }
+}

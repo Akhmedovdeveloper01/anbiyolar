@@ -1,0 +1,1867 @@
+{
+  "id": "muhammad",
+  "name": {
+    "uz": "Muhammad",
+    "ar": "محمد"
+  },
+  "honorific": "sollallohu alayhi vasallam",
+  "status": "draft",
+  "updated": "2026-11-30",
+  "sections": {
+    "identity": {
+      "titles": [
+        {
+          "text": "Allohning rasuli va payg'ambarlarning xotami (oxirgisi).",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 33,
+              "ayah_from": 40,
+              "ayah_to": null,
+              "ref": "Ahzob surasi, 40",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Olamlarga rahmat qilib yuborilgan.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 21,
+              "ayah_from": 107,
+              "ayah_to": null,
+              "ref": "Anbiyo surasi, 107",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Barcha odamlarga xushxabarchi va ogohlantiruvchi qilib yuborilgan.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 34,
+              "ayah_from": 28,
+              "ayah_to": null,
+              "ref": "Saba' surasi, 28",
+              "verified": true
+            },
+            {
+              "type": "quran",
+              "surah": 7,
+              "ayah_from": 158,
+              "ayah_to": null,
+              "ref": "A'rof surasi, 158",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Ulug' xulq ustida.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 68,
+              "ayah_from": 4,
+              "ayah_to": null,
+              "ref": "Qalam surasi, 4",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Guvoh, xushxabarchi, ogohlantiruvchi, Allohning izni bilan Unga chaqiruvchi va nur sochuvchi chiroq.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 33,
+              "ayah_from": 45,
+              "ayah_to": 46,
+              "ref": "Ahzob surasi, 45–46",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Allohga va oxirat kuniga umid qilganlar uchun go'zal namuna.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 33,
+              "ayah_from": 21,
+              "ayah_to": null,
+              "ref": "Ahzob surasi, 21",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Mo'minlarga mehribon va rahmli.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 9,
+              "ayah_from": 128,
+              "ayah_to": null,
+              "ref": "Tavba surasi, 128",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Ulul-azm payg'ambarlar qatorida alohida zikr qilinadi.",
+          "grade": "ixtilofli",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 33,
+              "ayah_from": 7,
+              "ayah_to": null,
+              "ref": "Ahzob surasi, 7",
+              "verified": true
+            },
+            {
+              "type": "quran",
+              "surah": 42,
+              "ayah_from": 13,
+              "ayah_to": null,
+              "ref": "Shuro surasi, 13",
+              "verified": true
+            }
+          ],
+          "note": "Ulul-azm kimlar ekani ixtilofli."
+        },
+        {
+          "text": "Ismlari: Muhammad, Ahmad, al-Mohiy (u bilan kufr o'chiriladi), al-Hoshir (odamlar uning izidan to'planadi) va al-Oqib (oxirgi).",
+          "grade": "sahih",
+          "sources": [
+            {
+              "type": "hadith",
+              "collection": "Buxoriy",
+              "book": "Kitob al-manoqib; Kitob at-tafsir",
+              "chapter": null,
+              "number": "3532, 4896",
+              "numbering": "Muhammad Fuod Abdulboqiy",
+              "narrator": "Jubayr ibn Mut'im",
+              "authenticity": {
+                "grade": "sahih",
+                "by": "Buxoriy (Sahih kitobiga kiritgan)"
+              },
+              "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+              "verified": true
+            },
+            {
+              "type": "hadith",
+              "collection": "Muslim",
+              "book": "Kitob al-foza'il",
+              "chapter": null,
+              "number": "2354",
+              "numbering": "Muhammad Fuod Abdulboqiy",
+              "narrator": "Jubayr ibn Mut'im",
+              "authenticity": {
+                "grade": "sahih",
+                "by": "Muslim (Sahih kitobiga kiritgan)"
+              },
+              "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Qiyomat kuni Odam bolalarining sayyidi, qabridan birinchi chiquvchi, birinchi shafoat qiluvchi va shafoati birinchi qabul qilinuvchi.",
+          "grade": "sahih",
+          "sources": [
+            {
+              "type": "hadith",
+              "collection": "Muslim",
+              "book": "Kitob al-foza'il",
+              "chapter": null,
+              "number": "2278",
+              "numbering": "Muhammad Fuod Abdulboqiy",
+              "narrator": "Abu Hurayra",
+              "authenticity": {
+                "grade": "sahih",
+                "by": "Muslim (Sahih kitobiga kiritgan)"
+              },
+              "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "quran_mentions": {
+        "count": 4,
+        "method": "Tanzil Usmoniy matnida harakatlar olib tashlanib, «محمد» shakl(lar)i old qo'shimchalar (و، ف، يا، ل، ب، ك) va tanwinli alif bilan avtomatik sanaldi; Sof surasi 6-oyatdagi «Ahmad» ismi (1 marta) bu songa kirmagan. Skript: scripts/count-mentions.mjs",
+        "verified": true
+      }
+    },
+    "lineage": {
+      "nasab": [
+        {
+          "text": "Alloh Ismoil bolalaridan Kinonani, Kinonadan Qurayshni, Qurayshdan Bani Hoshimni tanladi va uni Bani Hoshimdan tanladi.",
+          "grade": "sahih",
+          "sources": [
+            {
+              "type": "hadith",
+              "collection": "Muslim",
+              "book": "Kitob al-foza'il",
+              "chapter": null,
+              "number": "2276",
+              "numbering": "Muhammad Fuod Abdulboqiy",
+              "narrator": "Vosila ibn al-Asqa'",
+              "authenticity": {
+                "grade": "sahih",
+                "by": "Muslim (Sahih kitobiga kiritgan)"
+              },
+              "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Nasabi: Muhammad ibn Abdulloh ibn Abdulmuttalib ibn Hoshim... Adnongacha.",
+          "grade": "hasan",
+          "sources": [
+            {
+              "type": "hadith",
+              "collection": "Buxoriy",
+              "book": "Kitob manoqib al-ansor (bob sarlavhasi)",
+              "chapter": null,
+              "number": null,
+              "numbering": "Muhammad Fuod Abdulboqiy",
+              "narrator": null,
+              "authenticity": {
+                "grade": "sahih",
+                "by": "Buxoriy (Sahih kitobiga kiritgan)"
+              },
+              "ref": "[Manba tekshirilishi kerak]",
+              "verified": false
+            },
+            {
+              "type": "tarix",
+              "work": "Al-Bidoya van-Nihoya",
+              "author": "Ibn Kasir",
+              "edition": null,
+              "volume": null,
+              "page": null,
+              "on_ayah": null,
+              "ref": "Ibn Kasir, «Al-Bidoya van-Nihoya», Siyrat qissasi",
+              "verified": false
+            }
+          ],
+          "note": "Adnongacha bo'lgan nasab ittifoqli; Adnondan yuqorisi ixtilofli."
+        },
+        {
+          "text": "Yetim bo'lgan, Alloh unga boshpana berdi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 93,
+              "ayah_from": 6,
+              "ayah_to": null,
+              "ref": "Zuho surasi, 6",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Ummiy (o'qish-yozishni bilmagan) payg'ambar.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 7,
+              "ayah_from": 157,
+              "ayah_to": 158,
+              "ref": "A'rof surasi, 157–158",
+              "verified": true
+            },
+            {
+              "type": "quran",
+              "surah": 29,
+              "ayah_from": 48,
+              "ayah_to": null,
+              "ref": "Ankabut surasi, 48",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "place": [
+        {
+          "text": "Makkada («Makka vodiysi») yashadi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 48,
+              "ayah_from": 24,
+              "ayah_to": null,
+              "ref": "Fath surasi, 24",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Kofirlar uni chiqarganda, ikkovning ikkinchisi bo'lib g'orda edi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 9,
+              "ayah_from": 40,
+              "ayah_to": null,
+              "ref": "Tavba surasi, 40",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Madinaga (Yasrib) hijrat qildi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 33,
+              "ayah_from": 13,
+              "ayah_to": null,
+              "ref": "Ahzob surasi, 13",
+              "verified": true
+            },
+            {
+              "type": "quran",
+              "surah": 63,
+              "ayah_from": 8,
+              "ayah_to": null,
+              "ref": "Munofiqun surasi, 8",
+              "verified": true
+            },
+            {
+              "type": "quran",
+              "surah": 9,
+              "ayah_from": 120,
+              "ayah_to": null,
+              "ref": "Tavba surasi, 120",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "region_ids": [
+        "makka",
+        "madina"
+      ],
+      "people": [
+        {
+          "text": "Qurayshga va ulardan keyin barcha insonlarga yuborilgan.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 106,
+              "ayah_from": 1,
+              "ayah_to": 4,
+              "ref": "Quraysh surasi, 1–4",
+              "verified": true
+            },
+            {
+              "type": "quran",
+              "surah": 34,
+              "ayah_from": 28,
+              "ayah_to": null,
+              "ref": "Saba' surasi, 28",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "O'zlari orasidan, o'zlaridan bo'lgan rasul.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 9,
+              "ayah_from": 128,
+              "ayah_to": null,
+              "ref": "Tavba surasi, 128",
+              "verified": true
+            },
+            {
+              "type": "quran",
+              "surah": 62,
+              "ayah_from": 2,
+              "ayah_to": null,
+              "ref": "Juma surasi, 2",
+              "verified": true
+            }
+          ]
+        }
+      ]
+    },
+    "era": {
+      "relative": [
+        {
+          "text": "Oxirgi payg'ambar; undan keyin payg'ambar yo'q.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 33,
+              "ayah_from": 40,
+              "ayah_to": null,
+              "ref": "Ahzob surasi, 40",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Iso uning kelishi xushxabarini bergan.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 61,
+              "ayah_from": 6,
+              "ayah_to": null,
+              "ref": "Sof surasi, 6",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "U bilan Iso orasida payg'ambar bo'lmagan.",
+          "grade": "sahih",
+          "sources": [
+            {
+              "type": "hadith",
+              "collection": "Buxoriy",
+              "book": "Kitob ahodis al-anbiyo",
+              "chapter": null,
+              "number": "3442",
+              "numbering": "Muhammad Fuod Abdulboqiy",
+              "narrator": "Abu Hurayra",
+              "authenticity": {
+                "grade": "sahih",
+                "by": "Buxoriy (Sahih kitobiga kiritgan)"
+              },
+              "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+              "verified": true
+            },
+            {
+              "type": "hadith",
+              "collection": "Muslim",
+              "book": "Kitob al-foza'il",
+              "chapter": null,
+              "number": "2365",
+              "numbering": "Muhammad Fuod Abdulboqiy",
+              "narrator": "Abu Hurayra",
+              "authenticity": {
+                "grade": "sahih",
+                "by": "Muslim (Sahih kitobiga kiritgan)"
+              },
+              "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Qirq yoshida payg'ambar qilindi, oltmish uch yoshida vafot etdi.",
+          "grade": "sahih",
+          "sources": [
+            {
+              "type": "hadith",
+              "collection": "Buxoriy",
+              "book": "Kitob al-manoqib",
+              "chapter": null,
+              "number": "3536, 3548",
+              "numbering": "Muhammad Fuod Abdulboqiy",
+              "narrator": "Oisha; Anas ibn Molik",
+              "authenticity": {
+                "grade": "sahih",
+                "by": "Buxoriy (Sahih kitobiga kiritgan)"
+              },
+              "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+              "verified": true
+            },
+            {
+              "type": "hadith",
+              "collection": "Muslim",
+              "book": "Kitob al-foza'il",
+              "chapter": null,
+              "number": "2347, 2349",
+              "numbering": "Muhammad Fuod Abdulboqiy",
+              "narrator": "Anas ibn Molik; Oisha",
+              "authenticity": {
+                "grade": "sahih",
+                "by": "Muslim (Sahih kitobiga kiritgan)"
+              },
+              "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Dushanba kuni tug'ilgan va o'sha kuni unga vahiy tushgan.",
+          "grade": "sahih",
+          "sources": [
+            {
+              "type": "hadith",
+              "collection": "Muslim",
+              "book": "Kitob as-siyom",
+              "chapter": null,
+              "number": "1162",
+              "numbering": "Muhammad Fuod Abdulboqiy",
+              "narrator": "Abu Qatoda al-Ansoriy",
+              "authenticity": {
+                "grade": "sahih",
+                "by": "Muslim (Sahih kitobiga kiritgan)"
+              },
+              "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "after": [
+        "iso"
+      ],
+      "before": [],
+      "contemporaries": []
+    },
+    "dawah": {
+      "message": [
+        {
+          "text": "«Ayt: U — Alloh yagonadir.» Tavhidga da'vat.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 112,
+              "ayah_from": 1,
+              "ayah_to": 4,
+              "ref": "Ixlos surasi, 1–4",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "«Ey odamlar, men barchangizga Allohning rasuliman.»",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 7,
+              "ayah_from": 158,
+              "ayah_to": null,
+              "ref": "A'rof surasi, 158",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Qur'onni yetkazish va tushuntirish.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 5,
+              "ayah_from": 67,
+              "ayah_to": null,
+              "ref": "Moida surasi, 67",
+              "verified": true
+            },
+            {
+              "type": "quran",
+              "surah": 16,
+              "ayah_from": 44,
+              "ayah_to": null,
+              "ref": "Nahl surasi, 44",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Ularni poklash, Kitob va hikmatni o'rgatish.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 62,
+              "ayah_from": 2,
+              "ayah_to": null,
+              "ref": "Juma surasi, 2",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Hikmat va go'zal nasihat bilan da'vat qilish.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 16,
+              "ayah_from": 125,
+              "ayah_to": null,
+              "ref": "Nahl surasi, 125",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "response": [
+        {
+          "text": "Qurayshliklar uni sehrgar, shoir, majnun va yolg'onchi dedilar.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 38,
+              "ayah_from": 4,
+              "ayah_to": null,
+              "ref": "Sod surasi, 4",
+              "verified": true
+            },
+            {
+              "type": "quran",
+              "surah": 21,
+              "ayah_from": 5,
+              "ayah_to": null,
+              "ref": "Anbiyo surasi, 5",
+              "verified": true
+            },
+            {
+              "type": "quran",
+              "surah": 15,
+              "ayah_from": 6,
+              "ayah_to": null,
+              "ref": "Hijr surasi, 6",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Uni ushlab qolish, o'ldirish yoki chiqarib yuborish uchun makr qildilar.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 8,
+              "ayah_from": 30,
+              "ayah_to": null,
+              "ref": "Anfol surasi, 30",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Ansor va muhojirlar unga ergashdilar; Alloh ulardan rozi bo'ldi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 9,
+              "ayah_from": 100,
+              "ayah_to": null,
+              "ref": "Tavba surasi, 100",
+              "verified": true
+            }
+          ]
+        }
+      ]
+    },
+    "miracles": [
+      {
+        "text": "Qur'on — uning eng buyuk mo'jizasi; insonlar va jinlar uning mislini keltira olmaydilar.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 17,
+            "ayah_from": 88,
+            "ayah_to": null,
+            "ref": "Isro surasi, 88",
+            "verified": true
+          },
+          {
+            "type": "quran",
+            "surah": 2,
+            "ayah_from": 23,
+            "ayah_to": null,
+            "ref": "Baqara surasi, 23",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "Isro — Masjidul-Haromdan Masjidul-Aqsogacha bir kechada sayr qildirildi.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 17,
+            "ayah_from": 1,
+            "ayah_to": null,
+            "ref": "Isro surasi, 1",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "Oy ikkiga bo'lindi.",
+        "grade": "sahih",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 54,
+            "ayah_from": 1,
+            "ayah_to": null,
+            "ref": "Qamar surasi, 1",
+            "verified": true
+          },
+          {
+            "type": "hadith",
+            "collection": "Buxoriy",
+            "book": "Kitob al-manoqib; Kitob manoqib al-ansor",
+            "chapter": null,
+            "number": "3637, 3868",
+            "numbering": "Muhammad Fuod Abdulboqiy",
+            "narrator": "Anas ibn Molik; Ibn Mas'ud",
+            "authenticity": {
+              "grade": "sahih",
+              "by": "Buxoriy (Sahih kitobiga kiritgan)"
+            },
+            "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+            "verified": true
+          },
+          {
+            "type": "hadith",
+            "collection": "Muslim",
+            "book": "Kitob sifat al-qiyoma",
+            "chapter": null,
+            "number": "2800-2802",
+            "numbering": "Muhammad Fuod Abdulboqiy",
+            "narrator": "Ibn Mas'ud; Anas ibn Molik",
+            "authenticity": {
+              "grade": "sahih",
+              "by": "Muslim (Sahih kitobiga kiritgan)"
+            },
+            "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "Barmoqlari orasidan suv otilib chiqdi va qo'shin undan tahorat qildi.",
+        "grade": "sahih",
+        "sources": [
+          {
+            "type": "hadith",
+            "collection": "Buxoriy",
+            "book": "Kitob al-manoqib",
+            "chapter": null,
+            "number": "3576",
+            "numbering": "Muhammad Fuod Abdulboqiy",
+            "narrator": "Jobir ibn Abdulloh",
+            "authenticity": {
+              "grade": "sahih",
+              "by": "Buxoriy (Sahih kitobiga kiritgan)"
+            },
+            "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "Xandaq kuni oz taom ko'pchilikka yetdi.",
+        "grade": "sahih",
+        "sources": [
+          {
+            "type": "hadith",
+            "collection": "Buxoriy",
+            "book": "Kitob al-mag'oziy",
+            "chapter": null,
+            "number": "4101",
+            "numbering": "Muhammad Fuod Abdulboqiy",
+            "narrator": "Jobir ibn Abdulloh",
+            "authenticity": {
+              "grade": "sahih",
+              "by": "Buxoriy (Sahih kitobiga kiritgan)"
+            },
+            "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "U suyanib xutba qiladigan xurmo tanasi minbar qurilgach, uni sog'inib, ingrab yubordi.",
+        "grade": "sahih",
+        "sources": [
+          {
+            "type": "hadith",
+            "collection": "Buxoriy",
+            "book": "Kitob al-manoqib",
+            "chapter": null,
+            "number": "3583-3585",
+            "numbering": "Muhammad Fuod Abdulboqiy",
+            "narrator": "Ibn Umar; Jobir ibn Abdulloh",
+            "authenticity": {
+              "grade": "sahih",
+              "by": "Buxoriy (Sahih kitobiga kiritgan)"
+            },
+            "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+            "verified": true
+          }
+        ]
+      }
+    ],
+    "events": [
+      {
+        "title": "Vahiyning boshlanishi",
+        "claims": [
+          {
+            "text": "Hiro g'orida farishta kelib, «O'qi!» dedi; «Yaratgan Robbingning ismi bilan o'qi» oyatlari nozil bo'ldi. U Xadichaning huzuriga titragan holda qaytdi.",
+            "grade": "sahih",
+            "sources": [
+              {
+                "type": "hadith",
+                "collection": "Buxoriy",
+                "book": "Kitob bad' al-vahy",
+                "chapter": null,
+                "number": "3",
+                "numbering": "Muhammad Fuod Abdulboqiy",
+                "narrator": "Oisha",
+                "authenticity": {
+                  "grade": "sahih",
+                  "by": "Buxoriy (Sahih kitobiga kiritgan)"
+                },
+                "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+                "verified": true
+              },
+              {
+                "type": "hadith",
+                "collection": "Muslim",
+                "book": "Kitob al-iymon",
+                "chapter": null,
+                "number": "160",
+                "numbering": "Muhammad Fuod Abdulboqiy",
+                "narrator": "Oisha",
+                "authenticity": {
+                  "grade": "sahih",
+                  "by": "Muslim (Sahih kitobiga kiritgan)"
+                },
+                "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+                "verified": true
+              },
+              {
+                "type": "quran",
+                "surah": 96,
+                "ayah_from": 1,
+                "ayah_to": 5,
+                "ref": "Alaq surasi, 1–5",
+                "verified": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Ochiq da'vat",
+        "claims": [
+          {
+            "text": "«Yaqin qarindoshlaringni ogohlantir», deb buyurildi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 26,
+                "ayah_from": 214,
+                "ayah_to": null,
+                "ref": "Shuaro surasi, 214",
+                "verified": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Isro va Me'roj",
+        "claims": [
+          {
+            "text": "Bir kechada Masjidul-Haromdan Masjidul-Aqsoga sayr qildirildi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 17,
+                "ayah_from": 1,
+                "ayah_to": null,
+                "ref": "Isro surasi, 1",
+                "verified": true
+              }
+            ]
+          },
+          {
+            "text": "Sidratul-muntaho huzurida Robbisining ulug' oyatlaridan ko'rdi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 53,
+                "ayah_from": 13,
+                "ayah_to": 18,
+                "ref": "Najm surasi, 13–18",
+                "verified": true
+              }
+            ]
+          },
+          {
+            "text": "Osmonlarda payg'ambarlar bilan uchrashdi va besh vaqt namoz farz qilindi.",
+            "grade": "sahih",
+            "sources": [
+              {
+                "type": "hadith",
+                "collection": "Buxoriy",
+                "book": "Kitob bad' al-xalq",
+                "chapter": null,
+                "number": "3207",
+                "numbering": "Muhammad Fuod Abdulboqiy",
+                "narrator": "Molik ibn Sa'sa'a",
+                "authenticity": {
+                  "grade": "sahih",
+                  "by": "Buxoriy (Sahih kitobiga kiritgan)"
+                },
+                "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+                "verified": true
+              },
+              {
+                "type": "hadith",
+                "collection": "Muslim",
+                "book": "Kitob al-iymon",
+                "chapter": null,
+                "number": "162",
+                "numbering": "Muhammad Fuod Abdulboqiy",
+                "narrator": "Anas ibn Molik",
+                "authenticity": {
+                  "grade": "sahih",
+                  "by": "Muslim (Sahih kitobiga kiritgan)"
+                },
+                "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+                "verified": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Hijrat",
+        "claims": [
+          {
+            "text": "Abu Bakr bilan g'orda bo'lganda: «G'amgin bo'lma, albatta Alloh biz bilan», dedi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 9,
+                "ayah_from": 40,
+                "ayah_to": null,
+                "ref": "Tavba surasi, 40",
+                "verified": true
+              }
+            ]
+          },
+          {
+            "text": "Hijrat tafsilotlari — Savr g'ori, Madinaga yo'l — Oishaning uzun hadisida keladi.",
+            "grade": "sahih",
+            "sources": [
+              {
+                "type": "hadith",
+                "collection": "Buxoriy",
+                "book": "Kitob manoqib al-ansor",
+                "chapter": null,
+                "number": "3905",
+                "numbering": "Muhammad Fuod Abdulboqiy",
+                "narrator": "Oisha",
+                "authenticity": {
+                  "grade": "sahih",
+                  "by": "Buxoriy (Sahih kitobiga kiritgan)"
+                },
+                "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+                "verified": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Badr",
+        "claims": [
+          {
+            "text": "Alloh ularga Badrda zaif holatlarida g'alaba berdi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 3,
+                "ayah_from": 123,
+                "ayah_to": null,
+                "ref": "Oli Imron surasi, 123",
+                "verified": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Uhud",
+        "claims": [
+          {
+            "text": "Uhud kuni mo'minlar sinaldi; rasul ulardan oldin ham o'tgan rasullar kabi rasul ekani eslatildi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 3,
+                "ayah_from": 121,
+                "ayah_to": null,
+                "ref": "Oli Imron surasi, 121",
+                "verified": true
+              },
+              {
+                "type": "quran",
+                "surah": 3,
+                "ayah_from": 144,
+                "ayah_to": null,
+                "ref": "Oli Imron surasi, 144",
+                "verified": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Xandaq (Ahzob)",
+        "claims": [
+          {
+            "text": "Ittifoqchi qabilalar Madinani qamal qildi; Alloh shamol va ko'rinmas qo'shinlar yubordi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 33,
+                "ayah_from": 9,
+                "ayah_to": 10,
+                "ref": "Ahzob surasi, 9–10",
+                "verified": true
+              },
+              {
+                "type": "quran",
+                "surah": 33,
+                "ayah_from": 25,
+                "ayah_to": null,
+                "ref": "Ahzob surasi, 25",
+                "verified": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Hudaybiya",
+        "claims": [
+          {
+            "text": "Daraxt ostida bay'at qilgan mo'minlardan Alloh rozi bo'ldi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 48,
+                "ayah_from": 18,
+                "ayah_to": null,
+                "ref": "Fath surasi, 18",
+                "verified": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Makkaning fathi",
+        "claims": [
+          {
+            "text": "Allohning nusrati va fath keldi, odamlar Allohning diniga to'da-to'da kirdilar.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 110,
+                "ayah_from": 1,
+                "ayah_to": 3,
+                "ref": "Nasr surasi, 1–3",
+                "verified": true
+              }
+            ],
+            "note": "Bu sura Makka fathiga ishora ekani mufassirlar qavli."
+          }
+        ]
+      },
+      {
+        "title": "Vido haji",
+        "claims": [
+          {
+            "text": "«Bugun sizlar uchun diningizni komil qildim» oyati Arafa kuni nozil bo'lgan.",
+            "grade": "sahih",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 5,
+                "ayah_from": 3,
+                "ayah_to": null,
+                "ref": "Moida surasi, 3",
+                "verified": true
+              },
+              {
+                "type": "hadith",
+                "collection": "Buxoriy",
+                "book": "Kitob al-iymon",
+                "chapter": null,
+                "number": "45",
+                "numbering": "Muhammad Fuod Abdulboqiy",
+                "narrator": "Umar ibn al-Xattob",
+                "authenticity": {
+                  "grade": "sahih",
+                  "by": "Buxoriy (Sahih kitobiga kiritgan)"
+                },
+                "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+                "verified": true
+              },
+              {
+                "type": "hadith",
+                "collection": "Muslim",
+                "book": "Kitob at-tafsir",
+                "chapter": null,
+                "number": "3017",
+                "numbering": "Muhammad Fuod Abdulboqiy",
+                "narrator": "Umar ibn al-Xattob",
+                "authenticity": {
+                  "grade": "sahih",
+                  "by": "Muslim (Sahih kitobiga kiritgan)"
+                },
+                "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+                "verified": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Vafoti",
+        "claims": [
+          {
+            "text": "«Albatta, sen o'luvchisan va ular ham o'luvchilardir.»",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 39,
+                "ayah_from": 30,
+                "ayah_to": null,
+                "ref": "Zumar surasi, 30",
+                "verified": true
+              }
+            ]
+          },
+          {
+            "text": "Oltmish uch yoshida vafot etdi.",
+            "grade": "sahih",
+            "sources": [
+              {
+                "type": "hadith",
+                "collection": "Buxoriy",
+                "book": "Kitob al-manoqib",
+                "chapter": null,
+                "number": "3536, 3548",
+                "numbering": "Muhammad Fuod Abdulboqiy",
+                "narrator": "Oisha; Anas ibn Molik",
+                "authenticity": {
+                  "grade": "sahih",
+                  "by": "Buxoriy (Sahih kitobiga kiritgan)"
+                },
+                "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+                "verified": true
+              },
+              {
+                "type": "hadith",
+                "collection": "Muslim",
+                "book": "Kitob al-foza'il",
+                "chapter": null,
+                "number": "2347, 2349",
+                "numbering": "Muhammad Fuod Abdulboqiy",
+                "narrator": "Anas ibn Molik; Oisha",
+                "authenticity": {
+                  "grade": "sahih",
+                  "by": "Muslim (Sahih kitobiga kiritgan)"
+                },
+                "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+                "verified": true
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "scripture": {
+      "books": [
+        "quran"
+      ],
+      "claims": [
+        {
+          "text": "Unga Qur'on nozil qilindi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 47,
+              "ayah_from": 2,
+              "ayah_to": null,
+              "ref": "Muhammad surasi, 2",
+              "verified": true
+            },
+            {
+              "type": "quran",
+              "surah": 25,
+              "ayah_from": 1,
+              "ayah_to": null,
+              "ref": "Furqon surasi, 1",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Qur'onni Alloh O'zi muhofaza qiladi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 15,
+              "ayah_from": 9,
+              "ayah_to": null,
+              "ref": "Hijr surasi, 9",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Qur'on o'zidan oldingi kitoblarni tasdiqlovchi va ular ustidan guvoh (muhaymin).",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 5,
+              "ayah_from": 48,
+              "ayah_to": null,
+              "ref": "Moida surasi, 48",
+              "verified": true
+            }
+          ]
+        }
+      ]
+    },
+    "ayat": [
+      {
+        "surah": 96,
+        "surah_name": "Alaq",
+        "ayah_from": 1,
+        "ayah_to": 5,
+        "arabic": "ٱقْرَأْ بِٱسْمِ رَبِّكَ ٱلَّذِى خَلَقَ ۝١ خَلَقَ ٱلْإِنسَٰنَ مِنْ عَلَقٍ ۝٢ ٱقْرَأْ وَرَبُّكَ ٱلْأَكْرَمُ ۝٣ ٱلَّذِى عَلَّمَ بِٱلْقَلَمِ ۝٤ عَلَّمَ ٱلْإِنسَٰنَ مَا لَمْ يَعْلَمْ ۝٥",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "Yaratgan Robbingning ismi bilan o'qi! U insonni laxta qondan yaratdi. O'qi! Robbing eng karamli Zotdir. U qalam bilan o'rgatdi. Insonga u bilmagan narsani o'rgatdi.",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Ilk vahiy",
+        "verified": true
+      },
+      {
+        "surah": 33,
+        "surah_name": "Ahzob",
+        "ayah_from": 40,
+        "ayah_to": null,
+        "arabic": "مَّا كَانَ مُحَمَّدٌ أَبَآ أَحَدٍ مِّن رِّجَالِكُمْ وَلَٰكِن رَّسُولَ ٱللَّهِ وَخَاتَمَ ٱلنَّبِيِّـۧنَ وَكَانَ ٱللَّهُ بِكُلِّ شَىْءٍ عَلِيمًا ۝٤٠",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "Muhammad sizlarning erkaklaringizdan birortasining otasi emas, lekin Allohning rasuli va payg'ambarlarning xotamidir. Alloh har bir narsani biluvchidir.",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Payg'ambarlar xotami",
+        "verified": true
+      },
+      {
+        "surah": 21,
+        "surah_name": "Anbiyo",
+        "ayah_from": 107,
+        "ayah_to": null,
+        "arabic": "وَمَآ أَرْسَلْنَٰكَ إِلَّا رَحْمَةً لِّلْعَٰلَمِينَ ۝١٠٧",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "Biz seni faqat olamlarga rahmat qilib yubordik.",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Olamlarga rahmat",
+        "verified": true
+      },
+      {
+        "surah": 34,
+        "surah_name": "Saba'",
+        "ayah_from": 28,
+        "ayah_to": null,
+        "arabic": "وَمَآ أَرْسَلْنَٰكَ إِلَّا كَآفَّةً لِّلنَّاسِ بَشِيرًا وَنَذِيرًا وَلَٰكِنَّ أَكْثَرَ ٱلنَّاسِ لَا يَعْلَمُونَ ۝٢٨",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "Biz seni faqat barcha odamlarga xushxabarchi va ogohlantiruvchi qilib yubordik. Lekin odamlarning ko'pi bilmaydilar.",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Barcha odamlarga",
+        "verified": true
+      },
+      {
+        "surah": 68,
+        "surah_name": "Qalam",
+        "ayah_from": 4,
+        "ayah_to": null,
+        "arabic": "وَإِنَّكَ لَعَلَىٰ خُلُقٍ عَظِيمٍ ۝٤",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "Va albatta, sen ulug' xulq ustidasan.",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Ulug' xulq",
+        "verified": true
+      },
+      {
+        "surah": 33,
+        "surah_name": "Ahzob",
+        "ayah_from": 21,
+        "ayah_to": null,
+        "arabic": "لَّقَدْ كَانَ لَكُمْ فِى رَسُولِ ٱللَّهِ أُسْوَةٌ حَسَنَةٌ لِّمَن كَانَ يَرْجُوا۟ ٱللَّهَ وَٱلْيَوْمَ ٱلْـَٔاخِرَ وَذَكَرَ ٱللَّهَ كَثِيرًا ۝٢١",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "Darhaqiqat, sizlar uchun — Allohga va oxirat kuniga umid qiladigan va Allohni ko'p zikr qiladigan kishi uchun — Allohning rasulida go'zal namuna bor.",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Go'zal namuna",
+        "verified": true
+      },
+      {
+        "surah": 9,
+        "surah_name": "Tavba",
+        "ayah_from": 128,
+        "ayah_to": null,
+        "arabic": "لَقَدْ جَآءَكُمْ رَسُولٌ مِّنْ أَنفُسِكُمْ عَزِيزٌ عَلَيْهِ مَا عَنِتُّمْ حَرِيصٌ عَلَيْكُم بِٱلْمُؤْمِنِينَ رَءُوفٌ رَّحِيمٌ ۝١٢٨",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "Darhaqiqat, sizlarga o'zlaringizdan bo'lgan rasul keldi. Sizlarning qiynalishingiz unga og'ir, sizlarga (hidoyatingizga) o'ta hirsli, mo'minlarga mehribon va rahmlidir.",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Mehribon rasul",
+        "verified": true
+      },
+      {
+        "surah": 17,
+        "surah_name": "Isro",
+        "ayah_from": 1,
+        "ayah_to": null,
+        "arabic": "سُبْحَٰنَ ٱلَّذِىٓ أَسْرَىٰ بِعَبْدِهِۦ لَيْلًا مِّنَ ٱلْمَسْجِدِ ٱلْحَرَامِ إِلَى ٱلْمَسْجِدِ ٱلْأَقْصَا ٱلَّذِى بَٰرَكْنَا حَوْلَهُۥ لِنُرِيَهُۥ مِنْ ءَايَٰتِنَآ إِنَّهُۥ هُوَ ٱلسَّمِيعُ ٱلْبَصِيرُ ۝١",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "Bandasini kechasi Masjidul-Haromdan atrofini barakali qilganimiz Masjidul-Aqsoga — unga oyatlarimizdan ko'rsatish uchun sayr qildirgan Zot pokdir. Albatta, U eshituvchi, ko'ruvchidir.",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Isro",
+        "verified": true
+      },
+      {
+        "surah": 9,
+        "surah_name": "Tavba",
+        "ayah_from": 40,
+        "ayah_to": null,
+        "arabic": "إِلَّا تَنصُرُوهُ فَقَدْ نَصَرَهُ ٱللَّهُ إِذْ أَخْرَجَهُ ٱلَّذِينَ كَفَرُوا۟ ثَانِىَ ٱثْنَيْنِ إِذْ هُمَا فِى ٱلْغَارِ إِذْ يَقُولُ لِصَٰحِبِهِۦ لَا تَحْزَنْ إِنَّ ٱللَّهَ مَعَنَا فَأَنزَلَ ٱللَّهُ سَكِينَتَهُۥ عَلَيْهِ وَأَيَّدَهُۥ بِجُنُودٍ لَّمْ تَرَوْهَا وَجَعَلَ كَلِمَةَ ٱلَّذِينَ كَفَرُوا۟ ٱلسُّفْلَىٰ وَكَلِمَةُ ٱللَّهِ هِىَ ٱلْعُلْيَا وَٱللَّهُ عَزِيزٌ حَكِيمٌ ۝٤٠",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "Agar unga yordam bermasangiz, (bilingki) Alloh unga yordam bergan edi: kofirlar uni ikkovning ikkinchisi holida chiqarganlarida, ular g'orda ekanlarida, u sherigiga: «G'amgin bo'lma, albatta Alloh biz bilan», derdi. Bas, Alloh unga O'z sakinatini tushirdi, uni sizlar ko'rmagan qo'shinlar bilan quvvatladi va kofirlarning so'zini eng past qildi. Allohning so'zi esa — u eng oliydir. Alloh qudratli, hikmatli Zotdir.",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Hijrat — g'orda",
+        "verified": true
+      },
+      {
+        "surah": 61,
+        "surah_name": "Sof",
+        "ayah_from": 6,
+        "ayah_to": null,
+        "arabic": "وَإِذْ قَالَ عِيسَى ٱبْنُ مَرْيَمَ يَٰبَنِىٓ إِسْرَٰٓءِيلَ إِنِّى رَسُولُ ٱللَّهِ إِلَيْكُم مُّصَدِّقًا لِّمَا بَيْنَ يَدَىَّ مِنَ ٱلتَّوْرَىٰةِ وَمُبَشِّرًۢا بِرَسُولٍ يَأْتِى مِنۢ بَعْدِى ٱسْمُهُۥٓ أَحْمَدُ فَلَمَّا جَآءَهُم بِٱلْبَيِّنَٰتِ قَالُوا۟ هَٰذَا سِحْرٌ مُّبِينٌ ۝٦",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "Eslang, Maryam o'g'li Iso dedi: «Ey Bani Isroil, albatta men sizlarga Allohning rasuliman: mendan oldingi Tavrotni tasdiqlovchi va mendan keyin keladigan, ismi Ahmad bo'lgan rasul xushxabarini beruvchiman». U ularga ochiq hujjatlar bilan kelganda: «Bu ochiq sehr», dedilar.",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Isoning xushxabari",
+        "verified": true
+      }
+    ],
+    "hadiths": [
+      {
+        "text": "Payg'ambar ﷺ ga vahiyning boshlanishi tushda ko'rgan rost tushlar bilan bo'ldi... so'ng unga xilvat sevimli qilindi va Hiro g'orida ibodat qilar edi. Farishta kelib: «O'qi!» dedi. U: «Men o'quvchi emasman», dedi... (uzun hadisning mazmuni)",
+        "arabic": null,
+        "grade": "sahih",
+        "source": {
+          "type": "hadith",
+          "collection": "Buxoriy",
+          "book": "Kitob bad' al-vahy",
+          "chapter": null,
+          "number": "3",
+          "numbering": "Muhammad Fuod Abdulboqiy",
+          "narrator": "Oisha",
+          "authenticity": {
+            "grade": "sahih",
+            "by": "Buxoriy (Sahih kitobiga kiritgan)"
+          },
+          "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+          "verified": true
+        },
+        "also_in": [
+          {
+            "type": "hadith",
+            "collection": "Muslim",
+            "book": "Kitob al-iymon",
+            "chapter": null,
+            "number": "160",
+            "numbering": "Muhammad Fuod Abdulboqiy",
+            "narrator": "Oisha",
+            "authenticity": {
+              "grade": "sahih",
+              "by": "Muslim (Sahih kitobiga kiritgan)"
+            },
+            "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "Mening va mendan oldingi payg'ambarlarning misoli bir uyni chiroyli bezab, bir burchagidagi bitta g'isht o'rnini qoldirgan kishiga o'xshaydi... Men o'sha g'ishtman va men payg'ambarlarning xotamiman.",
+        "arabic": null,
+        "grade": "sahih",
+        "source": {
+          "type": "hadith",
+          "collection": "Buxoriy",
+          "book": "Kitob al-manoqib",
+          "chapter": null,
+          "number": "3535",
+          "numbering": "Muhammad Fuod Abdulboqiy",
+          "narrator": "Abu Hurayra",
+          "authenticity": {
+            "grade": "sahih",
+            "by": "Buxoriy (Sahih kitobiga kiritgan)"
+          },
+          "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+          "verified": true
+        },
+        "also_in": [
+          {
+            "type": "hadith",
+            "collection": "Muslim",
+            "book": "Kitob al-foza'il",
+            "chapter": null,
+            "number": "2286",
+            "numbering": "Muhammad Fuod Abdulboqiy",
+            "narrator": "Abu Hurayra",
+            "authenticity": {
+              "grade": "sahih",
+              "by": "Muslim (Sahih kitobiga kiritgan)"
+            },
+            "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "Menga mendan oldin hech kimga berilmagan besh narsa berildi: bir oylik masofadan qo'rquv bilan nusrat berildim; yer men uchun masjid va pok qilindi; o'ljalar halol qilindi; shafoat berildi; payg'ambar faqat o'z qavmiga yuborilardi, men esa barcha odamlarga yuborildim.",
+        "arabic": null,
+        "grade": "sahih",
+        "source": {
+          "type": "hadith",
+          "collection": "Buxoriy",
+          "book": "Kitob at-tayammum; Kitob as-salot",
+          "chapter": null,
+          "number": "335, 438",
+          "numbering": "Muhammad Fuod Abdulboqiy",
+          "narrator": "Jobir ibn Abdulloh",
+          "authenticity": {
+            "grade": "sahih",
+            "by": "Buxoriy (Sahih kitobiga kiritgan)"
+          },
+          "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+          "verified": true
+        },
+        "also_in": [
+          {
+            "type": "hadith",
+            "collection": "Muslim",
+            "book": "Kitob al-masojid",
+            "chapter": null,
+            "number": "521",
+            "numbering": "Muhammad Fuod Abdulboqiy",
+            "narrator": "Jobir ibn Abdulloh",
+            "authenticity": {
+              "grade": "sahih",
+              "by": "Muslim (Sahih kitobiga kiritgan)"
+            },
+            "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "Mening besh ismim bor: men Muhammadman, Ahmadman, Mohiyman — Alloh men bilan kufrni o'chiradi, Hoshirman — odamlar mening izimdan to'planadi, Oqibman.",
+        "arabic": null,
+        "grade": "sahih",
+        "source": {
+          "type": "hadith",
+          "collection": "Buxoriy",
+          "book": "Kitob al-manoqib; Kitob at-tafsir",
+          "chapter": null,
+          "number": "3532, 4896",
+          "numbering": "Muhammad Fuod Abdulboqiy",
+          "narrator": "Jubayr ibn Mut'im",
+          "authenticity": {
+            "grade": "sahih",
+            "by": "Buxoriy (Sahih kitobiga kiritgan)"
+          },
+          "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+          "verified": true
+        },
+        "also_in": [
+          {
+            "type": "hadith",
+            "collection": "Muslim",
+            "book": "Kitob al-foza'il",
+            "chapter": null,
+            "number": "2354",
+            "numbering": "Muhammad Fuod Abdulboqiy",
+            "narrator": "Jubayr ibn Mut'im",
+            "authenticity": {
+              "grade": "sahih",
+              "by": "Muslim (Sahih kitobiga kiritgan)"
+            },
+            "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "Men qiyomat kuni Odam bolalarining sayyidiman, qabri birinchi ochiladigan, birinchi shafoat qiladigan va shafoati birinchi qabul qilinadigan zotman.",
+        "arabic": null,
+        "grade": "sahih",
+        "source": {
+          "type": "hadith",
+          "collection": "Muslim",
+          "book": "Kitob al-foza'il",
+          "chapter": null,
+          "number": "2278",
+          "numbering": "Muhammad Fuod Abdulboqiy",
+          "narrator": "Abu Hurayra",
+          "authenticity": {
+            "grade": "sahih",
+            "by": "Muslim (Sahih kitobiga kiritgan)"
+          },
+          "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+          "verified": true
+        }
+      },
+      {
+        "text": "Qiyomat kuni odamlar Odam, Nuh, Ibrohim, Muso va Isoga borib, oxiri Muhammadning huzuriga keladilar... U Arsh ostida sajdaga yiqiladi va unga: «Boshingni ko'tar, so'ra — berilasan, shafoat qil — shafoating qabul qilinadi», deyiladi. (uzun hadisning mazmuni)",
+        "arabic": null,
+        "grade": "sahih",
+        "source": {
+          "type": "hadith",
+          "collection": "Buxoriy",
+          "book": "Kitob ahodis al-anbiyo; Kitob at-tafsir",
+          "chapter": null,
+          "number": "3340, 4712",
+          "numbering": "Muhammad Fuod Abdulboqiy",
+          "narrator": "Abu Hurayra",
+          "authenticity": {
+            "grade": "sahih",
+            "by": "Buxoriy (Sahih kitobiga kiritgan)"
+          },
+          "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+          "verified": true
+        },
+        "also_in": [
+          {
+            "type": "hadith",
+            "collection": "Muslim",
+            "book": "Kitob al-iymon",
+            "chapter": null,
+            "number": "194",
+            "numbering": "Muhammad Fuod Abdulboqiy",
+            "narrator": "Abu Hurayra",
+            "authenticity": {
+              "grade": "sahih",
+              "by": "Muslim (Sahih kitobiga kiritgan)"
+            },
+            "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+            "verified": true
+          }
+        ]
+      }
+    ],
+    "lessons": [
+      {
+        "text": "Uning hayoti — mo'minlar uchun go'zal namuna.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 33,
+            "ayah_from": 21,
+            "ayah_to": null,
+            "ref": "Ahzob surasi, 21",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "Da'vatda rahm-shafqat va yumshoqlik: «Agar qo'pol bo'lganingda, atrofingdan tarqab ketar edilar».",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 3,
+            "ayah_from": 159,
+            "ayah_to": null,
+            "ref": "Oli Imron surasi, 159",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "Qiyinchilikda Allohga tavakkul: «G'amgin bo'lma, Alloh biz bilan».",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 9,
+            "ayah_from": 40,
+            "ayah_to": null,
+            "ref": "Tavba surasi, 40",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "Payg'ambarlik u bilan tugagan; undan keyin payg'ambarlik da'vosi botil.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 33,
+            "ayah_from": 40,
+            "ayah_to": null,
+            "ref": "Ahzob surasi, 40",
+            "verified": true
+          }
+        ]
+      }
+    ],
+    "disputed": [
+      {
+        "text": "Tug'ilgan oy va kuni: dushanba ekani sahih; oyning qaysi kuni (Rabiul-avvalning 12, 9 yoki 8-kuni) ixtilofli.",
+        "grade": "ixtilofli",
+        "sources": [
+          {
+            "type": "hadith",
+            "collection": "Muslim",
+            "book": "Kitob as-siyom",
+            "chapter": null,
+            "number": "1162",
+            "numbering": "Muhammad Fuod Abdulboqiy",
+            "narrator": "Abu Qatoda al-Ansoriy",
+            "authenticity": {
+              "grade": "sahih",
+              "by": "Muslim (Sahih kitobiga kiritgan)"
+            },
+            "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+            "verified": true
+          },
+          {
+            "type": "tarix",
+            "work": "Al-Bidoya van-Nihoya",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": null,
+            "ref": "Ibn Kasir, «Al-Bidoya van-Nihoya», Siyrat qissasi",
+            "verified": false
+          }
+        ]
+      },
+      {
+        "text": "Tug'ilgani Fil yiliga to'g'ri kelgani ko'pchilik qavli; boshqa qavllar ham bor.",
+        "grade": "ixtilofli",
+        "sources": [
+          {
+            "type": "tarix",
+            "work": "Al-Bidoya van-Nihoya",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": null,
+            "ref": "Ibn Kasir, «Al-Bidoya van-Nihoya», Siyrat qissasi",
+            "verified": false
+          }
+        ]
+      },
+      {
+        "text": "Me'rojda Robbisini ko'rganmi — sahobalar orasida ixtilof bo'lgan.",
+        "grade": "ixtilofli",
+        "sources": [
+          {
+            "type": "hadith",
+            "collection": "Muslim",
+            "book": "Kitob al-iymon",
+            "chapter": null,
+            "number": "176, 177",
+            "numbering": "Muhammad Fuod Abdulboqiy",
+            "narrator": "Ibn Abbos; Oisha",
+            "authenticity": {
+              "grade": "sahih",
+              "by": "Muslim (Sahih kitobiga kiritgan)"
+            },
+            "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+            "verified": true
+          }
+        ],
+        "views": [
+          {
+            "position": "Ko'rmagan — Oisha (r.a.) bu da'voni qattiq rad etgan",
+            "held_by": [
+              "Oisha",
+              "Ibn Mas'ud"
+            ],
+            "grade": "sahih",
+            "sources": [
+              {
+                "type": "hadith",
+                "collection": "Muslim",
+                "book": "Kitob al-iymon",
+                "chapter": null,
+                "number": "177",
+                "numbering": "Muhammad Fuod Abdulboqiy",
+                "narrator": "Oisha",
+                "authenticity": {
+                  "grade": "sahih",
+                  "by": "Muslim (Sahih kitobiga kiritgan)"
+                },
+                "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+                "verified": true
+              }
+            ]
+          },
+          {
+            "position": "Qalbi bilan ko'rgan",
+            "held_by": [
+              "Ibn Abbos"
+            ],
+            "grade": "sahih",
+            "sources": [
+              {
+                "type": "hadith",
+                "collection": "Muslim",
+                "book": "Kitob al-iymon",
+                "chapter": null,
+                "number": "176",
+                "numbering": "Muhammad Fuod Abdulboqiy",
+                "narrator": "Ibn Abbos",
+                "authenticity": {
+                  "grade": "sahih",
+                  "by": "Muslim (Sahih kitobiga kiritgan)"
+                },
+                "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+                "verified": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Isro va Me'roj qaysi yili va oyida bo'lgani ixtilofli.",
+        "grade": "ixtilofli",
+        "sources": [
+          {
+            "type": "tarix",
+            "work": "Al-Bidoya van-Nihoya",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": null,
+            "ref": "Ibn Kasir, «Al-Bidoya van-Nihoya», Siyrat qissasi",
+            "verified": false
+          },
+          {
+            "type": "tafsir",
+            "work": "Tafsir al-Qur'on al-Azim",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": "Isro: 1",
+            "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Isro: 1 oyat tafsiri",
+            "verified": false
+          }
+        ]
+      },
+      {
+        "text": "Adnondan yuqoridagi nasabi (Ismoilgacha) haqidagi ro'yxatlar turlicha va ishonchli sanadga ega emas.",
+        "grade": "ixtilofli",
+        "sources": [
+          {
+            "type": "tarix",
+            "work": "Al-Bidoya van-Nihoya",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": null,
+            "ref": "Ibn Kasir, «Al-Bidoya van-Nihoya», Siyrat qissasi",
+            "verified": false
+          }
+        ]
+      }
+    ],
+    "bibliography": [
+      {
+        "key": "tanzil-uthmani",
+        "title": "Qur'oni Karim, Usmoniy matn (Tanzil Project, v1.1)",
+        "author": "Tanzil Project",
+        "edition": "tanzil.net, CC BY 3.0"
+      },
+      {
+        "key": "anbiyolar-draft",
+        "title": "O'zbekcha ma'no tarjimasi — loyiha ishchi tarjimasi (mutaxassis tekshiruvi talab qilinadi)"
+      },
+      {
+        "key": "bukhari",
+        "title": "Al-Jome' as-sahih",
+        "author": "Imom Buxoriy"
+      },
+      {
+        "key": "muslim",
+        "title": "Al-Musnad as-sahih",
+        "author": "Imom Muslim"
+      },
+      {
+        "key": "ibn-kathir-tafsir",
+        "title": "Tafsir al-Qur'on al-Azim",
+        "author": "Ibn Kasir"
+      },
+      {
+        "key": "ibn-kathir-bidaya",
+        "title": "Al-Bidoya van-Nihoya",
+        "author": "Ibn Kasir"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1549 @@
+{
+  "id": "ibrohim",
+  "name": {
+    "uz": "Ibrohim",
+    "ar": "إبراهيم"
+  },
+  "honorific": "alayhissalom",
+  "status": "draft",
+  "updated": "2026-11-30",
+  "sections": {
+    "identity": {
+      "titles": [
+        {
+          "text": "Alloh Ibrohimni xalil (do'st) qilib oldi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 4,
+              "ayah_from": 125,
+              "ayah_to": null,
+              "ref": "Niso surasi, 125",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Hanif (botildan haqqa moyil), musulmon bo'lgan; mushriklardan bo'lmagan.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 3,
+              "ayah_from": 67,
+              "ayah_to": null,
+              "ref": "Oli Imron surasi, 67",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Bir o'zi bir ummat, Allohga itoatkor, hanif edi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 16,
+              "ayah_from": 120,
+              "ayah_to": null,
+              "ref": "Nahl surasi, 120",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "O'ta rostgo'y payg'ambar.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 19,
+              "ayah_from": 41,
+              "ayah_to": null,
+              "ref": "Maryam surasi, 41",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Juda halim, ko'p oh tortuvchi (yumshoq qalbli) va Allohga qaytuvchi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 9,
+              "ayah_from": 114,
+              "ayah_to": null,
+              "ref": "Tavba surasi, 114",
+              "verified": true
+            },
+            {
+              "type": "quran",
+              "surah": 11,
+              "ayah_from": 75,
+              "ayah_to": null,
+              "ref": "Hud surasi, 75",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Alloh uni sinovdan o'tkazib, odamlarga imom qildi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 2,
+              "ayah_from": 124,
+              "ayah_to": null,
+              "ref": "Baqara surasi, 124",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Musulmonlarning «otasi Ibrohimning millati».",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 22,
+              "ayah_from": 78,
+              "ayah_to": null,
+              "ref": "Haj surasi, 78",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Vafo qilgan Ibrohim.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 53,
+              "ayah_from": 37,
+              "ayah_to": null,
+              "ref": "Najm surasi, 37",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Ulul-azm payg'ambarlar qatorida alohida zikr qilinadi.",
+          "grade": "ixtilofli",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 33,
+              "ayah_from": 7,
+              "ayah_to": null,
+              "ref": "Ahzob surasi, 7",
+              "verified": true
+            },
+            {
+              "type": "quran",
+              "surah": 42,
+              "ayah_from": 13,
+              "ayah_to": null,
+              "ref": "Shuro surasi, 13",
+              "verified": true
+            }
+          ],
+          "note": "Ulul-azm kimlar ekani ixtilofli (kirish bo'limiga qarang)."
+        }
+      ],
+      "quran_mentions": {
+        "count": 69,
+        "method": "Tanzil Usmoniy matnida harakatlar olib tashlanib, «إبرهيم» va Baqara surasidagi «إبرهم» (Usmoniy imlo) shakl(lar)i old qo'shimchalar (و، ف، يا، ل، ب، ك) va tanwinli alif bilan avtomatik sanaldi. Skript: scripts/count-mentions.mjs",
+        "verified": true
+      }
+    },
+    "lineage": {
+      "nasab": [
+        {
+          "text": "Otasining ismi Qur'onda «Ozar» deb keladi; u butlarga ibodat qilar edi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 6,
+              "ayah_from": 74,
+              "ayah_to": null,
+              "ref": "An'om surasi, 74",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Qiyomat kuni Ibrohim otasi Ozarni g'ubor va qorayish ustida uchratishi sahih hadisda keladi.",
+          "grade": "sahih",
+          "sources": [
+            {
+              "type": "hadith",
+              "collection": "Buxoriy",
+              "book": "Kitob ahodis al-anbiyo",
+              "chapter": null,
+              "number": "3350",
+              "numbering": "Muhammad Fuod Abdulboqiy",
+              "narrator": "Abu Hurayra",
+              "authenticity": {
+                "grade": "sahih",
+                "by": "Buxoriy (Sahih kitobiga kiritgan)"
+              },
+              "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "O'g'illari Ismoil va Ishoq; Ishoqdan Ya'qub.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 14,
+              "ayah_from": 39,
+              "ayah_to": null,
+              "ref": "Ibrohim surasi, 39",
+              "verified": true
+            },
+            {
+              "type": "quran",
+              "surah": 11,
+              "ayah_from": 71,
+              "ayah_to": null,
+              "ref": "Hud surasi, 71",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Uning zurriyotiga payg'ambarlik va kitob berildi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 29,
+              "ayah_from": 27,
+              "ayah_to": null,
+              "ref": "Ankabut surasi, 27",
+              "verified": true
+            },
+            {
+              "type": "quran",
+              "surah": 57,
+              "ayah_from": 26,
+              "ayah_to": null,
+              "ref": "Hadid surasi, 26",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Nuhning ergashuvchilaridan (shiasidan) edi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 37,
+              "ayah_from": 83,
+              "ayah_to": null,
+              "ref": "Soffot surasi, 83",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "place": [
+        {
+          "text": "Qavmi Iroq hududida (Bobil yoki Kuso) yashagan degan qavl tarix kitoblarida keladi. [Manba tekshirilishi kerak]",
+          "grade": "ixtilofli",
+          "sources": [],
+          "needs_source": true,
+          "approximate": true
+        },
+        {
+          "text": "Robbisi tomon hijrat qildi; Alloh uni va Lutni olamlar uchun barakali qilingan yerga qutqardi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 29,
+              "ayah_from": 26,
+              "ayah_to": null,
+              "ref": "Ankabut surasi, 26",
+              "verified": true
+            },
+            {
+              "type": "quran",
+              "surah": 21,
+              "ayah_from": 71,
+              "ayah_to": null,
+              "ref": "Anbiyo surasi, 71",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Barakali yer — Shom (Falastin) deb tafsir qilingan.",
+          "grade": "hasan",
+          "sources": [
+            {
+              "type": "tafsir",
+              "work": "Tafsir al-Qur'on al-Azim",
+              "author": "Ibn Kasir",
+              "edition": null,
+              "volume": null,
+              "page": null,
+              "on_ayah": "Anbiyo: 71",
+              "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Anbiyo: 71 oyat tafsiri",
+              "verified": false
+            },
+            {
+              "type": "tafsir",
+              "work": "Jome' al-bayon",
+              "author": "Tabariy",
+              "edition": null,
+              "volume": null,
+              "page": null,
+              "on_ayah": "Anbiyo: 71",
+              "ref": "Tabariy, «Jome' al-bayon», Anbiyo: 71 oyat tafsiri",
+              "verified": false
+            }
+          ],
+          "approximate": true
+        },
+        {
+          "text": "Zurriyotidan bir qismini Baytulloh huzuridagi ekinsiz vodiyga joylashtirdi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 14,
+              "ayah_from": 37,
+              "ayah_to": null,
+              "ref": "Ibrohim surasi, 37",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "region_ids": [
+        "iroq-janubi",
+        "shom",
+        "makka"
+      ],
+      "people": [
+        {
+          "text": "Qavmi butlarga ibodat qilar edi va ota-bobolarini taqlid qilar edi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 21,
+              "ayah_from": 52,
+              "ayah_to": 53,
+              "ref": "Anbiyo surasi, 52–53",
+              "verified": true
+            },
+            {
+              "type": "quran",
+              "surah": 26,
+              "ayah_from": 70,
+              "ayah_to": 74,
+              "ref": "Shuaro surasi, 70–74",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Robbisi haqida Ibrohim bilan tortishgan podshoh bor edi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 2,
+              "ayah_from": 258,
+              "ayah_to": null,
+              "ref": "Baqara surasi, 258",
+              "verified": true
+            }
+          ]
+        }
+      ]
+    },
+    "era": {
+      "relative": [
+        {
+          "text": "Qur'onda Ibrohim qavmi Nuh, Od va Samud qavmlaridan keyin zikr qilinadi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 9,
+              "ayah_from": 70,
+              "ayah_to": null,
+              "ref": "Tavba surasi, 70",
+              "verified": true
+            }
+          ],
+          "note": "Zikr tartibi xronologiyaga ishora sifatida olinadi."
+        },
+        {
+          "text": "Lut uning zamondoshi bo'lib, unga iymon keltirgan.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 29,
+              "ayah_from": 26,
+              "ayah_to": null,
+              "ref": "Ankabut surasi, 26",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Tavrot va Injil undan keyin nozil qilingan.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 3,
+              "ayah_from": 65,
+              "ayah_to": null,
+              "ref": "Oli Imron surasi, 65",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "after": [
+        "solih"
+      ],
+      "before": [
+        "ismoil",
+        "ishoq"
+      ],
+      "contemporaries": [
+        "lut"
+      ]
+    },
+    "dawah": {
+      "message": [
+        {
+          "text": "Otasini butlarga ibodat qilishdan qaytardi va unga mehr bilan nasihat qildi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 19,
+              "ayah_from": 42,
+              "ayah_to": 45,
+              "ref": "Maryam surasi, 42–45",
+              "verified": true
+            },
+            {
+              "type": "quran",
+              "surah": 6,
+              "ayah_from": 74,
+              "ayah_to": null,
+              "ref": "An'om surasi, 74",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Qavmiga: «Sizlar ibodat qilayotgan bu haykallar nima?» deb savol berdi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 21,
+              "ayah_from": 52,
+              "ayah_to": null,
+              "ref": "Anbiyo surasi, 52",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Ular ibodat qilayotgan narsalar foyda ham, zarar ham bera olmasligini ko'rsatdi; Robbi esa yaratgan, hidoyat qiladigan, yediradigan, shifo beradigan Zot ekanini bayon qildi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 26,
+              "ayah_from": 72,
+              "ayah_to": 82,
+              "ref": "Shuaro surasi, 72–82",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Yulduz, oy va quyosh botishini dalil qilib, ularga ibodat qilish botil ekanini ko'rsatdi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 6,
+              "ayah_from": 76,
+              "ayah_to": 79,
+              "ref": "An'om surasi, 76–79",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Podshoh bilan munozarada: «Alloh quyoshni mashriqdan chiqaradi, sen uni mag'ribdan chiqar», deb uni lol qoldirdi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 2,
+              "ayah_from": 258,
+              "ayah_to": null,
+              "ref": "Baqara surasi, 258",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "response": [
+        {
+          "text": "Qavmi: «Biz ota-bobolarimizni shunday qilayotgan holda topdik», dedilar.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 26,
+              "ayah_from": 74,
+              "ayah_to": null,
+              "ref": "Shuaro surasi, 74",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Otasi uni toshbo'ron qilish bilan tahdid qilib, haydab yubordi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 19,
+              "ayah_from": 46,
+              "ayah_to": null,
+              "ref": "Maryam surasi, 46",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Uni kuydirishga qaror qilishdi: «Uni kuydiringlar va ilohlaringizga yordam beringlar».",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 21,
+              "ayah_from": 68,
+              "ayah_to": null,
+              "ref": "Anbiyo surasi, 68",
+              "verified": true
+            },
+            {
+              "type": "quran",
+              "surah": 29,
+              "ayah_from": 24,
+              "ayah_to": null,
+              "ref": "Ankabut surasi, 24",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Qavmidan faqat Lut iymon keltirdi.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 29,
+              "ayah_from": 26,
+              "ayah_to": null,
+              "ref": "Ankabut surasi, 26",
+              "verified": true
+            }
+          ]
+        }
+      ]
+    },
+    "miracles": [
+      {
+        "text": "Olov Allohning amri bilan unga salqin va salomat bo'ldi.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 21,
+            "ayah_from": 69,
+            "ayah_to": null,
+            "ref": "Anbiyo surasi, 69",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "O'lganlarni tiriltirish qanday bo'lishini ko'rsatish uchun to'rt qush unga tiriltirib ko'rsatildi.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 2,
+            "ayah_from": 260,
+            "ayah_to": null,
+            "ref": "Baqara surasi, 260",
+            "verified": true
+          }
+        ]
+      }
+    ],
+    "events": [
+      {
+        "title": "Butlarni sindirish",
+        "claims": [
+          {
+            "text": "Qavmi yo'qligida butlarni parcha-parcha qilib, faqat kattasini qoldirdi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 21,
+                "ayah_from": 57,
+                "ayah_to": 58,
+                "ref": "Anbiyo surasi, 57–58",
+                "verified": true
+              },
+              {
+                "type": "quran",
+                "surah": 37,
+                "ayah_from": 91,
+                "ayah_to": 93,
+                "ref": "Soffot surasi, 91–93",
+                "verified": true
+              }
+            ]
+          },
+          {
+            "text": "So'roq qilinganda: «Balki buni ularning kattasi qilgandir, agar gapira olsalar, ulardan so'ranglar», dedi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 21,
+                "ayah_from": 62,
+                "ayah_to": 63,
+                "ref": "Anbiyo surasi, 62–63",
+                "verified": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Olovga tashlanishi",
+        "claims": [
+          {
+            "text": "Alloh: «Ey olov, Ibrohimga salqin va salomat bo'l», dedi; ular makr qildilar, Alloh ularni ziyon ko'ruvchilar qildi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 21,
+                "ayah_from": 68,
+                "ayah_to": 70,
+                "ref": "Anbiyo surasi, 68–70",
+                "verified": true
+              },
+              {
+                "type": "quran",
+                "surah": 37,
+                "ayah_from": 97,
+                "ayah_to": 98,
+                "ref": "Soffot surasi, 97–98",
+                "verified": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Hijrat",
+        "claims": [
+          {
+            "text": "U Robbisi tomon hijrat qildi va Alloh uni Lut bilan barakali yerga qutqardi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 29,
+                "ayah_from": 26,
+                "ayah_to": null,
+                "ref": "Ankabut surasi, 26",
+                "verified": true
+              },
+              {
+                "type": "quran",
+                "surah": 21,
+                "ayah_from": 71,
+                "ayah_to": null,
+                "ref": "Anbiyo surasi, 71",
+                "verified": true
+              },
+              {
+                "type": "quran",
+                "surah": 37,
+                "ayah_from": 99,
+                "ayah_to": null,
+                "ref": "Soffot surasi, 99",
+                "verified": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Mehmon farishtalar va Ishoq xushxabari",
+        "claims": [
+          {
+            "text": "Farishtalar unga mehmon bo'lib keldi; u qovurilgan buzoq keltirdi. Ular Ishoq va undan keyin Ya'qub bilan xushxabar berdilar.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 11,
+                "ayah_from": 69,
+                "ayah_to": 72,
+                "ref": "Hud surasi, 69–72",
+                "verified": true
+              },
+              {
+                "type": "quran",
+                "surah": 51,
+                "ayah_from": 24,
+                "ayah_to": 30,
+                "ref": "Zoriyot surasi, 24–30",
+                "verified": true
+              }
+            ]
+          },
+          {
+            "text": "Ibrohim Lut qavmi haqida farishtalar bilan tortishdi; unga bu ishdan qaytish buyurildi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 11,
+                "ayah_from": 74,
+                "ayah_to": 76,
+                "ref": "Hud surasi, 74–76",
+                "verified": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Ismoil va onasining Makkaga joylashtirilishi",
+        "claims": [
+          {
+            "text": "«Robbimiz, men zurriyotimdan (bir qismini) Sening hurmatli Baytingning huzuridagi ekinsiz vodiyga joylashtirdim...»",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 14,
+                "ayah_from": 37,
+                "ayah_to": null,
+                "ref": "Ibrohim surasi, 37",
+                "verified": true
+              }
+            ]
+          },
+          {
+            "text": "Ibrohim Hojar va emizikli Ismoilni Baytulloh o'rniga qoldirgani, Hojarning Safo va Marva orasida yugurgani va Zamzam chiqishi uzun hadisda keladi.",
+            "grade": "sahih",
+            "sources": [
+              {
+                "type": "hadith",
+                "collection": "Buxoriy",
+                "book": "Kitob ahodis al-anbiyo",
+                "chapter": null,
+                "number": "3364, 3365",
+                "numbering": "Muhammad Fuod Abdulboqiy",
+                "narrator": "Ibn Abbos",
+                "authenticity": {
+                  "grade": "sahih",
+                  "by": "Buxoriy (Sahih kitobiga kiritgan)"
+                },
+                "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+                "verified": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "O'g'lini qurbon qilish sinovi",
+        "claims": [
+          {
+            "text": "Tushida o'g'lini so'yayotganini ko'rdi; o'g'li: «Ey otajon, buyurilgan narsani qil», dedi. Ikkalasi taslim bo'lganda, Alloh uni ulug' qurbonlik bilan fido qildi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 37,
+                "ayah_from": 100,
+                "ayah_to": 107,
+                "ref": "Soffot surasi, 100–107",
+                "verified": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Ka'baning qurilishi",
+        "claims": [
+          {
+            "text": "Ibrohim va Ismoil Baytning poydevorlarini ko'tarib, duo qildilar.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 2,
+                "ayah_from": 127,
+                "ayah_to": 129,
+                "ref": "Baqara surasi, 127–129",
+                "verified": true
+              }
+            ]
+          },
+          {
+            "text": "Baytning o'rni Ibrohimga ko'rsatildi va u odamlarni hajga chaqirishga buyurildi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 22,
+                "ayah_from": 26,
+                "ayah_to": 27,
+                "ref": "Haj surasi, 26–27",
+                "verified": true
+              }
+            ]
+          },
+          {
+            "text": "Maqomi Ibrohim — Baytdagi ochiq oyatlardan.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 2,
+                "ayah_from": 125,
+                "ayah_to": null,
+                "ref": "Baqara surasi, 125",
+                "verified": true
+              },
+              {
+                "type": "quran",
+                "surah": 3,
+                "ayah_from": 97,
+                "ayah_to": null,
+                "ref": "Oli Imron surasi, 97",
+                "verified": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Kalimalar bilan sinalishi",
+        "claims": [
+          {
+            "text": "Robbisi uni bir qancha kalimalar bilan sinadi, u ularni to'liq ado etdi.",
+            "grade": "quran",
+            "sources": [
+              {
+                "type": "quran",
+                "surah": 2,
+                "ayah_from": 124,
+                "ayah_to": null,
+                "ref": "Baqara surasi, 124",
+                "verified": true
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "scripture": {
+      "books": [
+        "suhuf"
+      ],
+      "claims": [
+        {
+          "text": "Ibrohim va Musoga sahifalar berilgan.",
+          "grade": "quran",
+          "sources": [
+            {
+              "type": "quran",
+              "surah": 87,
+              "ayah_from": 18,
+              "ayah_to": 19,
+              "ref": "A'lo surasi, 18–19",
+              "verified": true
+            },
+            {
+              "type": "quran",
+              "surah": 53,
+              "ayah_from": 36,
+              "ayah_to": 37,
+              "ref": "Najm surasi, 36–37",
+              "verified": true
+            }
+          ]
+        }
+      ]
+    },
+    "ayat": [
+      {
+        "surah": 2,
+        "surah_name": "Baqara",
+        "ayah_from": 124,
+        "ayah_to": null,
+        "arabic": "وَإِذِ ٱبْتَلَىٰٓ إِبْرَٰهِـۧمَ رَبُّهُۥ بِكَلِمَٰتٍ فَأَتَمَّهُنَّ قَالَ إِنِّى جَاعِلُكَ لِلنَّاسِ إِمَامًا قَالَ وَمِن ذُرِّيَّتِى قَالَ لَا يَنَالُ عَهْدِى ٱلظَّٰلِمِينَ ۝١٢٤",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "Eslang, Ibrohimni Robbisi bir qancha kalimalar bilan sinadi, u ularni to'liq ado etdi. (Alloh): «Men seni odamlarga imom qiluvchiman», dedi. U: «Zurriyotimdan hammi?» dedi. (Alloh): «Mening ahdim zolimlarga yetmaydi», dedi.",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Imomlik",
+        "verified": true
+      },
+      {
+        "surah": 2,
+        "surah_name": "Baqara",
+        "ayah_from": 127,
+        "ayah_to": 128,
+        "arabic": "وَإِذْ يَرْفَعُ إِبْرَٰهِـۧمُ ٱلْقَوَاعِدَ مِنَ ٱلْبَيْتِ وَإِسْمَٰعِيلُ رَبَّنَا تَقَبَّلْ مِنَّآ إِنَّكَ أَنتَ ٱلسَّمِيعُ ٱلْعَلِيمُ ۝١٢٧ رَبَّنَا وَٱجْعَلْنَا مُسْلِمَيْنِ لَكَ وَمِن ذُرِّيَّتِنَآ أُمَّةً مُّسْلِمَةً لَّكَ وَأَرِنَا مَنَاسِكَنَا وَتُبْ عَلَيْنَآ إِنَّكَ أَنتَ ٱلتَّوَّابُ ٱلرَّحِيمُ ۝١٢٨",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "Eslang, Ibrohim va Ismoil Baytning poydevorlarini ko'tarar ekanlar: «Robbimiz, bizdan qabul qil. Albatta, Sen eshituvchi, biluvchi Zotsan. Robbimiz, ikkimizni O'zingga musulmon qil, zurriyotimizdan ham Senga musulmon bo'lgan ummat (qil), bizga ibodat yo'llarimizni ko'rsat va tavbamizni qabul qil. Albatta, Sen tavbalarni qabul qiluvchi, rahmli Zotsan», (dedilar).",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Ka'baning qurilishi",
+        "verified": true
+      },
+      {
+        "surah": 6,
+        "surah_name": "An'om",
+        "ayah_from": 76,
+        "ayah_to": 79,
+        "arabic": "فَلَمَّا جَنَّ عَلَيْهِ ٱلَّيْلُ رَءَا كَوْكَبًا قَالَ هَٰذَا رَبِّى فَلَمَّآ أَفَلَ قَالَ لَآ أُحِبُّ ٱلْـَٔافِلِينَ ۝٧٦ فَلَمَّا رَءَا ٱلْقَمَرَ بَازِغًا قَالَ هَٰذَا رَبِّى فَلَمَّآ أَفَلَ قَالَ لَئِن لَّمْ يَهْدِنِى رَبِّى لَأَكُونَنَّ مِنَ ٱلْقَوْمِ ٱلضَّآلِّينَ ۝٧٧ فَلَمَّا رَءَا ٱلشَّمْسَ بَازِغَةً قَالَ هَٰذَا رَبِّى هَٰذَآ أَكْبَرُ فَلَمَّآ أَفَلَتْ قَالَ يَٰقَوْمِ إِنِّى بَرِىٓءٌ مِّمَّا تُشْرِكُونَ ۝٧٨ إِنِّى وَجَّهْتُ وَجْهِىَ لِلَّذِى فَطَرَ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضَ حَنِيفًا وَمَآ أَنَا۠ مِنَ ٱلْمُشْرِكِينَ ۝٧٩",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "Tun uni qoplaganda, bir yulduzni ko'rib: «Mana shu Robbim», dedi. U botganda: «Men botuvchilarni sevmayman», dedi. Oyni chiqib kelayotgan holda ko'rganda: «Mana shu Robbim», dedi. U botganda: «Agar Robbim meni hidoyat qilmasa, albatta adashgan qavmdan bo'laman», dedi. Quyoshni chiqib kelayotgan holda ko'rganda: «Mana shu Robbim, bu kattaroq», dedi. U botganda: «Ey qavmim, men sizlar shirk keltirayotgan narsalardan beziman. Men yuzimni osmonlar va yerni yaratgan Zotga hanif holda qaratdim va men mushriklardan emasman», dedi.",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Yulduz, oy va quyosh",
+        "verified": true
+      },
+      {
+        "surah": 19,
+        "surah_name": "Maryam",
+        "ayah_from": 41,
+        "ayah_to": 45,
+        "arabic": "وَٱذْكُرْ فِى ٱلْكِتَٰبِ إِبْرَٰهِيمَ إِنَّهُۥ كَانَ صِدِّيقًا نَّبِيًّا ۝٤١ إِذْ قَالَ لِأَبِيهِ يَٰٓأَبَتِ لِمَ تَعْبُدُ مَا لَا يَسْمَعُ وَلَا يُبْصِرُ وَلَا يُغْنِى عَنكَ شَيْـًٔا ۝٤٢ يَٰٓأَبَتِ إِنِّى قَدْ جَآءَنِى مِنَ ٱلْعِلْمِ مَا لَمْ يَأْتِكَ فَٱتَّبِعْنِىٓ أَهْدِكَ صِرَٰطًا سَوِيًّا ۝٤٣ يَٰٓأَبَتِ لَا تَعْبُدِ ٱلشَّيْطَٰنَ إِنَّ ٱلشَّيْطَٰنَ كَانَ لِلرَّحْمَٰنِ عَصِيًّا ۝٤٤ يَٰٓأَبَتِ إِنِّىٓ أَخَافُ أَن يَمَسَّكَ عَذَابٌ مِّنَ ٱلرَّحْمَٰنِ فَتَكُونَ لِلشَّيْطَٰنِ وَلِيًّا ۝٤٥",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "Kitobda Ibrohimni zikr qil. Albatta, u o'ta rostgo'y payg'ambar edi. Eslang, u otasiga: «Ey otajon, eshitmaydigan, ko'rmaydigan va sendan hech narsani daf qilmaydigan narsaga nega ibodat qilasan? Ey otajon, menga senga kelmagan ilm keldi, bas, menga ergash, seni to'g'ri yo'lga boshlayman. Ey otajon, shaytonga ibodat qilma, albatta shayton Rahmonga osiy bo'lgan. Ey otajon, men senga Rahmon tomonidan azob yetib, shaytonga do'st bo'lib qolishingdan qo'rqaman», dedi.",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Otasiga nasihat",
+        "verified": true
+      },
+      {
+        "surah": 21,
+        "surah_name": "Anbiyo",
+        "ayah_from": 68,
+        "ayah_to": 70,
+        "arabic": "قَالُوا۟ حَرِّقُوهُ وَٱنصُرُوٓا۟ ءَالِهَتَكُمْ إِن كُنتُمْ فَٰعِلِينَ ۝٦٨ قُلْنَا يَٰنَارُ كُونِى بَرْدًا وَسَلَٰمًا عَلَىٰٓ إِبْرَٰهِيمَ ۝٦٩ وَأَرَادُوا۟ بِهِۦ كَيْدًا فَجَعَلْنَٰهُمُ ٱلْأَخْسَرِينَ ۝٧٠",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "Ular: «Agar (biror ish) qiluvchi bo'lsangiz, uni kuydiringlar va ilohlaringizga yordam beringlar», dedilar. Biz: «Ey olov, Ibrohimga salqin va salomat bo'l», dedik. Ular unga makr qilmoqchi bo'ldilar, bas, Biz ularni eng ziyon ko'ruvchilar qildik.",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Olov salqin bo'ldi",
+        "verified": true
+      },
+      {
+        "surah": 2,
+        "surah_name": "Baqara",
+        "ayah_from": 258,
+        "ayah_to": null,
+        "arabic": "أَلَمْ تَرَ إِلَى ٱلَّذِى حَآجَّ إِبْرَٰهِـۧمَ فِى رَبِّهِۦٓ أَنْ ءَاتَىٰهُ ٱللَّهُ ٱلْمُلْكَ إِذْ قَالَ إِبْرَٰهِـۧمُ رَبِّىَ ٱلَّذِى يُحْىِۦ وَيُمِيتُ قَالَ أَنَا۠ أُحْىِۦ وَأُمِيتُ قَالَ إِبْرَٰهِـۧمُ فَإِنَّ ٱللَّهَ يَأْتِى بِٱلشَّمْسِ مِنَ ٱلْمَشْرِقِ فَأْتِ بِهَا مِنَ ٱلْمَغْرِبِ فَبُهِتَ ٱلَّذِى كَفَرَ وَٱللَّهُ لَا يَهْدِى ٱلْقَوْمَ ٱلظَّٰلِمِينَ ۝٢٥٨",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "Alloh unga podshohlik bergani uchun Ibrohim bilan Robbisi haqida tortishgan kimsani ko'rmadingmi? Ibrohim: «Mening Robbim tiriltiradi va o'ldiradi», deganda, u: «Men ham tiriltiraman va o'ldiraman», dedi. Ibrohim: «Alloh quyoshni mashriqdan chiqaradi, sen uni mag'ribdan chiqar», dedi. Kofir bo'lgan kimsa lol qoldi. Alloh zolim qavmni hidoyat qilmaydi.",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Podshoh bilan munozara",
+        "verified": true
+      },
+      {
+        "surah": 2,
+        "surah_name": "Baqara",
+        "ayah_from": 260,
+        "ayah_to": null,
+        "arabic": "وَإِذْ قَالَ إِبْرَٰهِـۧمُ رَبِّ أَرِنِى كَيْفَ تُحْىِ ٱلْمَوْتَىٰ قَالَ أَوَلَمْ تُؤْمِن قَالَ بَلَىٰ وَلَٰكِن لِّيَطْمَئِنَّ قَلْبِى قَالَ فَخُذْ أَرْبَعَةً مِّنَ ٱلطَّيْرِ فَصُرْهُنَّ إِلَيْكَ ثُمَّ ٱجْعَلْ عَلَىٰ كُلِّ جَبَلٍ مِّنْهُنَّ جُزْءًا ثُمَّ ٱدْعُهُنَّ يَأْتِينَكَ سَعْيًا وَٱعْلَمْ أَنَّ ٱللَّهَ عَزِيزٌ حَكِيمٌ ۝٢٦٠",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "Eslang, Ibrohim: «Robbim, o'liklarni qanday tiriltirishingni menga ko'rsat», dedi. (Alloh): «Iymon keltirmaganmisan?» dedi. U: «Albatta (iymon keltirganman), lekin qalbim xotirjam bo'lishi uchun», dedi. (Alloh): «To'rtta qushni olib, o'zingga o'rgat, so'ng har bir tog'ga ulardan bir bo'lagini qo'y, keyin ularni chaqir, senga shoshib keladilar. Bilginki, Alloh qudratli va hikmatli Zotdir», dedi.",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Qushlarning tiriltirilishi",
+        "verified": true
+      },
+      {
+        "surah": 14,
+        "surah_name": "Ibrohim",
+        "ayah_from": 37,
+        "ayah_to": null,
+        "arabic": "رَّبَّنَآ إِنِّىٓ أَسْكَنتُ مِن ذُرِّيَّتِى بِوَادٍ غَيْرِ ذِى زَرْعٍ عِندَ بَيْتِكَ ٱلْمُحَرَّمِ رَبَّنَا لِيُقِيمُوا۟ ٱلصَّلَوٰةَ فَٱجْعَلْ أَفْـِٔدَةً مِّنَ ٱلنَّاسِ تَهْوِىٓ إِلَيْهِمْ وَٱرْزُقْهُم مِّنَ ٱلثَّمَرَٰتِ لَعَلَّهُمْ يَشْكُرُونَ ۝٣٧",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "«Robbimiz, men zurriyotimdan (bir qismini) Sening hurmatli Baytingning huzuridagi ekinsiz vodiyga joylashtirdim. Robbimiz, namozni qoim qilishlari uchun (shunday qildim). Bas, odamlardan ba'zilarining qalblarini ularga moyil qil va ularni mevalar bilan rizqlantir, shoyad shukr qilsalar.»",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Ekinsiz vodiy duosi",
+        "verified": true
+      },
+      {
+        "surah": 37,
+        "surah_name": "Soffot",
+        "ayah_from": 102,
+        "ayah_to": 107,
+        "arabic": "فَلَمَّا بَلَغَ مَعَهُ ٱلسَّعْىَ قَالَ يَٰبُنَىَّ إِنِّىٓ أَرَىٰ فِى ٱلْمَنَامِ أَنِّىٓ أَذْبَحُكَ فَٱنظُرْ مَاذَا تَرَىٰ قَالَ يَٰٓأَبَتِ ٱفْعَلْ مَا تُؤْمَرُ سَتَجِدُنِىٓ إِن شَآءَ ٱللَّهُ مِنَ ٱلصَّٰبِرِينَ ۝١٠٢ فَلَمَّآ أَسْلَمَا وَتَلَّهُۥ لِلْجَبِينِ ۝١٠٣ وَنَٰدَيْنَٰهُ أَن يَٰٓإِبْرَٰهِيمُ ۝١٠٤ قَدْ صَدَّقْتَ ٱلرُّءْيَآ إِنَّا كَذَٰلِكَ نَجْزِى ٱلْمُحْسِنِينَ ۝١٠٥ إِنَّ هَٰذَا لَهُوَ ٱلْبَلَٰٓؤُا۟ ٱلْمُبِينُ ۝١٠٦ وَفَدَيْنَٰهُ بِذِبْحٍ عَظِيمٍ ۝١٠٧",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "U (o'g'li) u bilan birga yurishga yetganda, (Ibrohim): «Ey o'g'ilcham, men tushimda seni so'yayotganimni ko'ryapman, qara, nima deysan?» dedi. U: «Ey otajon, buyurilgan narsani qil. Inshaalloh, meni sabr qiluvchilardan topasan», dedi. Ikkalasi taslim bo'lib, (otasi) uni peshonasi bilan yotqizganda, Biz unga: «Ey Ibrohim, tushingni tasdiq qilding», deb nido qildik. Albatta, Biz yaxshilik qiluvchilarni shunday mukofotlaymiz. Albatta, bu ochiq sinovdir. Va uni ulug' qurbonlik bilan fido qildik.",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Qurbonlik sinovi",
+        "verified": true
+      },
+      {
+        "surah": 16,
+        "surah_name": "Nahl",
+        "ayah_from": 120,
+        "ayah_to": 123,
+        "arabic": "إِنَّ إِبْرَٰهِيمَ كَانَ أُمَّةً قَانِتًا لِّلَّهِ حَنِيفًا وَلَمْ يَكُ مِنَ ٱلْمُشْرِكِينَ ۝١٢٠ شَاكِرًا لِّأَنْعُمِهِ ٱجْتَبَىٰهُ وَهَدَىٰهُ إِلَىٰ صِرَٰطٍ مُّسْتَقِيمٍ ۝١٢١ وَءَاتَيْنَٰهُ فِى ٱلدُّنْيَا حَسَنَةً وَإِنَّهُۥ فِى ٱلْـَٔاخِرَةِ لَمِنَ ٱلصَّٰلِحِينَ ۝١٢٢ ثُمَّ أَوْحَيْنَآ إِلَيْكَ أَنِ ٱتَّبِعْ مِلَّةَ إِبْرَٰهِيمَ حَنِيفًا وَمَا كَانَ مِنَ ٱلْمُشْرِكِينَ ۝١٢٣",
+        "arabic_source": "tanzil-uthmani",
+        "translation": "Albatta, Ibrohim Allohga itoatkor, hanif bir ummat edi va mushriklardan bo'lmagan edi. U Uning ne'matlariga shukr qiluvchi edi. (Alloh) uni tanladi va to'g'ri yo'lga hidoyat qildi. Unga dunyoda yaxshilik berdik, u oxiratda ham solihlardandir. So'ngra senga: «Hanif bo'lgan Ibrohimning millatiga ergash, u mushriklardan bo'lmagan», deb vahiy qildik.",
+        "translation_source": "anbiyolar-draft",
+        "topic": "Bir ummat",
+        "verified": true
+      }
+    ],
+    "hadiths": [
+      {
+        "text": "Qiyomat kuni birinchi bo'lib kiyim kiygiziladigan zot Ibrohimdir.",
+        "arabic": null,
+        "grade": "sahih",
+        "source": {
+          "type": "hadith",
+          "collection": "Buxoriy",
+          "book": "Kitob ahodis al-anbiyo",
+          "chapter": null,
+          "number": "3349",
+          "numbering": "Muhammad Fuod Abdulboqiy",
+          "narrator": "Ibn Abbos",
+          "authenticity": {
+            "grade": "sahih",
+            "by": "Buxoriy (Sahih kitobiga kiritgan)"
+          },
+          "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+          "verified": true
+        },
+        "also_in": [
+          {
+            "type": "hadith",
+            "collection": "Muslim",
+            "book": "Kitob al-janna",
+            "chapter": null,
+            "number": "2860",
+            "numbering": "Muhammad Fuod Abdulboqiy",
+            "narrator": "Ibn Abbos",
+            "authenticity": {
+              "grade": "sahih",
+              "by": "Muslim (Sahih kitobiga kiritgan)"
+            },
+            "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "Ibrohim faqat uch marta (zohiran haqiqatga to'g'ri kelmaydigan, ammo ma'nosi to'g'ri) gap aytgan: ikkitasi Alloh yo'lida — «Men betobman» va «Balki buni ularning kattasi qilgandir», biri Soraning ishida... Shu qissada zolim podshohning Soraga yomonlik qilmoqchi bo'lib qo'li qotib qolgani va unga Hojarni xizmatkor qilib bergani keladi. (hadisning mazmuni)",
+        "arabic": null,
+        "grade": "sahih",
+        "source": {
+          "type": "hadith",
+          "collection": "Buxoriy",
+          "book": "Kitob ahodis al-anbiyo",
+          "chapter": null,
+          "number": "3357, 3358",
+          "numbering": "Muhammad Fuod Abdulboqiy",
+          "narrator": "Abu Hurayra",
+          "authenticity": {
+            "grade": "sahih",
+            "by": "Buxoriy (Sahih kitobiga kiritgan)"
+          },
+          "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+          "verified": true
+        },
+        "also_in": [
+          {
+            "type": "hadith",
+            "collection": "Muslim",
+            "book": "Kitob al-foza'il",
+            "chapter": null,
+            "number": "2371",
+            "numbering": "Muhammad Fuod Abdulboqiy",
+            "narrator": "Abu Hurayra",
+            "authenticity": {
+              "grade": "sahih",
+              "by": "Muslim (Sahih kitobiga kiritgan)"
+            },
+            "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "Ibrohim Hojar va emizikli o'g'li Ismoilni Baytulloh huzuriga, Zamzam o'rnining tepasidagi daraxt ostiga qoldirdi... Hojar Safo va Marva orasida yetti marta yugurdi, so'ngra farishta Zamzam o'rnini kovladi va suv chiqdi... (uzun hadisning mazmuni)",
+        "arabic": null,
+        "grade": "sahih",
+        "source": {
+          "type": "hadith",
+          "collection": "Buxoriy",
+          "book": "Kitob ahodis al-anbiyo",
+          "chapter": null,
+          "number": "3364, 3365",
+          "numbering": "Muhammad Fuod Abdulboqiy",
+          "narrator": "Ibn Abbos",
+          "authenticity": {
+            "grade": "sahih",
+            "by": "Buxoriy (Sahih kitobiga kiritgan)"
+          },
+          "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+          "verified": true
+        }
+      },
+      {
+        "text": "Ibrohim sakson yoshida qadum (tesha) bilan xatna qildi.",
+        "arabic": null,
+        "grade": "sahih",
+        "source": {
+          "type": "hadith",
+          "collection": "Buxoriy",
+          "book": "Kitob ahodis al-anbiyo",
+          "chapter": null,
+          "number": "3356",
+          "numbering": "Muhammad Fuod Abdulboqiy",
+          "narrator": "Abu Hurayra",
+          "authenticity": {
+            "grade": "sahih",
+            "by": "Buxoriy (Sahih kitobiga kiritgan)"
+          },
+          "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+          "verified": true
+        },
+        "also_in": [
+          {
+            "type": "hadith",
+            "collection": "Muslim",
+            "book": "Kitob al-foza'il",
+            "chapter": null,
+            "number": "2370",
+            "numbering": "Muhammad Fuod Abdulboqiy",
+            "narrator": "Abu Hurayra",
+            "authenticity": {
+              "grade": "sahih",
+              "by": "Muslim (Sahih kitobiga kiritgan)"
+            },
+            "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "Me'roj kechasi Payg'ambar ﷺ Ibrohimni yettinchi osmonda Baytul-Ma'murga suyangan holda ko'rdi. (hadisning mazmuni)",
+        "arabic": null,
+        "grade": "sahih",
+        "source": {
+          "type": "hadith",
+          "collection": "Muslim",
+          "book": "Kitob al-iymon",
+          "chapter": null,
+          "number": "162",
+          "numbering": "Muhammad Fuod Abdulboqiy",
+          "narrator": "Anas ibn Molik",
+          "authenticity": {
+            "grade": "sahih",
+            "by": "Muslim (Sahih kitobiga kiritgan)"
+          },
+          "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+          "verified": true
+        },
+        "also_in": [
+          {
+            "type": "hadith",
+            "collection": "Buxoriy",
+            "book": "Kitob bad' al-xalq; Kitob manoqib al-ansor",
+            "chapter": null,
+            "number": "3207, 3887",
+            "numbering": "Muhammad Fuod Abdulboqiy",
+            "narrator": "Molik ibn Sa'sa'a",
+            "authenticity": {
+              "grade": "sahih",
+              "by": "Buxoriy (Sahih kitobiga kiritgan)"
+            },
+            "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "Ibrohim qiyomat kuni otasi Ozarni uchratib: «Robbim, Sen meni qayta tiriladigan kunda sharmanda qilmaslikka va'da bergansan», deydi... (hadisning mazmuni)",
+        "arabic": null,
+        "grade": "sahih",
+        "source": {
+          "type": "hadith",
+          "collection": "Buxoriy",
+          "book": "Kitob ahodis al-anbiyo",
+          "chapter": null,
+          "number": "3350",
+          "numbering": "Muhammad Fuod Abdulboqiy",
+          "narrator": "Abu Hurayra",
+          "authenticity": {
+            "grade": "sahih",
+            "by": "Buxoriy (Sahih kitobiga kiritgan)"
+          },
+          "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+          "verified": true
+        }
+      }
+    ],
+    "lessons": [
+      {
+        "text": "Tavhid uchun hamma narsadan, hatto otadan ham voz kechishga tayyor bo'lish.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 60,
+            "ayah_from": 4,
+            "ayah_to": null,
+            "ref": "Mumtahana surasi, 4",
+            "verified": true
+          },
+          {
+            "type": "quran",
+            "surah": 9,
+            "ayah_from": 114,
+            "ayah_to": null,
+            "ref": "Tavba surasi, 114",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "Da'vatda aql va dalil bilan, mehr va odob bilan so'zlash.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 19,
+            "ayah_from": 42,
+            "ayah_to": 45,
+            "ref": "Maryam surasi, 42–45",
+            "verified": true
+          },
+          {
+            "type": "quran",
+            "surah": 6,
+            "ayah_from": 76,
+            "ayah_to": 79,
+            "ref": "An'om surasi, 76–79",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "Allohning amriga to'liq taslim bo'lish sinovlarga yo'l ochadi va mukofot keltiradi.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 37,
+            "ayah_from": 102,
+            "ayah_to": 107,
+            "ref": "Soffot surasi, 102–107",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "Duo qilishda zurriyot va kelajak avlod haqida ham qayg'urish.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 14,
+            "ayah_from": 35,
+            "ayah_to": 41,
+            "ref": "Ibrohim surasi, 35–41",
+            "verified": true
+          },
+          {
+            "type": "quran",
+            "surah": 2,
+            "ayah_from": 128,
+            "ayah_to": 129,
+            "ref": "Baqara surasi, 128–129",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "Mehmonni hurmat qilish.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 51,
+            "ayah_from": 24,
+            "ayah_to": 27,
+            "ref": "Zoriyot surasi, 24–27",
+            "verified": true
+          }
+        ]
+      }
+    ],
+    "disputed": [
+      {
+        "text": "Qurbon qilinmoqchi bo'lgan o'g'il (zabih) kim ekani ixtilofli.",
+        "grade": "ixtilofli",
+        "sources": [
+          {
+            "type": "tafsir",
+            "work": "Tafsir al-Qur'on al-Azim",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": "Soffot: 101-113",
+            "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Soffot: 101-113 oyat tafsiri",
+            "verified": false
+          },
+          {
+            "type": "tafsir",
+            "work": "Jome' al-bayon",
+            "author": "Tabariy",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": "Soffot: 107",
+            "ref": "Tabariy, «Jome' al-bayon», Soffot: 107 oyat tafsiri",
+            "verified": false
+          }
+        ],
+        "views": [
+          {
+            "position": "Ismoil",
+            "held_by": [
+              "Ibn Kasir va keyingi ko'pchilik ulamolar",
+              "[Manba tekshirilishi kerak]"
+            ],
+            "grade": "ixtilofli",
+            "sources": [
+              {
+                "type": "tafsir",
+                "work": "Tafsir al-Qur'on al-Azim",
+                "author": "Ibn Kasir",
+                "edition": null,
+                "volume": null,
+                "page": null,
+                "on_ayah": "Soffot: 101-113",
+                "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Soffot: 101-113 oyat tafsiri",
+                "verified": false
+              }
+            ],
+            "evidence": "Ishoq xushxabari qurbonlik qissasidan keyin alohida keladi (Soffot 112); Ishoqdan keyin Ya'qub xushxabari berilgan (Hud 71), shuning uchun u kichikligida so'yishga buyurilishi mos kelmaydi."
+          },
+          {
+            "position": "Ishoq",
+            "held_by": [
+              "Ayrim sahoba va tobeinlardan rivoyat qilingan; Tabariy shu qavlni tanlagan",
+              "[Manba tekshirilishi kerak]"
+            ],
+            "grade": "ixtilofli",
+            "sources": [
+              {
+                "type": "tafsir",
+                "work": "Jome' al-bayon",
+                "author": "Tabariy",
+                "edition": null,
+                "volume": null,
+                "page": null,
+                "on_ayah": "Soffot: 107",
+                "ref": "Tabariy, «Jome' al-bayon», Soffot: 107 oyat tafsiri",
+                "verified": false
+              }
+            ],
+            "needs_source": true
+          }
+        ]
+      },
+      {
+        "text": "«Ozar» otasining ismi yoki laqabi ekani ixtilofli; ahli kitob manbalarida otasining ismi Taroh (Terah) deyiladi.",
+        "grade": "ixtilofli",
+        "sources": [
+          {
+            "type": "tafsir",
+            "work": "Tafsir al-Qur'on al-Azim",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": "An'om: 74",
+            "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», An'om: 74 oyat tafsiri",
+            "verified": false
+          },
+          {
+            "type": "tafsir",
+            "work": "Jome' al-bayon",
+            "author": "Tabariy",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": "An'om: 74",
+            "ref": "Tabariy, «Jome' al-bayon», An'om: 74 oyat tafsiri",
+            "verified": false
+          }
+        ]
+      },
+      {
+        "text": "Ibrohim bilan tortishgan podshohning Namrud ibn Kan'on ekani tarix kitoblaridan; Qur'onda ismi kelmagan.",
+        "grade": "ixtilofli",
+        "sources": [
+          {
+            "type": "tafsir",
+            "work": "Tafsir al-Qur'on al-Azim",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": "Baqara: 258",
+            "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Baqara: 258 oyat tafsiri",
+            "verified": false
+          },
+          {
+            "type": "tarix",
+            "work": "Qisas al-anbiyo",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": null,
+            "ref": "Ibn Kasir, «Qisas al-anbiyo», Ibrohim qissasi",
+            "verified": false
+          }
+        ]
+      },
+      {
+        "text": "Ibrohim olovda necha kun qolgani va olovning kattaligi haqidagi raqamlar isroiliyyotdan.",
+        "grade": "isroiliyyot",
+        "sources": [
+          {
+            "type": "tafsir",
+            "work": "Tafsir al-Qur'on al-Azim",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": "Anbiyo: 69",
+            "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Anbiyo: 69 oyat tafsiri",
+            "verified": false
+          }
+        ]
+      },
+      {
+        "text": "To'rt qushning turlari (tovus, xo'roz va h.k.) Qur'on va sahih hadisda aniqlanmagan.",
+        "grade": "isroiliyyot",
+        "sources": [
+          {
+            "type": "tafsir",
+            "work": "Tafsir al-Qur'on al-Azim",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": "Baqara: 260",
+            "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Baqara: 260 oyat tafsiri",
+            "verified": false
+          }
+        ]
+      },
+      {
+        "text": "Ibrohimning tug'ilgan joyi (Ur, Harron, Kuso yoki Bobil) haqida turli qavllar bor.",
+        "grade": "ixtilofli",
+        "sources": [
+          {
+            "type": "tarix",
+            "work": "Qisas al-anbiyo",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": null,
+            "ref": "Ibn Kasir, «Qisas al-anbiyo», Ibrohim qissasi",
+            "verified": false
+          }
+        ]
+      }
+    ],
+    "bibliography": [
+      {
+        "key": "tanzil-uthmani",
+        "title": "Qur'oni Karim, Usmoniy matn (Tanzil Project, v1.1)",
+        "author": "Tanzil Project",
+        "edition": "tanzil.net, CC BY 3.0"
+      },
+      {
+        "key": "anbiyolar-draft",
+        "title": "O'zbekcha ma'no tarjimasi — loyiha ishchi tarjimasi (mutaxassis tekshiruvi talab qilinadi)"
+      },
+      {
+        "key": "bukhari",
+        "title": "Al-Jome' as-sahih",
+        "author": "Imom Buxoriy"
+      },
+      {
+        "key": "muslim",
+        "title": "Al-Musnad as-sahih",
+        "author": "Imom Muslim"
+      },
+      {
+        "key": "ibn-kathir-tafsir",
+        "title": "Tafsir al-Qur'on al-Azim",
+        "author": "Ibn Kasir"
+      },
+      {
+        "key": "tabari",
+        "title": "Jome' al-bayon an ta'vil oy al-Qur'on",
+        "author": "Ibn Jarir Tabariy"
+      },
+      {
+        "key": "ibn-kathir-qisas",
+        "title": "Qisas al-anbiyo",
+        "author": "Ibn Kasir"
+      }
+    ]
+  }
+}

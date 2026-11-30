@@ -1,0 +1,666 @@
+{
+  "regions": [
+    {
+      "id": "makka",
+      "name": {
+        "uz": "Makka",
+        "ar": "مكة"
+      },
+      "geometry": {
+        "type": "circle",
+        "center": [
+          21.42,
+          39.83
+        ],
+        "radius_km": 25
+      },
+      "approximate": false,
+      "basis": {
+        "text": "Baytulloh joylashgan «Makka vodiysi»; Ibrohim zurriyotini shu yerga joylashtirgan.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 48,
+            "ayah_from": 24,
+            "ayah_to": null,
+            "ref": "Fath surasi, 24",
+            "verified": true
+          },
+          {
+            "type": "quran",
+            "surah": 14,
+            "ayah_from": 37,
+            "ayah_to": null,
+            "ref": "Ibrohim surasi, 37",
+            "verified": true
+          },
+          {
+            "type": "quran",
+            "surah": 3,
+            "ayah_from": 96,
+            "ayah_to": null,
+            "ref": "Oli Imron surasi, 96",
+            "verified": true
+          }
+        ]
+      },
+      "prophets": [
+        "ibrohim",
+        "ismoil",
+        "muhammad"
+      ]
+    },
+    {
+      "id": "madina",
+      "name": {
+        "uz": "Madina",
+        "ar": "المدينة"
+      },
+      "geometry": {
+        "type": "circle",
+        "center": [
+          24.47,
+          39.61
+        ],
+        "radius_km": 25
+      },
+      "approximate": false,
+      "basis": {
+        "text": "Payg'ambarimiz ﷺ hijrat qilgan shahar (Yasrib).",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 33,
+            "ayah_from": 13,
+            "ayah_to": null,
+            "ref": "Ahzob surasi, 13",
+            "verified": true
+          },
+          {
+            "type": "quran",
+            "surah": 63,
+            "ayah_from": 8,
+            "ayah_to": null,
+            "ref": "Munofiqun surasi, 8",
+            "verified": true
+          }
+        ]
+      },
+      "prophets": [
+        "muhammad"
+      ]
+    },
+    {
+      "id": "quds",
+      "name": {
+        "uz": "Quds (Baytul-Maqdis)",
+        "ar": "بيت المقدس"
+      },
+      "geometry": {
+        "type": "circle",
+        "center": [
+          31.78,
+          35.23
+        ],
+        "radius_km": 45
+      },
+      "approximate": true,
+      "basis": {
+        "text": "Masjidul-Aqso va atrofi barakali qilingan; Bani Isroil payg'ambarlari shu hududda bo'lgani tafsirlarda keladi.",
+        "grade": "hasan",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 17,
+            "ayah_from": 1,
+            "ayah_to": null,
+            "ref": "Isro surasi, 1",
+            "verified": true
+          },
+          {
+            "type": "tafsir",
+            "work": "Tafsir al-Qur'on al-Azim",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": "Isro: 1",
+            "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Isro: 1 oyat tafsiri",
+            "verified": false
+          }
+        ]
+      },
+      "prophets": [
+        "dovud",
+        "sulaymon",
+        "zakariyo",
+        "yahyo",
+        "iso"
+      ]
+    },
+    {
+      "id": "shom",
+      "name": {
+        "uz": "Shom (Levant)",
+        "ar": "الشام"
+      },
+      "geometry": {
+        "type": "circle",
+        "center": [
+          33.2,
+          36.2
+        ],
+        "radius_km": 280
+      },
+      "approximate": true,
+      "basis": {
+        "text": "Ibrohim va Lut qutqarilgan «barakali yer» — tafsirga ko'ra Shom.",
+        "grade": "hasan",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 21,
+            "ayah_from": 71,
+            "ayah_to": null,
+            "ref": "Anbiyo surasi, 71",
+            "verified": true
+          },
+          {
+            "type": "tafsir",
+            "work": "Tafsir al-Qur'on al-Azim",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": "Anbiyo: 71",
+            "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Anbiyo: 71 oyat tafsiri",
+            "verified": false
+          }
+        ]
+      },
+      "prophets": [
+        "ibrohim",
+        "ishoq",
+        "yaqub",
+        "yusuf",
+        "ilyos"
+      ]
+    },
+    {
+      "id": "iroq-janubi",
+      "name": {
+        "uz": "Ikki daryo oralig'i (Iroq)",
+        "ar": "العراق"
+      },
+      "geometry": {
+        "type": "circle",
+        "center": [
+          31.8,
+          45.2
+        ],
+        "radius_km": 250
+      },
+      "approximate": true,
+      "basis": {
+        "text": "Nuh va Ibrohim qavmlari shu hududda yashagani tarix kitoblarida keladi.",
+        "grade": "ixtilofli",
+        "sources": [
+          {
+            "type": "tarix",
+            "work": "Qisas al-anbiyo",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": null,
+            "ref": "Ibn Kasir, «Qisas al-anbiyo», Ibrohim qissasi",
+            "verified": false
+          },
+          {
+            "type": "tarix",
+            "work": "Qisas al-anbiyo",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": null,
+            "ref": "Ibn Kasir, «Qisas al-anbiyo», Nuh qissasi",
+            "verified": false
+          }
+        ]
+      },
+      "prophets": [
+        "nuh",
+        "ibrohim"
+      ]
+    },
+    {
+      "id": "judi",
+      "name": {
+        "uz": "Judiy tog'i",
+        "ar": "الجودي"
+      },
+      "geometry": {
+        "type": "circle",
+        "center": [
+          37.37,
+          42.35
+        ],
+        "radius_km": 45
+      },
+      "approximate": true,
+      "basis": {
+        "text": "Nuh kemasi «Judiy ustiga qaror topdi»; Judiy Jazira (Mosul shimoli) hududidagi tog' ekani tafsirlarda keladi.",
+        "grade": "ixtilofli",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 11,
+            "ayah_from": 44,
+            "ayah_to": null,
+            "ref": "Hud surasi, 44",
+            "verified": true
+          },
+          {
+            "type": "tafsir",
+            "work": "Tafsir al-Qur'on al-Azim",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": "Hud: 44",
+            "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Hud: 44 oyat tafsiri",
+            "verified": false
+          }
+        ]
+      },
+      "prophets": [
+        "nuh"
+      ]
+    },
+    {
+      "id": "naynavo",
+      "name": {
+        "uz": "Ninava",
+        "ar": "نينوى"
+      },
+      "geometry": {
+        "type": "circle",
+        "center": [
+          36.36,
+          43.15
+        ],
+        "radius_km": 40
+      },
+      "approximate": true,
+      "basis": {
+        "text": "Yunus yuborilgan qavm Ninava ahli ekani tafsir va tarix kitoblarida keladi.",
+        "grade": "hasan",
+        "sources": [
+          {
+            "type": "tafsir",
+            "work": "Tafsir al-Qur'on al-Azim",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": "Soffot: 147",
+            "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Soffot: 147 oyat tafsiri",
+            "verified": false
+          }
+        ]
+      },
+      "prophets": [
+        "yunus"
+      ]
+    },
+    {
+      "id": "ahqof",
+      "name": {
+        "uz": "Ahqof",
+        "ar": "الأحقاف"
+      },
+      "geometry": {
+        "type": "circle",
+        "center": [
+          17.6,
+          50.2
+        ],
+        "radius_km": 300
+      },
+      "approximate": true,
+      "basis": {
+        "text": "Od qavmi «Ahqof»da yashagan (oyat); uning Arabiston janubida — Yaman, Hadramavt va Ummon oralig'ida ekani tafsirda.",
+        "grade": "hasan",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 46,
+            "ayah_from": 21,
+            "ayah_to": null,
+            "ref": "Ahqof surasi, 21",
+            "verified": true
+          },
+          {
+            "type": "tafsir",
+            "work": "Tafsir al-Qur'on al-Azim",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": "Ahqof: 21",
+            "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Ahqof: 21 oyat tafsiri",
+            "verified": false
+          }
+        ]
+      },
+      "prophets": [
+        "hud"
+      ]
+    },
+    {
+      "id": "hijr",
+      "name": {
+        "uz": "Hijr",
+        "ar": "الحجر"
+      },
+      "geometry": {
+        "type": "circle",
+        "center": [
+          26.79,
+          37.95
+        ],
+        "radius_km": 35
+      },
+      "approximate": false,
+      "basis": {
+        "text": "Samud — «Hijr ahli» (oyat); Payg'ambar ﷺ Tabukka ketayotganda Hijrdan o'tgan (sahih hadis).",
+        "grade": "sahih",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 15,
+            "ayah_from": 80,
+            "ayah_to": null,
+            "ref": "Hijr surasi, 80",
+            "verified": true
+          },
+          {
+            "type": "hadith",
+            "collection": "Buxoriy",
+            "book": "Kitob ahodis al-anbiyo",
+            "chapter": null,
+            "number": "3378-3381",
+            "numbering": "Muhammad Fuod Abdulboqiy",
+            "narrator": "Ibn Umar",
+            "authenticity": {
+              "grade": "sahih",
+              "by": "Buxoriy (Sahih kitobiga kiritgan)"
+            },
+            "ref": "Raqam hadith-api (sunnah.com raqamlashi) orqali matn mazmuni bilan solishtirildi",
+            "verified": true
+          }
+        ]
+      },
+      "prophets": [
+        "solih"
+      ]
+    },
+    {
+      "id": "madyan",
+      "name": {
+        "uz": "Madyan",
+        "ar": "مدين"
+      },
+      "geometry": {
+        "type": "circle",
+        "center": [
+          28.45,
+          35.1
+        ],
+        "radius_km": 90
+      },
+      "approximate": true,
+      "basis": {
+        "text": "Shuayb Madyan ahliga yuborilgan, Muso Madyanga qochgan (oyat); Madyan Aqaba ko'rfazining sharqida ekani tafsirda.",
+        "grade": "hasan",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 7,
+            "ayah_from": 85,
+            "ayah_to": null,
+            "ref": "A'rof surasi, 85",
+            "verified": true
+          },
+          {
+            "type": "quran",
+            "surah": 28,
+            "ayah_from": 22,
+            "ayah_to": null,
+            "ref": "Qasas surasi, 22",
+            "verified": true
+          },
+          {
+            "type": "tafsir",
+            "work": "Tafsir al-Qur'on al-Azim",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": "A'rof: 85",
+            "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», A'rof: 85 oyat tafsiri",
+            "verified": false
+          }
+        ]
+      },
+      "prophets": [
+        "shuayb",
+        "muso"
+      ]
+    },
+    {
+      "id": "olik-dengiz",
+      "name": {
+        "uz": "O'lik dengiz atrofi",
+        "ar": "البحر الميت"
+      },
+      "geometry": {
+        "type": "circle",
+        "center": [
+          31.45,
+          35.45
+        ],
+        "radius_km": 55
+      },
+      "approximate": true,
+      "basis": {
+        "text": "Lut qavmi shaharlari qurayshliklarning yo'li ustida (oyat); ularning O'lik dengiz atrofida ekani tafsirda.",
+        "grade": "hasan",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 15,
+            "ayah_from": 76,
+            "ayah_to": null,
+            "ref": "Hijr surasi, 76",
+            "verified": true
+          },
+          {
+            "type": "tafsir",
+            "work": "Tafsir al-Qur'on al-Azim",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": "Hijr: 76",
+            "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Hijr: 76 oyat tafsiri",
+            "verified": false
+          }
+        ]
+      },
+      "prophets": [
+        "lut"
+      ]
+    },
+    {
+      "id": "misr",
+      "name": {
+        "uz": "Misr",
+        "ar": "مصر"
+      },
+      "geometry": {
+        "type": "circle",
+        "center": [
+          29.8,
+          31.2
+        ],
+        "radius_km": 220
+      },
+      "approximate": true,
+      "basis": {
+        "text": "Yusuf Misrga sotilgan; Muso va Fir'avn qissasi Misrda kechgan.",
+        "grade": "quran",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 12,
+            "ayah_from": 21,
+            "ayah_to": null,
+            "ref": "Yusuf surasi, 21",
+            "verified": true
+          },
+          {
+            "type": "quran",
+            "surah": 12,
+            "ayah_from": 99,
+            "ayah_to": null,
+            "ref": "Yusuf surasi, 99",
+            "verified": true
+          },
+          {
+            "type": "quran",
+            "surah": 10,
+            "ayah_from": 87,
+            "ayah_to": null,
+            "ref": "Yunus surasi, 87",
+            "verified": true
+          }
+        ]
+      },
+      "prophets": [
+        "yaqub",
+        "yusuf",
+        "muso",
+        "horun"
+      ]
+    },
+    {
+      "id": "sinay",
+      "name": {
+        "uz": "Sinay (Tur)",
+        "ar": "طور سيناء"
+      },
+      "geometry": {
+        "type": "circle",
+        "center": [
+          28.55,
+          33.97
+        ],
+        "radius_km": 110
+      },
+      "approximate": true,
+      "basis": {
+        "text": "Muso Tur tomonida vahiy qilindi; «Turi Sinin» oyatda zikr qilinadi. Tog'ning aniq qaysi cho'qqi ekani ixtilofli.",
+        "grade": "hasan",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 28,
+            "ayah_from": 29,
+            "ayah_to": null,
+            "ref": "Qasas surasi, 29",
+            "verified": true
+          },
+          {
+            "type": "quran",
+            "surah": 95,
+            "ayah_from": 2,
+            "ayah_to": null,
+            "ref": "Tin surasi, 2",
+            "verified": true
+          },
+          {
+            "type": "tafsir",
+            "work": "Tafsir al-Qur'on al-Azim",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": "Qasas: 29",
+            "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Qasas: 29 oyat tafsiri",
+            "verified": false
+          }
+        ]
+      },
+      "prophets": [
+        "muso",
+        "horun"
+      ]
+    },
+    {
+      "id": "saba",
+      "name": {
+        "uz": "Saba'",
+        "ar": "سبأ"
+      },
+      "geometry": {
+        "type": "circle",
+        "center": [
+          15.43,
+          45.33
+        ],
+        "radius_km": 130
+      },
+      "approximate": true,
+      "basis": {
+        "text": "Saba' qavmi va malikasi (oyat); Saba' Yamanda (Ma'rib atrofida) ekani tafsir va tarixda.",
+        "grade": "hasan",
+        "sources": [
+          {
+            "type": "quran",
+            "surah": 27,
+            "ayah_from": 22,
+            "ayah_to": null,
+            "ref": "Naml surasi, 22",
+            "verified": true
+          },
+          {
+            "type": "quran",
+            "surah": 34,
+            "ayah_from": 15,
+            "ayah_to": null,
+            "ref": "Saba' surasi, 15",
+            "verified": true
+          },
+          {
+            "type": "tafsir",
+            "work": "Tafsir al-Qur'on al-Azim",
+            "author": "Ibn Kasir",
+            "edition": null,
+            "volume": null,
+            "page": null,
+            "on_ayah": "Saba': 15",
+            "ref": "Ibn Kasir, «Tafsir al-Qur'on al-Azim», Saba': 15 oyat tafsiri",
+            "verified": false
+          }
+        ]
+      },
+      "prophets": [
+        "sulaymon"
+      ]
+    }
+  ]
+}
