@@ -285,3 +285,58 @@ a.tl-card:hover { border-color: var(--accent); box-shadow: 0 2px 10px rgba(0,0,0
 .tree-node text { font: 600 14px var(--font-ui); fill: var(--ink); }
 .tree-node:hover rect, .tree-node:focus-visible rect { fill: var(--gold-soft); stroke: var(--accent); stroke-width: 2.5; }
 .tree-node:focus { outline: none; }
+
+/* ---------- Mobil moslashuv ---------- */
+html { -webkit-tap-highlight-color: transparent; }
+.tag { white-space: nowrap; }
+.mobile-only { display: none; }
+.map-region .hit { fill: transparent; stroke: none; }
+.toc summary { display: none; }
+.toc details > ol { margin-top: 0; }
+
+@media (max-width: 860px) {
+  .toc summary { display: list-item; cursor: pointer; font-weight: 600; color: var(--accent); padding: .1rem 0; }
+  .toc details[open] summary { margin-bottom: .6rem; }
+}
+
+@media (max-width: 640px) {
+  .mobile-only { display: inline; }
+  p.mobile-only, .scroll-hint.mobile-only { display: block; }
+
+  /* Sarlavha va navigatsiya */
+  .header-inner { padding-top: .7rem; padding-bottom: .5rem; gap: .5rem; }
+  .controls { width: 100%; justify-content: space-between; }
+  .main-nav { flex-wrap: wrap; overflow: visible; gap: .2rem; padding-bottom: .6rem; }
+  .main-nav a { padding: .45rem .6rem; font-size: .9rem; }
+
+  /* iOS kiritish maydonini kattalashtirib yubormasligi uchun 16px */
+  .filters input[type="search"], .filters select { font-size: 16px; }
+  .filters { padding: .8rem; }
+  .f-select { flex: 1 1 140px; }
+  .f-select select { flex: 1; min-width: 0; }
+
+  /* Sahifa sarlavhalari */
+  .page-head { padding: 1.4rem 0 .6rem; }
+  .prophet-head { padding: 1.4rem .75rem 1.1rem; margin: .75rem 0 1.25rem; }
+  .facts { gap: .6rem 1.4rem; }
+  .section h2 { font-size: 1.25rem; }
+  .claim, .ayah, .hadith { padding-left: .85rem; padding-right: .85rem; }
+  .section-warn { padding: 1rem .85rem; }
+
+  /* Xarita: chetma-chet to'liq kenglik, kattaroq yorliqlar */
+  .map-figure { margin: 0 -16px; }
+  .map-figure svg { border-radius: 0; border-left: 0; border-right: 0; }
+  .map-figure figcaption { padding: .4rem 16px 0; }
+  .map-label { font-size: 34px; stroke-width: 8px; }
+  .map-region.dense:not(.sel) .map-label { display: none; }
+  .map-sea-label { font-size: 26px; }
+  .map-region .dot { r: 7; }
+
+  /* Shajara: yon tomonga aylantiriladi, yozuvlar o'qiladigan kattalikda */
+  .tree-figure { margin: 0 -16px 1.5rem; border-radius: 0; border-left: 0; border-right: 0; -webkit-overflow-scrolling: touch; }
+  .tree-figure svg { min-width: 920px; }
+  .scroll-hint { font: .85rem var(--font-ui); color: var(--ink-soft); margin: 0 0 .4rem; }
+
+  .prev-next a { padding: .6rem .8rem; }
+  .site-footer { margin-top: 2.5rem; }
+}

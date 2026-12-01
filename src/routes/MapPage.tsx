@@ -16,6 +16,9 @@ const project = (lat: number, lon: number) => [
 ] as const;
 const kmToPx = (km: number) => (km / 111.2) * basemap.scale;
 
+// Telefonda yorlig'i faqat tanlanganda ko'rinadigan zich hududlar
+const DENSE = new Set(['quds', 'olik-dengiz', 'sinay', 'madyan']);
+
 const SEAS = [
   { name: "O'rta yer dengizi", lat: 33.6, lon: 30.2 },
   { name: 'Qizil dengiz', lat: 20.5, lon: 38.6, rotate: 57 },
@@ -26,7 +29,7 @@ const SEAS = [
 // Zich joylashgan hududlar uchun yorliq yo'nalishi: [dx, dy, anchor]
 const LABEL: Record<string, [number, number, 'start' | 'end']> = {
   quds: [-14, -8, 'end'], 'olik-dengiz': [12, 22, 'start'], sinay: [-14, 22, 'end'], madyan: [14, 6, 'start'],
-  shom: [20, -30, 'start'], misr: [0, 0, 'start'],
+  shom: [20, -30, 'start'], misr: [0, 0, 'start'], judi: [-12, -4, 'end'],
 };
 
 export function MapPage() {
@@ -66,7 +69,7 @@ export function MapPage() {
               return (
                 <g
                   key={r.id}
-                  className={`map-region rg-${r.basis.grade} ${r.approximate ? 'approx' : ''} ${isSel ? 'sel' : ''}`}
+                  className={`map-region rg-${r.basis.grade} ${r.approximate ? 'approx' : ''} ${isSel ? 'sel' : ''} ${DENSE.has(r.id) ? 'dense' : ''}`}
                   role="button"
                   tabIndex={0}
                   aria-pressed={isSel}
@@ -76,6 +79,8 @@ export function MapPage() {
                 >
                   <circle cx={x} cy={y} r={rad} />
                   <circle cx={x} cy={y} r={3.5} className="dot" />
+                  {/* Barmoq bilan bosish uchun kattaroq ko'rinmas maydon */}
+                  <circle cx={x} cy={y} r={Math.max(rad, 34)} className="hit" />
                   {(() => {
                     const [dx, dy, anchor] = LABEL[r.id] ?? [Math.min(rad, 30) * 0.7 + 6, -6, 'start'];
                     return <text x={x + dx} y={y + dy} textAnchor={anchor} className="map-label">{r.name.uz}</text>;
@@ -84,7 +89,7 @@ export function MapPage() {
               );
             })}
           </svg>
-          <figcaption className="small">Xarita asosi: Natural Earth (public domain). Hududlar chegaralari shartli.</figcaption>
+          <figcaption className="small"><span className="mobile-only">Hududni bosing yoki pastdagi ro'yxatdan tanlang. </span>Xarita asosi: Natural Earth (public domain). Hududlar chegaralari shartli.</figcaption>
         </figure>
 
         <aside className="map-panel" aria-live="polite">

@@ -40,7 +40,8 @@ export function TreePage() {
         {hidden > 0 && <p className="hidden-note">«Faqat Qur'on va sahih» rejimida {hidden} ta aloqa yashirildi.</p>}
       </header>
 
-      <figure className="tree-figure">
+      <p className="scroll-hint mobile-only" aria-hidden="true">Shajarani to'liq ko'rish uchun yon tomonga suring →</p>
+      <figure className="tree-figure" tabIndex={0} aria-label="Shajara (yon tomonga aylantiriladi)">
         <svg viewBox="200 0 960 740" role="group" aria-label="Payg'ambarlar shajarasi">
           {links.map((l, i) => {
             const [a, b] = ends(l);

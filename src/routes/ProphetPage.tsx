@@ -9,6 +9,7 @@ import { AyahCard } from '../components/AyahCard';
 import { HadithCard } from '../components/HadithCard';
 import { NameWithHonorific } from '../components/Honorific';
 import { REGION_NAMES } from '../data/regionNames';
+import { useMediaQuery } from '../state/useMediaQuery';
 
 const TOC = [
   ['ism', 'Ismi va laqablari'], ['nasab', 'Nasabi, joyi va qavmi'], ['davr', 'Davri'], ['davat', "Da'vati"],
@@ -39,6 +40,7 @@ export function ProphetPage() {
   const entry = entryById(id);
   const [data, setData] = useState<ProphetFile | null | undefined>(undefined);
   const { strict } = usePrefs();
+  const narrow = useMediaQuery('(max-width: 860px)');
 
   useEffect(() => {
     let live = true;
@@ -89,7 +91,11 @@ export function ProphetPage() {
 
       <div className="prophet-layout">
         <nav className="toc" aria-label="Mundarija">
-          <ol>{TOC.map(([a, t]) => <li key={a}><a href={`#${a}`} onClick={(e) => { e.preventDefault(); document.getElementById(a)?.scrollIntoView({ behavior: 'smooth' }); document.getElementById(a)?.focus({ preventScroll: true }); }}>{t}</a></li>)}</ol>
+          {/* Telefonda mundarija yig'iq turadi, kompyuterda doim ochiq */}
+          <details open={!narrow} key={narrow ? 'm' : 'd'}>
+            <summary>Mundarija</summary>
+            <ol>{TOC.map(([a, t]) => <li key={a}><a href={`#${a}`} onClick={(e) => { e.preventDefault(); document.getElementById(a)?.scrollIntoView({ behavior: 'smooth' }); document.getElementById(a)?.focus({ preventScroll: true }); }}>{t}</a></li>)}</ol>
+          </details>
         </nav>
 
         <article className="prophet-body">
